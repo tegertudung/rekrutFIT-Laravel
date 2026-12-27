@@ -1,0 +1,404 @@
+/* Vacancy colors follow the program identity across the list and detail view. */
+.program-theme {
+  --program-accent: #196d48;
+  --program-color: #38a775;
+  --program-surface: #edf8f0;
+  --program-soft: #dcefe3;
+  --program-border: #c5dfce;
+  --program-button: var(--program-accent);
+  --program-button-text: #fff;
+}
+.program-theme[data-program-theme="yellow"] {
+  --program-accent: #80600b;
+  --program-color: #e8b82c;
+  --program-surface: #fff8df;
+  --program-soft: #f8ebba;
+  --program-border: #eddaa0;
+  --program-button: #f1c849;
+  --program-button-text: #4d3c0a;
+}
+.program-theme[data-program-theme="green"] {
+  --program-accent: #176b40;
+  --program-color: #35aa67;
+  --program-surface: #ebf8ed;
+  --program-soft: #d9efdf;
+  --program-border: #bddfc7;
+}
+.program-theme[data-program-theme="blue"] {
+  --program-accent: #285f86;
+  --program-color: #58a5d0;
+  --program-surface: #edf6fc;
+  --program-soft: #dcecf7;
+  --program-border: #c6dfee;
+}
+.program-theme[data-program-theme="teal"] {
+  --program-accent: #146a68;
+  --program-color: #23aaa1;
+  --program-surface: #edf9f7;
+  --program-soft: #d9efeb;
+  --program-border: #bfe0da;
+}
+.program-theme[data-program-theme="forest"] {
+  --program-accent: #28613f;
+  --program-color: #669d69;
+  --program-surface: #eff6ed;
+  --program-soft: #deebd9;
+  --program-border: #cbdcc3;
+}
+.program-theme[data-program-theme="orange"] {
+  --program-accent: #934715;
+  --program-color: #eb9134;
+  --program-surface: #fff3e7;
+  --program-soft: #f9e3ca;
+  --program-border: #ecd1b5;
+}
+.program-theme[data-program-theme="gold"] {
+  --program-accent: #806117;
+  --program-color: #c7a226;
+  --program-surface: #faf5e4;
+  --program-soft: #eee3bd;
+  --program-border: #e2d4a8;
+}
+.program-theme[data-program-theme="rose"] {
+  --program-accent: #984451;
+  --program-color: #d27684;
+  --program-surface: #fff0f2;
+  --program-soft: #f7dfe4;
+  --program-border: #ebcbd2;
+}
+.program-theme[data-program-theme="coral"] {
+  --program-accent: #a3443c;
+  --program-color: #de7e72;
+  --program-surface: #fff1ed;
+  --program-soft: #f9dfd8;
+  --program-border: #efcbc3;
+}
+.program-theme[data-program-theme="red"] {
+  --program-accent: #a13c45;
+  --program-color: #d85d68;
+  --program-surface: #fff1f2;
+  --program-soft: #f8dfe2;
+  --program-border: #edc9ce;
+}
+
+.vacancy-card.program-theme {
+  position: relative;
+  overflow: hidden;
+  min-width: 0;
+  padding: 25px 26px 20px;
+  border: 1px solid var(--program-border);
+  border-radius: 18px;
+  background: var(--program-surface);
+  box-shadow: 0 3px 12px #173e2607;
+  transition: border-color .18s, box-shadow .18s;
+}
+.vacancy-card.program-theme::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 4px;
+  background: var(--program-color);
+}
+.vacancy-card.program-theme:hover {
+  border-color: var(--program-color);
+  box-shadow: 0 6px 20px #173e2610;
+}
+.vacancy-card .vacancy-top { gap: 18px; }
+.vacancy-card .vacancy-top .program-logo {
+  width: 78px;
+  height: 70px;
+  padding: 10px;
+  background: #fff;
+  border-color: var(--program-border);
+  border-radius: 13px;
+}
+.vacancy-program-label {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--program-accent);
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: .35px;
+}
+.vacancy-card .vacancy-heading h3 {
+  font-size: 18px;
+  line-height: 1.5;
+  letter-spacing: -.3px;
+}
+.vacancy-heading h3 a:hover { color: var(--program-accent); }
+.vacancy-heading h3 a:focus-visible,
+.program-theme .btn:focus-visible {
+  outline: 2px solid var(--program-accent);
+  outline-offset: 4px;
+}
+.vacancy-card .vacancy-heading > p {
+  margin-top: 4px;
+  color: #586b60;
+  line-height: 1.7;
+}
+.vacancy-card .job-tags .pill {
+  background: #ffffffb3;
+  border: 1px solid var(--program-border);
+  color: #526358;
+  padding: 3px 8px;
+  border-radius: 6px;
+}
+.vacancy-card .vacancy-actions { gap: 12px; padding-top: 1px; }
+.vacancy-card .opening-status {
+  color: #27663f;
+  background: #ffffffb8;
+  border-color: #d3e5d7;
+  border-radius: 6px;
+  padding: 4px 8px;
+}
+.program-theme .btn.primary {
+  color: var(--program-button-text);
+  background: var(--program-button);
+  border-color: var(--program-button);
+}
+.program-theme .btn.primary:hover { filter: brightness(.95); }
+.vacancy-card .vacancy-actions .btn {
+  gap: 9px;
+  min-height: 39px;
+  border-radius: 9px;
+}
+.vacancy-card .vacancy-facts {
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, .8fr) minmax(0, 1fr);
+  gap: 16px;
+  margin-top: 20px;
+  padding: 15px 16px;
+  border: 1px solid var(--program-border);
+  border-radius: 12px;
+  background: #ffffffa8;
+}
+.vacancy-card .fact-icon {
+  width: 34px;
+  height: 34px;
+  background: var(--program-soft);
+  color: var(--program-accent);
+  border-radius: 10px;
+}
+.vacancy-card .job-fact small { color: #68776d; font-size: 10px; }
+.vacancy-card .job-fact strong { font-size: 11px; color: #34473c; }
+.vacancy-card .vacancy-skills { margin-top: 16px; gap: 12px; }
+.vacancy-card .vacancy-skills > span { color: var(--program-accent); font-weight: 600; }
+.program-theme .skill-chip {
+  color: var(--program-accent);
+  background: #ffffffa8;
+  border: 1px solid var(--program-border);
+  border-radius: 6px;
+}
+.vacancy-card .vacancy-skills > small { color: #647268; font-size: 9px; }
+
+/* The selected program also colors the search container. */
+.job-search-panel.program-theme {
+  border-color: var(--program-border);
+  background: var(--program-surface);
+}
+.job-search-panel[data-program-theme="default"] {
+  background: #fff;
+  border-color: var(--border);
+}
+.job-search-panel.program-theme .job-category-tabs,
+.job-search-panel.program-theme .job-filter-grid { border-color: var(--program-border); }
+.job-search-panel.program-theme .job-category-tabs button.active {
+  color: var(--program-accent);
+  border-bottom-color: var(--program-color);
+}
+.job-search-panel.program-theme .job-search-form { background: #fff; }
+.job-search-panel.program-theme .job-search-form > .btn {
+  background: var(--program-button);
+  border-color: var(--program-button);
+  color: var(--program-button-text);
+}
+.job-search-panel.program-theme .job-filter-grid .text-button { color: var(--program-accent); }
+
+/* Keep the program identity visible throughout the vacancy details. */
+.vacancy-detail-layout.program-theme .vacancy-title-card,
+.chosen-vacancy.program-theme {
+  border-color: var(--program-border);
+  border-top: 4px solid var(--program-color);
+  background: var(--program-surface);
+}
+.vacancy-detail-layout.program-theme .vacancy-title-card .program-logo,
+.chosen-vacancy.program-theme .program-logo,
+.vacancy-detail-layout.program-theme .about-prodi .program-logo {
+  background: #fff;
+  border-color: var(--program-border);
+}
+.vacancy-detail-layout.program-theme .prodi-name,
+.vacancy-detail-layout.program-theme .vacancy-description h2 > .icon,
+.vacancy-detail-layout.program-theme .other-vacancies a:hover strong,
+.chosen-vacancy.program-theme .text-link { color: var(--program-accent); }
+.vacancy-detail-layout.program-theme .vacancy-title-card > .icon-btn {
+  background: #ffffffa8;
+  border-color: var(--program-border);
+  color: var(--program-accent);
+}
+.vacancy-detail-layout.program-theme .about-prodi {
+  border-color: var(--program-border);
+  background: var(--program-surface);
+}
+.vacancy-detail-layout.program-theme .detail-facts .fact-icon {
+  background: var(--program-soft);
+  color: var(--program-accent);
+}
+.vacancy-detail-layout.program-theme .detail-skills .skill-chip {
+  background: var(--program-surface);
+  border-color: var(--program-border);
+}
+.vacancy-detail-layout.program-theme .application-summary {
+  border-color: var(--program-border);
+  border-top: 4px solid var(--program-color);
+}
+.other-vacancies a + a {
+  border-top: 1px solid var(--border);
+  margin-top: 12px;
+  padding-top: 12px;
+}
+
+@media (max-width: 850px) {
+  .vacancy-card .vacancy-facts { gap: 14px; padding: 14px; }
+  .vacancy-card .vacancy-skills > small { width: 100%; margin-left: 0; }
+}
+@media (max-width: 680px) {
+  .vacancy-card.program-theme { padding: 20px 16px 17px; border-radius: 15px; }
+  .vacancy-card .vacancy-top { gap: 12px; }
+  .vacancy-card .vacancy-top .program-logo { width: 55px; height: 53px; padding: 7px; border-radius: 10px; }
+  .vacancy-card .vacancy-heading { flex-basis: calc(100% - 67px); }
+  .vacancy-card .vacancy-heading h3 { font-size: 15px; }
+  .vacancy-program-label { font-size: 9px; margin-bottom: 4px; }
+  .vacancy-card .vacancy-actions { flex-direction: row; width: 100%; padding: 0; margin-top: 4px; }
+  .vacancy-card .vacancy-actions .btn { min-height: 38px; padding: 8px 12px; font-size: 11px; }
+  .vacancy-card .opening-status { font-size: 9px; }
+  .vacancy-card .vacancy-facts { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px 12px; margin-top: 16px; padding: 14px; }
+  .vacancy-card .vacancy-facts .job-fact:first-child { grid-column: 1 / -1; }
+  .vacancy-card .job-fact small { font-size: 9px; }
+  .vacancy-card .job-fact strong { font-size: 10px; }
+  .vacancy-card .fact-icon { width: 29px; height: 29px; border-radius: 9px; }
+  .vacancy-card .vacancy-skills { gap: 9px; }
+  .vacancy-card .vacancy-skills > div { flex-basis: 100%; }
+  .vacancy-card .vacancy-skills > small { font-size: 9px; }
+}
+
+.latest-vacancies { scroll-margin-top: 105px; }
+@media (max-width: 680px) { .latest-vacancies { scroll-margin-top: 90px; } }
+
+/* Plain vacancy board: white surfaces and neutral controls across all programs. */
+.vacancy-card.program-theme,
+.job-search-panel.program-theme,
+.vacancy-detail-layout.program-theme,
+.chosen-vacancy.program-theme {
+  --program-accent: #30343b;
+  --program-color: #8c929b;
+  --program-surface: #fff;
+  --program-soft: #f4f5f6;
+  --program-border: #e1e3e7;
+  --program-button: #30343b;
+  --program-button-text: #fff;
+}
+.vacancy-card.program-theme {
+  border-color: #e1e3e7;
+  background: #fff;
+  border-radius: 14px;
+  padding: 28px;
+  box-shadow: none;
+}
+.vacancy-card.program-theme::before { display: none; }
+.vacancy-card.program-theme:hover { border-color: #aeb3bb; box-shadow: none; }
+.vacancy-card .vacancy-heading h3 { color: #23272f; font-size: 20px; }
+.vacancy-card .vacancy-program-label { color: #767c85; font-size: 11px; }
+.vacancy-card .vacancy-heading > p { color: #69707b; font-size: 13px; }
+.vacancy-card .vacancy-top .program-logo { background: #fafafa; border-color: #e5e7eb; }
+.vacancy-card .job-tags .pill {
+  background: #f5f5f6;
+  border-color: #e7e8ea;
+  color: #555b65;
+  font-size: 11px;
+  padding: 4px 9px;
+}
+.vacancy-card .opening-status {
+  background: #fafafa;
+  color: #60656e;
+  border-color: #e3e5e8;
+  font-size: 10px;
+}
+.vacancy-card .opening-status > span { background: #787e87; }
+.vacancy-card .vacancy-actions .btn { min-height: 42px; padding: 10px 19px; font-size: 13px; }
+.vacancy-card .vacancy-facts {
+  grid-template-columns: minmax(0,1.35fr) minmax(0,.75fr) minmax(0,1fr) minmax(0,1fr);
+  padding: 20px 0;
+  margin-top: 24px;
+  border-left: 0;
+  border-right: 0;
+  border-radius: 0;
+  border-color: #eceef0;
+  background: #fff;
+}
+.vacancy-card .fact-icon { background: #f3f4f6; color: #858c98; border-radius: 50%; }
+.vacancy-card .job-fact small { color: #767d88; font-size: 11px; }
+.vacancy-card .job-fact strong { color: #343943; font-size: 12px; }
+.vacancy-card .vacancy-skills > span { color: #858b95; font-size: 12px; }
+.vacancy-card .skill-chip { background: #f4f5f6; color: #555d69; border-color: #e5e7eb; font-size: 11px; }
+.vacancy-card .vacancy-skills > small { color: #818792; font-size: 10px; }
+.vacancy-card .fact-interactive:hover { color: #30343b; background: #f7f7f8; }
+.job-search-panel.program-theme .job-category-tabs button.active { border-bottom-color: #30343b; color: #30343b; }
+.job-search-panel.program-theme input:focus,
+.job-search-panel.program-theme select:focus { border-color: #9ca1a9; box-shadow: 0 0 0 3px #30343b0d; }
+.job-search-panel.program-theme .btn.secondary { color: #555b65; border-color: #dedfe3; }
+.job-search-panel.program-theme .btn.secondary:hover { background: #f4f5f6; }
+.vacancy-detail-layout.program-theme .vacancy-title-card,
+.chosen-vacancy.program-theme,
+.vacancy-detail-layout.program-theme .application-summary { border-top: 1px solid #e1e3e7; }
+.vacancy-detail-layout .opening-status { background: #f5f5f6; color: #636a73; border-color: #e1e3e7; }
+.vacancy-detail-layout .opening-status > span { background: #787e87; }
+.vacancies-available-count {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #656b75;
+  font-size: 13px;
+  white-space: nowrap;
+}
+.vacancies-available-count strong { color: #252a32; font-size: 29px; line-height: 1; font-weight: 750; }
+.vacancies-available-count.compact strong { font-size: 20px; }
+.latest-vacancies-actions { display: flex; gap: 25px; align-items: center; }
+.numbered-pagination { flex-wrap: wrap; column-gap: 9px; row-gap: 12px; }
+.job-page-numbers { display: flex; flex-wrap: wrap; justify-content: center; gap: 9px; }
+.numbered-pagination .btn {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 9px 12px;
+  border: 1px solid #dfe2e6;
+  border-radius: 10px;
+  background: #fff;
+  color: #555c67;
+  font-size: 14px;
+}
+.numbered-pagination .btn:hover { background: #f1f2f4; }
+.numbered-pagination .btn[aria-current="page"] { background: #30343b; border-color: #30343b; color: #fff; }
+.numbered-pagination .btn:disabled { background: #f7f8f9; color: #afb5bf; opacity: 1; }
+.numbered-pagination .btn:focus-visible { outline: 2px solid #656c77; outline-offset: 3px; }
+.numbered-pagination .pagination-summary { width: 100%; text-align: center; color: #777e88; font-size: 11px; }
+@media (max-width: 1000px) {
+  .vacancy-card .vacancy-facts { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 20px; }
+  .latest-vacancies-actions { gap: 14px; }
+}
+@media (max-width: 680px) {
+  .career-main .heading:has(.vacancies-available-count) { align-items: flex-start; flex-direction: column; gap: 16px; }
+  .vacancies-available-count { font-size: 12px; }
+  .vacancies-available-count strong { font-size: 23px; }
+  .latest-vacancies-actions { flex-direction: column; align-items: flex-end; gap: 8px; }
+  .latest-vacancies-actions .vacancies-available-count { font-size: 10px; gap: 5px; }
+  .latest-vacancies-actions .vacancies-available-count strong { font-size: 17px; }
+  .vacancy-card.program-theme { padding: 20px 17px; }
+  .vacancy-card .vacancy-heading h3 { font-size: 17px; }
+  .vacancy-card .vacancy-heading > p { font-size: 12px; }
+  .vacancy-card .job-tags .pill { font-size: 10px; }
+  .vacancy-card .vacancy-facts { grid-template-columns: repeat(2,minmax(0,1fr)); padding: 18px 0; gap: 18px 12px; }
+  .vacancy-card .vacancy-facts .job-fact:first-child { grid-column: auto; }
+  .vacancy-card .job-fact small { font-size: 10px; }
+  .vacancy-card .job-fact strong { font-size: 11px; }
+  .vacancy-card .vacancy-skills { margin-top: 15px; }
+  .vacancy-card .skill-chip { font-size: 10px; }
+}

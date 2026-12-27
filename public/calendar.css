@@ -1,0 +1,57 @@
+.fact-interactive{color:inherit;background:transparent;border:0;padding:0;text-align:left;font:inherit;text-decoration:none;cursor:pointer;width:100%;border-radius:10px}
+.fact-interactive:hover strong,.campus-map-link:hover{text-decoration:underline;text-underline-offset:3px;color:#087443}
+.fact-interactive:hover .fact-icon{background:#e2f3e9;color:#087443}
+.fact-interactive:focus-visible,.campus-map-link:focus-visible{outline:3px solid #69ab8a;outline-offset:5px}
+.campus-map-link{color:inherit;display:inline-flex;align-items:center;gap:8px;text-decoration:none}
+.program-logo[data-program-logo="sikc"]{background:#fff}
+.latest-news-card-facts button{display:inline-flex;align-items:center;gap:5px;color:inherit;background:transparent;border:0;padding:0;font:inherit;text-align:left;cursor:pointer}
+.latest-news-card-facts button:hover{text-decoration:underline;text-underline-offset:3px}
+.latest-news-card-facts button:focus-visible{outline:2px solid #087443;outline-offset:4px;border-radius:3px}
+.recruitment-calendar{width:min(620px,calc(100vw - 32px));max-height:calc(100svh - 32px);padding:0;border:1px solid #e0e9e4;border-radius:24px;background:#fff;color:#203c2e;box-shadow:0 24px 80px #16372d35;overflow:auto}
+.recruitment-calendar::backdrop{background:#143b3152;backdrop-filter:blur(4px)}
+.recruitment-calendar-inner{padding:26px}
+.recruitment-calendar button{font:inherit;cursor:pointer;touch-action:manipulation}
+.recruitment-calendar button:focus-visible,.calendar-event a:focus-visible{outline:3px solid #69ab8a;outline-offset:3px}
+.calendar-heading{display:flex;align-items:center;gap:13px}
+.calendar-symbol{width:46px;height:46px;display:grid;place-items:center;border-radius:14px;background:#eaf6ee;color:#087443;flex-shrink:0}
+.calendar-eyebrow{font-size:9px;font-weight:750;letter-spacing:1.4px;color:#6c897a}
+.calendar-heading h2{font-size:20px;line-height:1.4;margin:3px 0 0;letter-spacing:-.4px}
+.calendar-close,.calendar-arrow{width:34px;height:34px;display:inline-flex;align-items:center;justify-content:center;background:#f5f8f6;border:1px solid #e5ece7;border-radius:10px;color:#587461;flex-shrink:0}
+.calendar-close{margin-left:auto}
+.calendar-description{font-size:12px;color:#708779;line-height:1.8;margin:17px 0 22px}
+.calendar-toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px}
+.calendar-toolbar h3{font-size:19px;margin:0;letter-spacing:-.4px}
+.calendar-toolbar>div{display:flex;align-items:center;gap:7px}
+.calendar-today-button{padding:8px 12px;background:#edf6f0;border:1px solid #dceadf;color:#166c43;border-radius:9px;font-size:11px!important;font-weight:650!important}
+.calendar-weekdays,.calendar-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px}
+.calendar-weekdays{margin-bottom:8px}
+.calendar-weekdays span{text-align:center;font-size:10px;font-weight:650;color:#809489;padding:6px 0}
+.calendar-day{height:52px;padding:8px 2px 5px;background:#f7faf8;border:1px solid transparent;border-radius:11px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;color:#31543e;font-size:13px!important;font-weight:600!important}
+.calendar-day.other-month{color:#aebbb3;background:#fcfdfc}
+.calendar-day.today{border-color:#56a67b}
+.calendar-day.today>span:first-child{font-weight:800}
+.calendar-day.selected{background:#087443;color:white;border-color:#087443}
+.calendar-day:hover{border-color:#8cbea0;background:#edf6f0;color:#225c3a}
+.calendar-day.selected:hover{background:#07663b;color:white}
+.calendar-dots{height:5px;display:flex;justify-content:center;gap:3px}
+.calendar-dot{display:inline-block;width:5px;height:5px;border-radius:50%;flex-shrink:0;background:#9dac9f}
+.calendar-dot.deadline{background:#df8a56}.calendar-dot.opening{background:#638dc5}.calendar-dot.selection{background:#aa82c2}.calendar-dot.today-dot{background:#14844d}
+.calendar-day.selected .calendar-dot{box-shadow:0 0 0 1px #ffffffa8}
+.calendar-legend{display:flex;gap:13px;flex-wrap:wrap;margin:15px 0;color:#7a8c80;font-size:9px}
+.calendar-legend span{display:inline-flex;align-items:center;gap:5px}
+.calendar-deadline-link{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;border:1px solid #ede3cf;border-radius:10px;background:#fffbf2;padding:11px;color:#8e703b;font-size:11px!important;margin-top:18px}
+.calendar-agenda{border-top:1px solid #e8eee9;margin-top:21px;padding-top:19px}
+.calendar-agenda h3{font-size:12px;font-weight:700;line-height:1.6;margin:0 0 13px}
+.calendar-empty{font-size:11px;line-height:1.9;color:#8b9a90;background:#f7faf8;border-radius:11px;padding:15px;margin:0}
+.calendar-event{display:flex;align-items:flex-start;gap:11px;padding:12px 0;border-bottom:1px solid #edf1ee}
+.calendar-event:last-child{border-bottom:0}
+.calendar-event-icon{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:#eef4fb;color:#638dc5;flex-shrink:0}
+.calendar-event-icon.deadline{background:#fff4e8;color:#b7803d}.calendar-event-icon.selection{background:#f5eefb;color:#9671b2}
+.calendar-event strong{display:block;font-size:11px;line-height:1.6}
+.calendar-event a{display:block;font-size:11px;color:#718577;line-height:1.7;margin-top:3px;text-decoration:none}
+.calendar-event a:hover{color:#087443;text-decoration:underline}
+.calendar-event small{font-size:9px;display:block;color:#9aa79e;margin-top:4px}
+.calendar-footer{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:19px}
+.calendar-footer>span{font-size:9px;color:#8d9e92}
+.calendar-footer button{background:#087443;color:white;border:0;border-radius:9px;padding:10px 20px;font-size:11px!important;font-weight:650!important}
+@media(max-width:540px){.recruitment-calendar{width:calc(100vw - 20px);max-height:calc(100svh - 20px);border-radius:19px}.recruitment-calendar-inner{padding:19px}.calendar-heading h2{font-size:18px}.calendar-toolbar h3{font-size:17px}.calendar-weekdays,.calendar-grid{gap:3px}.calendar-day{height:44px;border-radius:9px;font-size:12px!important}.calendar-legend{font-size:8px;gap:11px}.calendar-toolbar{gap:7px}.calendar-today-button{padding:8px;font-size:10px!important}.calendar-description{margin-bottom:18px}.calendar-deadline-link{font-size:10px!important;padding:10px 6px}}

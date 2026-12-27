@@ -1,0 +1,158 @@
+/* Assessment queue and evaluator sheets use the existing Kaprodi color palette. */
+#app .kp-queue, #app .kp-assessment {
+  --sheet-ink: #192f4c;
+  --sheet-muted: #50657d;
+  --sheet-line: #d5e0ed;
+  --sheet-accent: #1659ac;
+  width: 100%; max-width: 82rem; min-width: 0; margin-inline: auto; color: var(--sheet-ink);
+}
+#app .kp-heading-icon {
+  display: inline-grid; flex: none; place-items: center; width: 3.2rem; height: 3.2rem;
+  border: 1px solid #bfd6f5; border-radius: .9rem; background: #dfedff; color: #1d56a1;
+}
+#app .kp-queue-heading, #app .kp-assessment-head {
+  border: 1px solid #c7daf3; background: linear-gradient(110deg,#e9f2ff,#f5f9ff 78%); color: var(--sheet-ink);
+}
+#app .kp-queue-heading { display: flex; align-items: center; gap: 1rem; padding: clamp(1.25rem, 2.5vw, 2.4rem); border-radius: 1.15rem; margin-bottom: 1.3rem; }
+#app .kp-queue-heading h1, #app .kp-assessment-title h1 { margin: 0; color: var(--sheet-ink); font-weight: 740; letter-spacing: -.04em; font-size: clamp(1.7rem, 2.65vw, 2.7rem); line-height: 1.18; }
+#app .kp-queue-heading p { margin: .4rem 0 0; font-size: 1rem; color: #405d7d; }
+#app .kp-queue-panel { background: #fff; border: 1px solid var(--sheet-line); border-radius: 1.05rem; overflow: hidden; }
+#app .kp-queue-panel > header { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.25rem; justify-content: space-between; padding: 1.1rem clamp(1rem, 2vw, 1.8rem); }
+#app .kp-queue-panel h2 { margin: 0; color: var(--sheet-ink); font-size: 1.22rem; letter-spacing: -.025em; }
+#app .kp-queue-filters { display: flex; flex-wrap: wrap; gap: .3rem; }
+#app .kp-queue-filters button {
+  display: inline-flex; align-items: center; gap: .42rem; min-height: 2.75rem; padding: .45rem .75rem; cursor: pointer;
+  border: 1px solid transparent; border-radius: .65rem; background: transparent; color: #4c607b; font-size: .9rem; font-weight: 625;
+}
+#app .kp-queue-filters button:hover { background: #f0f5fc; }
+#app .kp-queue-filters button[aria-pressed=true] { background: #e9f2ff; border-color: #bfd6f5; color: #184a8e; }
+#app .kp-queue-filters button span { min-width: 1.45rem; padding: .04rem .32rem; border-radius: .45rem; background: #e5ebf3; font-variant-numeric: tabular-nums; }
+#app .kp-queue-filters button[aria-pressed=true] span { background: #1b559e; color: #fff; }
+#app .kp-queue-table { width: 100%; border-collapse: collapse; text-align: left; }
+#app .kp-queue-table thead th { padding: .75rem .9rem; border-block: 1px solid #dce5ef; font-size: .875rem; font-weight: 650; color: #475c76; background: #f3f6fa; }
+#app .kp-queue-table tbody :is(th,td) { padding: 1rem .9rem; border-bottom: 1px solid #e1e8f1; color: #30465f; font-size: .95rem; font-weight: 500; vertical-align: middle; }
+#app .kp-queue-table tr > :first-child { padding-left: clamp(1rem,2vw,1.8rem); }
+#app .kp-queue-table tr > :last-child { padding-right: clamp(1rem,2vw,1.8rem); }
+#app .kp-queue-table tr:last-child > :is(td,th) { border-bottom: 0; }
+#app .kp-queue-table tbody tr:hover { background: #fafcff; }
+#app .kp-queue .k-person { gap: .75rem; }
+#app .kp-queue .k-person > .k-avatar { width: 2.65rem; height: 2.65rem; flex-shrink: 0; background: #e9f1fc; color: #305687; font-size: .9rem; font-weight: 680; border-radius: .8rem; }
+#app .kp-queue .k-person strong { display: block; color: var(--sheet-ink); font-size: 1rem; font-weight: 700; }
+#app .kp-queue .k-person small { color: var(--sheet-muted); font-size: .8125rem; }
+#app .kp-queue .k-badge { max-width: 100%; font-size: .825rem; line-height: 1.4; white-space: normal; }
+#app .kp-queue-score { display: inline-block; color: #184e8c; font-size: 1rem; font-variant-numeric: tabular-nums; font-weight: 700; white-space: nowrap; }
+#app .kp-queue-score.empty { color: var(--sheet-muted); font-size: .875rem; font-weight: 500; }
+#app .kp-queue-action .k-row-action { min-height: 2.75rem; border-radius: .65rem; padding: .5rem .95rem; font-size: .9rem; white-space: normal; text-align: center; }
+#app .kp-queue-action .primary, #app .kp-sheet-decision .k-btn:not(.secondary), #app .kp-final-result .k-btn { background: #1859ad; border-color: #1859ad; color: white; }
+#app .kp-queue-action .primary:hover, #app .kp-sheet-decision .k-btn:not(.secondary):hover, #app .kp-final-result .k-btn:hover { background: #12498f; }
+#app .kp-queue-empty { padding: 2.75rem 1.25rem; text-align: center; border-top: 1px solid var(--sheet-line); color: #41658f; }
+#app .kp-queue-empty h3 { margin: .65rem 0 .2rem; color: var(--sheet-ink); font-size: 1.12rem; }
+#app .kp-queue-empty p { margin: 0; color: var(--sheet-muted); }
+#app .kp-assessment { max-width: 78rem; }
+#app .kp-assessment .k-back-link { color: var(--sheet-accent); min-height: 2.75rem; margin: 0 0 .6rem; font-weight: 620; }
+#app .kp-assessment > .k-panel { overflow: visible; border: 1px solid var(--sheet-line); border-radius: 1.15rem; background: #fff; }
+#app .kp-assessment-head { padding: clamp(1.1rem, 2.5vw, 2rem); border: none; border-bottom: 1px solid var(--sheet-line); border-radius: 1.15rem 1.15rem 0 0; }
+#app .kp-assessment-title { display: flex; align-items: center; gap: .85rem; }
+#app .kp-rubric-identity { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 1rem; margin: 1.2rem 0 0; padding-top: 1rem; border-top: 1px solid #c8d9eb; }
+#app .kp-rubric-identity dt { color: #46627e; font-size: .85rem; }
+#app .kp-rubric-identity dd { margin: .2rem 0 0; color: #203d60; font-size: 1rem; font-weight: 650; overflow-wrap: anywhere; }
+
+#app .kp-score-workbench {
+  --sheet-ink: #192f4c; --sheet-muted: #50657d; --sheet-line: #d5e0ed;
+  display: block; container: kp-sheet / inline-size; padding: clamp(1rem, 2vw, 1.8rem);
+}
+#app .kp-score-layout { display: grid; grid-template-columns: minmax(0,1fr); grid-template-areas: "intro" "summary" "criteria" "decision"; align-items: start; gap: 1.25rem; }
+#app .kp-sheet-intro { grid-area: intro; display: grid; gap: .8rem; }
+#app .kp-sheet-intro h2 { font-size: 1.25rem; letter-spacing: -.025em; }
+#app .kp-assessment-form .k-field { display: grid; gap: .4rem; }
+#app .kp-assessment-form .k-field > span, #app .kp-assessment-outcome legend { color: #334b67; font-size: .95rem; font-weight: 650; }
+#app .kp-assessment-form .k-field :is(input,textarea) { min-height: 2.8rem; padding: .65rem .8rem; border: 1px solid #aebed0; border-radius: .6rem; background: #fff; color: #1c324f; font-size: 1rem; }
+#app .kp-assessment-form .k-field textarea { min-height: 5.25rem; }
+#app .kp-score-summary { grid-area: summary; display: grid; gap: .65rem; min-width: 0; border: 1px solid #cddff4; border-radius: .95rem; background: #f1f6fd; padding: 1.05rem; }
+#app .kp-score-summary header { display: flex; align-items: center; gap: .5rem; color: #235b9b; }
+#app .kp-score-summary header h3 { font-size: 1.05rem; color: #1d3b60; }
+#app .kp-progress-line { display: flex; align-items: baseline; justify-content: space-between; gap: .5rem; color: #425b77; font-size: .875rem; }
+#app .kp-progress-line strong { font-variant-numeric: tabular-nums; color: #214f88; }
+#app .kp-score-summary progress { appearance: none; width: 100%; height: .5rem; border: 0; border-radius: 1rem; overflow: hidden; color: #2268c3; background: #d5e2f3; }
+#app .kp-score-summary progress::-webkit-progress-bar { background: #d5e2f3; }
+#app .kp-score-summary progress::-webkit-progress-value { background: #2268c3; border-radius: 1rem; }
+#app .kp-score-summary progress::-moz-progress-bar { background: #2268c3; border-radius: 1rem; }
+#app .kp-rubric-totals { gap: .6rem; }
+#app .kp-rubric-totals > div { border: 1px solid #d9e4f2; border-radius: .7rem; background: #fff; padding: .7rem; }
+#app .kp-rubric-totals span { color: #435a76; font-size: .85rem; }
+#app .kp-rubric-totals strong { color: #154c8f; font-size: 1.4rem; font-variant-numeric: tabular-nums; line-height: 1.35; }
+#app .kp-rubric-totals small { color: #4b6581; font-size: .85rem; }
+#app .kp-summary-hint { margin: 0; color: var(--sheet-muted); font-size: .825rem; line-height: 1.5; }
+#app .kp-scale-key { margin-top: .25rem; padding-top: .65rem; border-top: 1px solid #cddbed; }
+#app .kp-scale-key h3 { font-size: .93rem; }
+#app .kp-rubric-scale { display: flex; flex-wrap: wrap; gap: .35rem .8rem; margin: .55rem 0 0; padding: 0; }
+#app .kp-rubric-scale li { gap: .4rem; color: #354e6d; font-size: .85rem; }
+#app .kp-rubric-scale b { border: 1px solid #c8d9ee; background: #fff; color: #1d508c; font-size: .8rem; }
+#app .kp-score-criteria { grid-area: criteria; container: kp-criteria / inline-size; display: grid; gap: 1.15rem; min-width: 0; }
+#app .kp-mark-section { min-width: 0; border: 1px solid var(--sheet-line); border-radius: .85rem; overflow: hidden; }
+#app .kp-mark-section > header { display: flex; align-items: center; gap: .6rem; padding: .75rem .9rem; background: #eef4fc; border-bottom: 1px solid var(--sheet-line); }
+#app .kp-mark-section > header > span { display: inline-grid; place-items: center; color: #2963a8; }
+#app .kp-mark-section > header h3 { color: #213f64; font-size: 1.02rem; }
+#app .kp-mark-section > header small { margin-left: auto; color: #47617e; font-size: .85rem; }
+#app .kp-mark-row { min-width: 0; margin: 0; padding: .75rem .9rem; border: 0; }
+#app .kp-mark-row + .kp-mark-row { border-top: 1px solid #e1e8f1; }
+#app .kp-mark-row:focus-within { background: #f5f9ff; }
+#app .kp-mark-layout { display: grid; align-items: center; gap: .55rem 1rem; }
+#app .kp-mark-title { font-size: 1rem; font-weight: 600; line-height: 1.45; color: #243c56; overflow-wrap: anywhere; }
+#app .kp-mark-title small { display: block; margin-top: .2rem; font-weight: 450; font-size: .85rem; color: #52677e; line-height: 1.5; }
+#app .kp-mark-choices { display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); gap: .3rem; }
+#app .kp-score-choice { position: relative; display: grid; min-width: 0; }
+#app .kp-score-choice input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+#app .kp-score-choice span {
+  display: grid; place-items: center; min-height: 2.75rem; border: 1px solid #b4c4d7; border-radius: .55rem;
+  background: #fff; color: #364f6b; font-size: 1rem; font-weight: 650; font-variant-numeric: tabular-nums;
+}
+#app .kp-score-choice input:hover + span { background: #eaf2fc; border-color: #7598c1; }
+#app .kp-score-choice input:checked + span { background: #195bb0; color: white; border: 2px solid #10498f; font-weight: 800; }
+#app .kp-score-choice input:focus-visible + span, #app .kp-queue :is(a,button):focus-visible, #app .kp-assessment :is(input,textarea,summary,button,a):focus-visible { outline: 3px solid #2b65af; outline-offset: 2px; }
+#app .kp-sheet-decision, #app .kp-final-result { display: grid; min-width: 0; gap: 1rem; }
+#app .kp-sheet-decision { grid-area: decision; }
+#app .kp-final-result { max-width: 52rem; margin-inline: auto; }
+#app .kp-assessment-outcome label { width: 100%; min-height: 2.9rem; margin: .35rem 0 0; padding: .6rem .8rem; border: 1px solid #c6d3e2; border-radius: .6rem; background: #fff; color: #2d455f; line-height: 1.45; }
+#app .kp-assessment-outcome label:has(:disabled) { color: #597088; background: #f3f6fa; border-style: dashed; cursor: auto; }
+#app .kp-assessment-outcome label:has(:checked) { border-color: #6293d3; color: #174d90; background: #eaf3ff; }
+#app .kp-assessment-outcome input { flex: none; accent-color: #1859ad; }
+#app .kp-rubric-rule, #app .kp-rejection-hint { margin: -.3rem 0 0; font-size: .875rem; color: #486079; }
+#app .kp-assessment-form [hidden], #app .kp-assessment-form:not(:has(input[value="rejected"]:checked)) .kp-rejection-hint, #app .kp-add-reviewer[open] + .kp-final-result, #app .kp-assessment-form .k-form-error:empty { display: none; }
+#app .kp-rubric-actions { border-top: 1px solid #dbe4ee; padding-top: 1rem; }
+#app .kp-assessment-form .k-btn { min-height: 2.8rem; border-radius: .65rem; font-size: .95rem; white-space: normal; }
+#app .kp-rubric-sheet > summary, #app .kp-add-reviewer > summary { padding: .85rem 1rem; font-weight: 630; }
+#app .kp-rubric-sheet { margin: .5rem 0; border-color: #c6d8ec; }
+#app .kp-rubric-table tbody th[scope=row] { color: #273e58; }
+#app .kp-rubric-table td:last-child { font-variant-numeric: tabular-nums; font-weight: 650; color: #21538f; }
+@container kp-criteria (min-width: 32rem) {
+  #app .kp-mark-layout { grid-template-columns: minmax(0,1fr) 15rem; }
+}
+@container kp-sheet (min-width: 51rem) {
+  #app .kp-score-layout { grid-template-columns: minmax(0,1fr) minmax(16rem, 25%); grid-template-areas: "intro summary" "criteria summary" "decision summary"; gap: 1.25rem clamp(1rem,2vw,2rem); }
+  #app .kp-score-summary { position: sticky; top: 9rem; }
+  #app .kp-rubric-scale { display: grid; }
+}
+@media (max-width: 850px) {
+  #app .kp-queue-table, #app .kp-queue-table tbody { display: block; }
+  #app .kp-queue-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  #app .kp-queue-table tr { display: grid; gap: .5rem; padding: 1rem; border-top: 1px solid var(--sheet-line); }
+  #app .kp-queue-table tbody tr > :is(th,td) { display: block; padding: 0; border: none; }
+  #app .kp-queue-table tbody tr > td[data-label] { display: grid; grid-template-columns: 7.3rem minmax(0,1fr); gap: .5rem; align-items: start; justify-items: start; }
+  #app .kp-queue-table td[data-label]::before { content: attr(data-label); color: var(--sheet-muted); font-size: .875rem; }
+  #app .kp-queue-table .kp-queue-action { margin-top: .25rem; }
+  #app .kp-rubric-identity { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+@media (max-width: 520px) {
+  #app .kp-queue-heading { align-items: start; }
+  #app .kp-heading-icon { width: 2.75rem; height: 2.75rem; }
+  #app .kp-queue-filters { gap: .2rem; }
+  #app .kp-queue-filters button { padding-inline: .55rem; }
+  #app .kp-queue .k-row-action { width: 100%; }
+  #app .kp-score-workbench { padding: .85rem; }
+  #app .kp-mark-row { padding-inline: .65rem; }
+  #app .kp-rubric-sheet > summary span:last-child { white-space: normal; }
+}
+@media (forced-colors: active) {
+  #app .kp-score-choice input:checked + span { border: 3px solid Highlight; color: HighlightText; background: Highlight; }
+}

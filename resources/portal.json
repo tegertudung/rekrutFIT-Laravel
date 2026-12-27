@@ -1,0 +1,1749 @@
+{
+  "meta": {
+    "language": "id",
+    "audience": "Calon dosen luar biasa FIT Telkom University",
+    "status": "Prototipe desain",
+    "notice": "Data lowongan, jadwal, kandidat, dan status lamaran adalah simulasi untuk kebutuhan desain.",
+    "productionBoundary": "Tidak terhubung ke sistem rekrutmen, autentikasi, penyimpanan berkas, atau basis data produksi.",
+    "programFocusBoundary": "Ringkasan bidang dan keahlian merupakan contoh pengelompokan untuk prototipe; validasi bersama SDM dan Prodi sebelum digunakan.",
+    "bannerBoundary": "Gunakan foto dekanat dari aset pengguna sebagai banner. Jangan menyatakan identitas atau jabatan seseorang masih berlaku tanpa verifikasi."
+  },
+  "announcements": [
+    {
+      "id": "document-guide-20261014",
+      "title": "Siapkan dokumen sebelum melamar",
+      "summary": "Persiapkan CV, ijazah terakhir, dan transkrip nilai. Periksa persyaratan setiap lowongan agar berkas Anda sesuai kebutuhan Program Studi.",
+      "publishedAt": "2026-10-14",
+      "icon": "files",
+      "route": "faq",
+      "actionLabel": "Buka panduan",
+      "isDemo": true
+    },
+    {
+      "id": "selection-guide-20261014",
+      "title": "Kenali alur seleksi dosen",
+      "summary": "Lamaran masuk ke SDM dan dapat dilihat Kaprodi. SDM memeriksa administrasi. Setelah berkas disetujui, Kaprodi meninjau kesesuaian kualifikasi, menjadwalkan microteaching, dan menyampaikan hasilnya kepada pelamar dan SDM. Jika pelamar lolos, SDM menyampaikan informasi tanda tangan PKS, lalu kode dosen.",
+      "publishedAt": "2026-10-14",
+      "icon": "route",
+      "route": "prototype-guide",
+      "actionLabel": "Lihat alur seleksi",
+      "isDemo": true
+    }
+  ],
+  "brand": {
+    "title": "rekrutFIT",
+    "subtitle": "Rekrutmen Dosen Luar Biasa",
+    "sidebarOrganization": "Fakultas Ilmu Terapan",
+    "heroEyebrow": "Berkarya bersama FIT",
+    "heroTitle": "Bagikan keahlian.\nBentuk masa depan.",
+    "heroDescription": "Temukan program studi yang sesuai dengan pengalaman Anda dan mulai perjalanan sebagai dosen luar biasa.",
+    "heroCta": "Jelajahi Prodi",
+    "sidebarItems": [
+      "Dashboard",
+      "Lowongan Dosen",
+      "Lamaran Saya",
+      "FAQ & Bantuan",
+      "Profil Saya"
+    ],
+    "demoBadge": "Pratinjau rekrutmen · Data demo"
+  },
+  "categories": [
+    {
+      "id": "all",
+      "label": "Semua Prodi",
+      "description": "Jelajahi seluruh program studi"
+    },
+    {
+      "id": "computing",
+      "label": "Komputasi & Data",
+      "description": "Aplikasi, sistem, dan data"
+    },
+    {
+      "id": "engineering",
+      "label": "Teknik & Kreatif",
+      "description": "Komunikasi dan media digital"
+    },
+    {
+      "id": "business",
+      "label": "Bisnis & Hospitality",
+      "description": "Bisnis dan pengalaman layanan"
+    }
+  ],
+  "programs": [
+    {
+      "id": "telekomunikasi",
+      "officialName": "D3 Teknologi Telekomunikasi",
+      "displayLabel": "Teknologi Telekomunikasi",
+      "level": "D3",
+      "category": "Teknik & Kreatif",
+      "focus": "Konektivitas, jaringan, dan sistem komunikasi.",
+      "expertiseChips": [
+        "Jaringan komputer",
+        "Komunikasi digital",
+        "Internet of Things"
+      ],
+      "sampleOpeningLabel": "Contoh peluang mengajar · Data demo",
+      "openingIsDemo": true,
+      "openingCta": "Lihat peluang",
+      "applicationCta": "Lamar Prodi ini",
+      "cardTheme": "orange",
+      "shortLabel": "TT"
+    },
+    {
+      "id": "rpla",
+      "officialName": "D3 Rekayasa Perangkat Lunak Aplikasi",
+      "displayLabel": "Rekayasa Perangkat Lunak Aplikasi",
+      "level": "D3",
+      "category": "Komputasi & Data",
+      "focus": "Pengembangan aplikasi untuk kebutuhan nyata.",
+      "expertiseChips": [
+        "Pemrograman web",
+        "Aplikasi mobile",
+        "Rekayasa perangkat lunak"
+      ],
+      "sampleOpeningLabel": "Contoh peluang mengajar · Data demo",
+      "openingIsDemo": true,
+      "openingCta": "Lihat peluang",
+      "applicationCta": "Lamar Prodi ini",
+      "cardTheme": "blue",
+      "shortLabel": "RPLA"
+    },
+    {
+      "id": "sistem-informasi",
+      "officialName": "D3 Sistem Informasi",
+      "displayLabel": "Sistem Informasi",
+      "level": "D3",
+      "category": "Komputasi & Data",
+      "focus": "Sistem digital yang menghubungkan data dan proses bisnis.",
+      "expertiseChips": [
+        "Analisis sistem",
+        "Basis data",
+        "Proses bisnis"
+      ],
+      "sampleOpeningLabel": "Contoh peluang mengajar · Data demo",
+      "openingIsDemo": true,
+      "openingCta": "Lihat peluang",
+      "applicationCta": "Lamar Prodi ini",
+      "cardTheme": "teal",
+      "shortLabel": "SI"
+    },
+    {
+      "id": "sia",
+      "officialName": "D3 Sistem Informasi Akuntansi",
+      "displayLabel": "Sistem Informasi Akuntansi",
+      "level": "D3",
+      "category": "Bisnis & Hospitality",
+      "focus": "Akuntansi dan sistem informasi untuk bisnis.",
+      "expertiseChips": [
+        "Akuntansi digital",
+        "Sistem informasi",
+        "Analisis keuangan"
+      ],
+      "sampleOpeningLabel": "Contoh peluang mengajar · Data demo",
+      "openingIsDemo": true,
+      "openingCta": "Lihat peluang",
+      "applicationCta": "Lamar Prodi ini",
+      "cardTheme": "rose",
+      "shortLabel": "SIA"
+    },
+    {
+      "id": "teknologi-komputer",
+      "officialName": "D3 Teknologi Komputer",
+      "displayLabel": "Teknologi Komputer",
+      "level": "D3",
+      "category": "Komputasi & Data",
+      "focus": "Perangkat komputasi, jaringan, dan sistem tertanam.",
+      "expertiseChips": [
+        "Sistem tertanam",
+        "Jaringan komputer",
+        "Internet of Things"
+      ],
+      "sampleOpeningLabel": "Contoh peluang mengajar · Data demo",
+      "openingIsDemo": true,
+      "openingCta": "Lihat peluang",
+      "applicationCta": "Lamar Prodi ini",
+      "cardTheme": "forest",
+      "shortLabel": "TK"
+    },
+    {
+      "id": "manajemen-pemasaran",
+      "officialName": "D3 Manajemen Pemasaran",
+      "displayLabel": "Manajemen Pemasaran",
+      "level": "D3",
+      "category": "Bisnis & Hospitality",
+      "focus": "Strategi pemasaran di era digital.",
+      "expertiseChips": [
+        "Pemasaran digital",
+        "Perilaku konsumen",
+        "Komunikasi pemasaran"
+      ],
+      "sampleOpeningLabel": "Contoh peluang mengajar · Data demo",
+      "openingIsDemo": true,
+      "openingCta": "Lihat peluang",
+      "applicationCta": "Lamar Prodi ini",
+      "cardTheme": "green",
+      "shortLabel": "Digital Marketing"
+    },
+    {
+      "id": "perhotelan",
+      "officialName": "D3 Perhotelan",
+      "displayLabel": "Perhotelan",
+      "level": "D3",
+      "category": "Bisnis & Hospitality",
+      "focus": "Layanan hospitality dan pengalaman tamu.",
+      "expertiseChips": [
+        "Operasional hotel",
+        "Layanan tamu",
+        "Kuliner"
+      ],
+      "sampleOpeningLabel": "Contoh peluang mengajar · Data demo",
+      "openingIsDemo": true,
+      "openingCta": "Lihat peluang",
+      "applicationCta": "Lamar Prodi ini",
+      "cardTheme": "coral",
+      "shortLabel": "Perhotelan"
+    },
+    {
+      "id": "multimedia",
+      "officialName": "S1 Terapan Teknologi Rekayasa Multimedia",
+      "displayLabel": "Teknologi Rekayasa Multimedia",
+      "level": "S1 Terapan",
+      "category": "Teknik & Kreatif",
+      "focus": "Teknologi dan kreativitas untuk pengalaman digital.",
+      "expertiseChips": [
+        "Produksi multimedia",
+        "Desain interaktif",
+        "Teknologi media"
+      ],
+      "sampleOpeningLabel": "Contoh peluang mengajar · Data demo",
+      "openingIsDemo": true,
+      "openingCta": "Lihat peluang",
+      "applicationCta": "Lamar Prodi ini",
+      "cardTheme": "gold",
+      "shortLabel": "TRM"
+    },
+    {
+      "id": "sikc",
+      "officialName": "S1 Terapan Sistem Informasi Kota Cerdas",
+      "displayLabel": "Sistem Informasi Kota Cerdas",
+      "level": "S1 Terapan",
+      "category": "Komputasi & Data",
+      "focus": "Sistem informasi untuk ekosistem kota cerdas.",
+      "expertiseChips": [
+        "Data perkotaan",
+        "Sistem informasi",
+        "Internet of Things"
+      ],
+      "sampleOpeningLabel": "Contoh peluang mengajar · Data demo",
+      "openingIsDemo": true,
+      "openingCta": "Lihat peluang",
+      "applicationCta": "Lamar Prodi ini",
+      "cardTheme": "yellow",
+      "shortLabel": "SIKC"
+    },
+    {
+      "id": "rti",
+      "officialName": "S2 Terapan Rekayasa Teknologi Informasi",
+      "displayLabel": "Rekayasa Teknologi Informasi",
+      "level": "S2 Terapan",
+      "category": "Komputasi & Data",
+      "focus": "Solusi teknologi informasi untuk tantangan terapan.",
+      "expertiseChips": [
+        "Rekayasa TI",
+        "Analisis data",
+        "Transformasi digital"
+      ],
+      "sampleOpeningLabel": "Contoh peluang mengajar · Data demo",
+      "openingIsDemo": true,
+      "openingCta": "Lihat peluang",
+      "applicationCta": "Lamar Prodi ini",
+      "cardTheme": "red",
+      "shortLabel": "RTI",
+      "minimumEducation": "S3 — Doktor"
+    }
+  ],
+  "applicationStages": [
+    {
+      "id": "submitted",
+      "name": "Kirim lamaran",
+      "actor": "Pelamar",
+      "detail": "Kirim data dan dokumen sesuai persyaratan lowongan. Lamaran langsung diterima SDM dan dapat dilihat Kaprodi.",
+      "prototypeScreen": "Lamaran Saya"
+    },
+    {
+      "id": "administration",
+      "name": "Pemeriksaan administrasi",
+      "actor": "SDM FIT",
+      "detail": "SDM FIT memeriksa data dan dokumen pelamar. Kaprodi dapat melihat lamaran selama pemeriksaan berlangsung.",
+      "prototypeScreen": "Lamaran Saya"
+    },
+    {
+      "id": "administration-result",
+      "name": "Hasil administrasi",
+      "actor": "SDM FIT",
+      "detail": "Pelamar melihat hasil administrasi dari SDM FIT. Jika lolos, Kaprodi meninjau kualifikasi sesuai kebutuhan lowongan, lalu menjadwalkan microteaching. Jika perlu perbaikan, lengkapi berkas sesuai catatan SDM. Jika tidak lolos, proses lamaran berakhir pada tahap administrasi.",
+      "prototypeScreen": "Lamaran Saya"
+    },
+    {
+      "id": "interview",
+      "name": "Microteaching",
+      "actor": "Kaprodi & pelamar",
+      "detail": "Setelah administrasi disetujui SDM, Kaprodi menjadwalkan dan melaksanakan microteaching. Pelamar mengonfirmasi hadir dan menyiapkan materi sesuai arahan.",
+      "prototypeScreen": "Lamaran Saya"
+    },
+    {
+      "id": "result",
+      "name": "Hasil seleksi",
+      "actor": "Kaprodi",
+      "detail": "Kaprodi menilai dan mengumumkan hasil microteaching. Jika pelamar lolos, SDM langsung menyampaikan informasi tanda tangan PKS.",
+      "prototypeScreen": "Lamaran Saya"
+    },
+    {
+      "id": "contract",
+      "name": "Informasi tanda tangan PKS",
+      "actor": "SDM FIT & pelamar",
+      "detail": "Pelamar yang lolos microteaching menerima informasi penandatanganan PKS dari SDM. Rinciannya dapat dilihat di progres lamaran.",
+      "prototypeScreen": "Lamaran Saya"
+    },
+    {
+      "id": "activation",
+      "name": "Pemberitahuan kode dosen",
+      "actor": "SDM FIT",
+      "detail": "Setelah menyampaikan informasi tanda tangan PKS, SDM mengirim kode dosen kepada pelamar. Kode tampil pada progres dan notifikasi pelamar.",
+      "prototypeScreen": "Lamaran Saya"
+    }
+  ],
+  "formSteps": [
+    "Pilih lowongan",
+    "Data pelamar",
+    "Dokumen",
+    "Tinjau & kirim"
+  ],
+  "profileFields": [
+    {
+      "id": "photo",
+      "label": "Foto profil",
+      "kind": "image-upload",
+      "hint": "Pilih foto yang jelas. Anda dapat mengatur posisi dan memotong foto."
+    },
+    {
+      "id": "name",
+      "label": "Nama lengkap",
+      "kind": "text"
+    },
+    {
+      "id": "email",
+      "label": "Email",
+      "kind": "email"
+    },
+    {
+      "id": "phone",
+      "label": "Nomor telepon",
+      "kind": "tel"
+    },
+    {
+      "id": "city",
+      "label": "Kota domisili",
+      "kind": "text"
+    },
+    {
+      "id": "education",
+      "label": "Pendidikan terakhir",
+      "kind": "select",
+      "options": [
+        "S2 — Magister",
+        "S3 — Doktor"
+      ],
+      "hint": "Pendidikan minimal S2 — Magister; lowongan S2 Terapan mensyaratkan S3 — Doktor."
+    },
+    {
+      "id": "major",
+      "label": "Program studi / bidang pendidikan",
+      "kind": "text"
+    },
+    {
+      "id": "institution",
+      "label": "Institusi pendidikan",
+      "kind": "text"
+    },
+    {
+      "id": "expertise",
+      "label": "Bidang keahlian",
+      "kind": "multi-value"
+    },
+    {
+      "id": "experience",
+      "label": "Pengalaman profesional / mengajar",
+      "kind": "textarea"
+    },
+    {
+      "id": "portfolio",
+      "label": "Tautan portofolio",
+      "kind": "url",
+      "optional": true
+    }
+  ],
+  "documentExamples": [
+    {
+      "id": "cv",
+      "label": "Curriculum vitae",
+      "exampleRequirement": true
+    },
+    {
+      "id": "degree",
+      "label": "Ijazah pendidikan terakhir",
+      "exampleRequirement": true
+    },
+    {
+      "id": "transcript",
+      "label": "Transkrip nilai",
+      "exampleRequirement": true
+    },
+    {
+      "id": "supporting",
+      "label": "Sertifikat / portofolio pendukung",
+      "exampleRequirement": true,
+      "optionalInPrototype": true
+    }
+  ],
+  "documentNotice": "Daftar ini merupakan contoh. Persyaratan mengikuti lowongan yang diterbitkan Kaprodi. SDM FIT memeriksa berkas pelamar berdasarkan persyaratan tersebut.",
+  "faq": [
+    {
+      "id": "account",
+      "topic": "Akun & Profil",
+      "question": "Bagaimana cara masuk atau membuat akun?",
+      "answer": "Dashboard dan daftar lowongan dapat dibuka langsung. Untuk mengajukan lamaran atau membuka profil, pilih Masuk dan isi email serta kata sandi Anda. Jika belum memiliki akun, pilih Buat akun pelamar dan lengkapi formulir. Pada versi pratinjau, pendaftaran dan login menggunakan sesi simulasi; gunakan akun contoh untuk mencoba aplikasi."
+    },
+    {
+      "id": "photo",
+      "topic": "Akun & Profil",
+      "question": "Bagaimana cara mengubah profil dan foto?",
+      "answer": "Buka menu akun di kanan atas, lalu pilih Edit Profil. Perbarui data yang diperlukan. Untuk foto, pilih Unggah foto, atur posisi dan perbesarannya, lalu simpan. Tekan Simpan perubahan untuk menerapkan pembaruan profil."
+    },
+    {
+      "id": "expertise",
+      "topic": "Akun & Profil",
+      "question": "Bagaimana cara mengisi bidang keahlian?",
+      "answer": "Ketik bidang keahlian Anda langsung pada kolom Bidang keahlian di profil atau formulir lamaran. Anda dapat menulis lebih dari satu bidang dengan memisahkannya menggunakan koma. Kolom ini merupakan isian bebas."
+    },
+    {
+      "id": "program",
+      "topic": "Melamar",
+      "question": "Bagaimana cara mencari dan menyaring lowongan?",
+      "answer": "Lowongan yang diterbitkan Kaprodi langsung tersedia di Portal Pelamar. Buka Lowongan Dosen, lalu ketik kata kunci pada kolom pencarian. Gunakan tab kategori atau Filter lanjutan untuk memilih Program Studi dan waktu mengajar. Pilih Reset filter untuk menampilkan seluruh lowongan kembali."
+    },
+    {
+      "id": "apply",
+      "topic": "Melamar",
+      "question": "Bagaimana cara mengisi dan mengirim lamaran?",
+      "answer": "Buka detail lowongan, pilih Lamar lowongan ini, lalu lengkapi Data pelamar. Lanjutkan ke Dokumen untuk memilih berkas, kemudian buka Tinjau lamaran. Periksa isian, centang konfirmasi peninjauan, lalu tekan Kirim lamaran. Lamaran diterima SDM dan dapat dilihat Kaprodi. SDM memeriksa administrasi. Setelah berkas lolos, Kaprodi meninjau kualifikasi dan menjadwalkan microteaching."
+    },
+    {
+      "id": "draft",
+      "topic": "Melamar",
+      "question": "Bagaimana cara menyimpan dan melanjutkan draf?",
+      "answer": "Pada langkah Data pelamar, tekan Simpan draf. Untuk melanjutkan, buka Lamaran Saya, pilih kategori Draf, lalu tekan Lanjutkan draf. Pada pratinjau ini, draf hanya tersedia selama halaman tetap terbuka."
+    },
+    {
+      "id": "documents",
+      "topic": "Dokumen",
+      "question": "Bagaimana cara mengunggah dokumen lamaran?",
+      "answer": "Pada langkah Dokumen, pilih baris dokumen yang ingin diisi, lalu pilih berkas PDF dari perangkat Anda. Batas ukuran adalah 5 MB per berkas. Nama berkas akan tampil setelah dipilih. Pilih kembali baris dokumen untuk menggantinya sebelum lamaran dikirim."
+    },
+    {
+      "id": "jad",
+      "topic": "Dokumen",
+      "question": "Bagaimana cara menambahkan dan melihat berkas JAD?",
+      "answer": "Buka bagian Berkas JAD pada langkah Dokumen, halaman progres, atau Berkas lamaran. Tekan Unggah berkas JAD dan pilih PDF maksimal 5 MB. Setelah berkas dipilih, gunakan Lihat PDF untuk membukanya dan Unduh PDF untuk mengunduhnya. JAD bersifat opsional. Tombol Ganti atau Hapus muncul saat berkas masih dapat diubah."
+    },
+    {
+      "id": "file-error",
+      "topic": "Dokumen",
+      "question": "Apa yang harus dilakukan jika berkas tidak dapat dipilih?",
+      "answer": "Periksa format dan ukuran berkas sesuai keterangan pada kolom unggahan. Dokumen lamaran dan JAD menggunakan PDF maksimal 5 MB. Pastikan PDF tidak kosong, dapat dibuka di perangkat, dan bukan berkas lain yang hanya diubah namanya menjadi .pdf. Pilih kembali berkas setelah diperbaiki."
+    },
+    {
+      "id": "status",
+      "topic": "Melamar",
+      "question": "Di mana saya melihat status dan catatan lamaran?",
+      "answer": "Buka Lamaran Saya, lalu tekan Lihat progres pada lamaran yang ingin diperiksa. Halaman detail menampilkan tahap saat ini, catatan pemeriksaan SDM, jadwal dan hasil microteaching Kaprodi, serta informasi tanda tangan PKS dan pemberitahuan kode dosen. Gunakan kategori pada Lamaran Saya untuk menyaring daftar."
+    },
+    {
+      "id": "revision",
+      "topic": "Dokumen",
+      "question": "Bagaimana cara mengirim perbaikan berkas?",
+      "answer": "Buka detail lamaran yang berstatus Perlu perbaikan. Baca catatan SDM, unggah dokumen perbaikan sesuai format dan batas ukuran yang tertera, lalu tekan Kirim perbaikan ke SDM. Berkas akan diperiksa kembali sebelum Kaprodi dapat menjadwalkan microteaching."
+    },
+    {
+      "id": "schedule-material",
+      "topic": "Melamar",
+      "question": "Bagaimana melihat jadwal dan mengunggah materi microteaching?",
+      "answer": "Buka progres lamaran. Setelah lolos administrasi SDM dan Kaprodi menerbitkan jadwal, tanggal, waktu, dan lokasi tampil pada bagian Jadwal microteaching. Pada bagian Materi mengajar, pilih berkas PDF atau PPTX maksimal 10 MB. Gunakan Konfirmasi hadir untuk mencatat kehadiran atau formulir perubahan jadwal jika tombol tersebut tersedia."
+    },
+    {
+      "id": "feature-guide",
+      "topic": "Penggunaan Aplikasi",
+      "question": "Bagaimana cara membuka panduan fitur?",
+      "answer": "Tekan Panduan fitur di bagian atas portal pelamar. Gunakan tombol berikutnya dan sebelumnya untuk menelusuri penjelasan menu. Tekan Selesai, tombol tutup, atau Escape untuk keluar dari panduan."
+    },
+    {
+      "id": "preview-session",
+      "topic": "Penggunaan Aplikasi",
+      "question": "Apakah data saya dapat digunakan untuk lowongan lain?",
+      "answer": "Ya. Simpan profil atau lanjutkan formulir lamaran agar data dan berkas menjadi default saat memilih lowongan lain. Isian tetap dapat diedit. Sesuaikan surat lamaran dan periksa kembali persyaratan serta informasi jadwal yang tercantum pada detail lowongan. Pada pratinjau ini, default tersimpan pada browser yang sama dan dimuat setelah masuk dengan email yang sama. Draf, status seleksi, dan riwayat lamaran masih mengikuti sesi pratinjau. Jika penyimpanan browser tidak tersedia atau dihapus, data perlu diisi kembali. Gunakan data contoh."
+    }
+  ],
+  "auth": {
+    "loginTitle": "Selamat datang kembali",
+    "loginDescription": "Masuk untuk melanjutkan perjalanan mengajar Anda.",
+    "registerTitle": "Mulai perjalanan Anda bersama FIT",
+    "registerDescription": "Buat akun untuk menemukan peluang mengajar dan mengelola lamaran.",
+    "registerFields": [
+      "Nama lengkap",
+      "Email",
+      "Kata sandi",
+      "Konfirmasi kata sandi"
+    ],
+    "loginFields": [
+      "Email",
+      "Kata sandi"
+    ],
+    "loginCta": "Masuk",
+    "registerCta": "Buat akun",
+    "forgotPasswordLink": "Lupa kata sandi?",
+    "passwordVisibility": "Tampilkan kata sandi",
+    "demoHint": "Tampilan autentikasi ini merupakan prototipe."
+  },
+  "profilePhoto": {
+    "dialogTitle": "Atur foto profil",
+    "dialogDescription": "Geser foto untuk memilih bagian yang ingin ditampilkan.",
+    "upload": "Unggah foto",
+    "replace": "Ganti foto",
+    "remove": "Hapus foto",
+    "zoom": "Perbesar",
+    "cancel": "Batal",
+    "save": "Simpan foto"
+  },
+  "labels": {
+    "draft": "Draf",
+    "submitted": "Terkirim",
+    "administrative": "Pemeriksaan administrasi SDM",
+    "needsRevision": "Perlu perbaikan",
+    "academic": "Penilaian microteaching",
+    "accepted": "Lolos seleksi",
+    "notAccepted": "Belum lolos seleksi",
+    "demo": "Data demo"
+  },
+  "assets": {
+    "fitLogo": "/assets/fit-faculty-id.png",
+    "fitWordmark": "/assets/fit-faculty-id.png",
+    "universityLogo": "/assets/telkom-university-id.png",
+    "deanBanner": "assets/dekanat-banner.png",
+    "deanPoster": "assets/dekanat-poster-periode-sebelumnya.png",
+    "logo-telekomunikasi": "assets/D3_Teknologi_Telekomunikasi_arsip.png",
+    "logo-rpla": "assets/D3_Rekayasa_Perangkat_Lunak_Aplikasi.png",
+    "logo-sistem-informasi": "assets/D3_Sistem_Informasi.png",
+    "logo-sia": "assets/D3_Sistem_Informasi_Akuntansi.png",
+    "logo-teknologi-komputer": "assets/D3_Teknologi_Komputer.png",
+    "logo-manajemen-pemasaran": "assets/D3_Digital_Marketing_resolusi_besar_2021.png",
+    "logo-perhotelan": "assets/D3_Perhotelan.png",
+    "logo-multimedia": "assets/S1_Terapan_TRM_simbol.png",
+    "logo-rti": "assets/S2_Terapan_Rekayasa_Teknologi_Informasi.png",
+    "logo-sikc": "assets/S1_Terapan_Sistem_Informasi_Kota_Cerdas.png"
+  },
+  "screens": [
+    {
+      "id": "prototype-guide",
+      "name": "Panduan / Mulai prototipe"
+    },
+    {
+      "id": "dashboard",
+      "name": "Dashboard"
+    },
+    {
+      "id": "programs",
+      "name": "Program Studi / all"
+    },
+    {
+      "id": "applications",
+      "name": "Lamaran Saya"
+    },
+    {
+      "id": "applications-empty",
+      "name": "Lamaran Saya / kosong"
+    },
+    {
+      "id": "needs-repair",
+      "name": "Status / Perlu perbaikan"
+    },
+    {
+      "id": "interview",
+      "name": "Status / Undangan seleksi"
+    },
+    {
+      "id": "accepted",
+      "name": "Status / Lolos seleksi"
+    },
+    {
+      "id": "rejected",
+      "name": "Status / Tidak lolos seleksi"
+    },
+    {
+      "id": "login",
+      "name": "01 · Login"
+    },
+    {
+      "id": "register",
+      "name": "02 · Register"
+    },
+    {
+      "id": "forgot",
+      "name": "03 · Lupa Kata Sandi"
+    },
+    {
+      "id": "register-success",
+      "name": "04 · Akun Berhasil Dibuat"
+    },
+    {
+      "id": "forgot-success",
+      "name": "05 · Tautan Reset Terkirim"
+    },
+    {
+      "id": "profile",
+      "name": "07 · Profil Saya"
+    },
+    {
+      "id": "profile-saved",
+      "name": "08 · Profil Tersimpan"
+    },
+    {
+      "id": "photo-edit",
+      "name": "09 · Edit Foto Profil"
+    },
+    {
+      "id": "faq",
+      "name": "10 · FAQ & Bantuan"
+    },
+    {
+      "id": "faq-open",
+      "name": "11 · FAQ · Jawaban 1"
+    },
+    {
+      "id": "faq-open-2",
+      "name": "11 · FAQ · Jawaban 2"
+    },
+    {
+      "id": "faq-open-3",
+      "name": "11 · FAQ · Jawaban 3"
+    },
+    {
+      "id": "faq-open-4",
+      "name": "11 · FAQ · Jawaban 4"
+    },
+    {
+      "id": "faq-open-5",
+      "name": "11 · FAQ · Jawaban 5"
+    },
+    {
+      "id": "faq-open-6",
+      "name": "11 · FAQ · Jawaban 6"
+    },
+    {
+      "id": "lowongan",
+      "name": "Lowongan Dosen"
+    },
+    {
+      "id": "lowongan-rpla-web",
+      "name": "Detail lowongan / Pemrograman Web"
+    },
+    {
+      "id": "apply-rpla-web-professional",
+      "name": "Pemrograman Web / Data pelamar"
+    },
+    {
+      "id": "apply-rpla-web-documents",
+      "name": "Pemrograman Web / Dokumen"
+    },
+    {
+      "id": "apply-rpla-web-review",
+      "name": "Pemrograman Web / Tinjau & kirim"
+    },
+    {
+      "id": "submitted-rpla-web",
+      "name": "Lamaran terkirim / Pemrograman Web"
+    },
+    {
+      "id": "status-rpla-web",
+      "name": "Status / Pemrograman Web"
+    },
+    {
+      "id": "lowongan-rpla-mobile",
+      "name": "Detail lowongan / Pengembangan Aplikasi Mobile"
+    },
+    {
+      "id": "apply-rpla-mobile-professional",
+      "name": "Pengembangan Aplikasi Mobile / Data pelamar"
+    },
+    {
+      "id": "apply-rpla-mobile-documents",
+      "name": "Pengembangan Aplikasi Mobile / Dokumen"
+    },
+    {
+      "id": "apply-rpla-mobile-review",
+      "name": "Pengembangan Aplikasi Mobile / Tinjau & kirim"
+    },
+    {
+      "id": "submitted-rpla-mobile",
+      "name": "Lamaran terkirim / Pengembangan Aplikasi Mobile"
+    },
+    {
+      "id": "status-rpla-mobile",
+      "name": "Status / Pengembangan Aplikasi Mobile"
+    },
+    {
+      "id": "lowongan-si-data",
+      "name": "Detail lowongan / Algoritma Pemrograman"
+    },
+    {
+      "id": "apply-si-data-professional",
+      "name": "Algoritma Pemrograman / Data pelamar"
+    },
+    {
+      "id": "apply-si-data-documents",
+      "name": "Algoritma Pemrograman / Dokumen"
+    },
+    {
+      "id": "apply-si-data-review",
+      "name": "Algoritma Pemrograman / Tinjau & kirim"
+    },
+    {
+      "id": "submitted-si-data",
+      "name": "Lamaran terkirim / Algoritma Pemrograman"
+    },
+    {
+      "id": "status-si-data",
+      "name": "Status / Algoritma Pemrograman"
+    },
+    {
+      "id": "lowongan-si-business",
+      "name": "Detail lowongan / Proses Bisnis Digital"
+    },
+    {
+      "id": "apply-si-business-professional",
+      "name": "Proses Bisnis Digital / Data pelamar"
+    },
+    {
+      "id": "apply-si-business-documents",
+      "name": "Proses Bisnis Digital / Dokumen"
+    },
+    {
+      "id": "apply-si-business-review",
+      "name": "Proses Bisnis Digital / Tinjau & kirim"
+    },
+    {
+      "id": "submitted-si-business",
+      "name": "Lamaran terkirim / Proses Bisnis Digital"
+    },
+    {
+      "id": "status-si-business",
+      "name": "Status / Proses Bisnis Digital"
+    },
+    {
+      "id": "lowongan-sia-accounting",
+      "name": "Detail lowongan / Akuntansi Digital"
+    },
+    {
+      "id": "apply-sia-accounting-professional",
+      "name": "Akuntansi Digital / Data pelamar"
+    },
+    {
+      "id": "apply-sia-accounting-documents",
+      "name": "Akuntansi Digital / Dokumen"
+    },
+    {
+      "id": "apply-sia-accounting-review",
+      "name": "Akuntansi Digital / Tinjau & kirim"
+    },
+    {
+      "id": "submitted-sia-accounting",
+      "name": "Lamaran terkirim / Akuntansi Digital"
+    },
+    {
+      "id": "status-sia-accounting",
+      "name": "Status / Akuntansi Digital"
+    },
+    {
+      "id": "lowongan-tk-iot",
+      "name": "Detail lowongan / Internet of Things"
+    },
+    {
+      "id": "apply-tk-iot-professional",
+      "name": "Internet of Things / Data pelamar"
+    },
+    {
+      "id": "apply-tk-iot-documents",
+      "name": "Internet of Things / Dokumen"
+    },
+    {
+      "id": "apply-tk-iot-review",
+      "name": "Internet of Things / Tinjau & kirim"
+    },
+    {
+      "id": "submitted-tk-iot",
+      "name": "Lamaran terkirim / Internet of Things"
+    },
+    {
+      "id": "status-tk-iot",
+      "name": "Status / Internet of Things"
+    },
+    {
+      "id": "lowongan-telecom-network",
+      "name": "Detail lowongan / Jaringan & Komunikasi Digital"
+    },
+    {
+      "id": "apply-telecom-network-professional",
+      "name": "Jaringan & Komunikasi Digital / Data pelamar"
+    },
+    {
+      "id": "apply-telecom-network-documents",
+      "name": "Jaringan & Komunikasi Digital / Dokumen"
+    },
+    {
+      "id": "apply-telecom-network-review",
+      "name": "Jaringan & Komunikasi Digital / Tinjau & kirim"
+    },
+    {
+      "id": "submitted-telecom-network",
+      "name": "Lamaran terkirim / Jaringan & Komunikasi Digital"
+    },
+    {
+      "id": "status-telecom-network",
+      "name": "Status / Jaringan & Komunikasi Digital"
+    },
+    {
+      "id": "lowongan-marketing-digital",
+      "name": "Detail lowongan / Pemasaran Digital"
+    },
+    {
+      "id": "apply-marketing-digital-professional",
+      "name": "Pemasaran Digital / Data pelamar"
+    },
+    {
+      "id": "apply-marketing-digital-documents",
+      "name": "Pemasaran Digital / Dokumen"
+    },
+    {
+      "id": "apply-marketing-digital-review",
+      "name": "Pemasaran Digital / Tinjau & kirim"
+    },
+    {
+      "id": "submitted-marketing-digital",
+      "name": "Lamaran terkirim / Pemasaran Digital"
+    },
+    {
+      "id": "status-marketing-digital",
+      "name": "Status / Pemasaran Digital"
+    },
+    {
+      "id": "lowongan-hotel-hospitality",
+      "name": "Detail lowongan / Operasional Hospitality"
+    },
+    {
+      "id": "apply-hotel-hospitality-professional",
+      "name": "Operasional Hospitality / Data pelamar"
+    },
+    {
+      "id": "apply-hotel-hospitality-documents",
+      "name": "Operasional Hospitality / Dokumen"
+    },
+    {
+      "id": "apply-hotel-hospitality-review",
+      "name": "Operasional Hospitality / Tinjau & kirim"
+    },
+    {
+      "id": "submitted-hotel-hospitality",
+      "name": "Lamaran terkirim / Operasional Hospitality"
+    },
+    {
+      "id": "status-hotel-hospitality",
+      "name": "Status / Operasional Hospitality"
+    },
+    {
+      "id": "lowongan-multimedia-interactive",
+      "name": "Detail lowongan / Desain Media Interaktif"
+    },
+    {
+      "id": "apply-multimedia-interactive-professional",
+      "name": "Desain Media Interaktif / Data pelamar"
+    },
+    {
+      "id": "apply-multimedia-interactive-documents",
+      "name": "Desain Media Interaktif / Dokumen"
+    },
+    {
+      "id": "apply-multimedia-interactive-review",
+      "name": "Desain Media Interaktif / Tinjau & kirim"
+    },
+    {
+      "id": "submitted-multimedia-interactive",
+      "name": "Lamaran terkirim / Desain Media Interaktif"
+    },
+    {
+      "id": "status-multimedia-interactive",
+      "name": "Status / Desain Media Interaktif"
+    },
+    {
+      "id": "lowongan-sikc-data",
+      "name": "Detail lowongan / Sistem Informasi Kota Cerdas"
+    },
+    {
+      "id": "apply-sikc-data-professional",
+      "name": "Sistem Informasi Kota Cerdas / Data pelamar"
+    },
+    {
+      "id": "apply-sikc-data-documents",
+      "name": "Sistem Informasi Kota Cerdas / Dokumen"
+    },
+    {
+      "id": "apply-sikc-data-review",
+      "name": "Sistem Informasi Kota Cerdas / Tinjau & kirim"
+    },
+    {
+      "id": "submitted-sikc-data",
+      "name": "Lamaran terkirim / Sistem Informasi Kota Cerdas"
+    },
+    {
+      "id": "status-sikc-data",
+      "name": "Status / Sistem Informasi Kota Cerdas"
+    },
+    {
+      "id": "lowongan-rti-ai",
+      "name": "Detail lowongan / Rekayasa Data & AI Terapan"
+    },
+    {
+      "id": "apply-rti-ai-professional",
+      "name": "Rekayasa Data & AI Terapan / Data pelamar"
+    },
+    {
+      "id": "apply-rti-ai-documents",
+      "name": "Rekayasa Data & AI Terapan / Dokumen"
+    },
+    {
+      "id": "apply-rti-ai-review",
+      "name": "Rekayasa Data & AI Terapan / Tinjau & kirim"
+    },
+    {
+      "id": "submitted-rti-ai",
+      "name": "Lamaran terkirim / Rekayasa Data & AI Terapan"
+    },
+    {
+      "id": "status-rti-ai",
+      "name": "Status / Rekayasa Data & AI Terapan"
+    },
+    {
+      "id": "preview-rpla-web-kaprodi",
+      "name": "Pratinjau seleksi / tinjauan Kaprodi"
+    },
+    {
+      "id": "preview-rpla-web-microteaching",
+      "name": "Pratinjau seleksi / microteaching"
+    },
+    {
+      "id": "preview-rpla-web-assessment",
+      "name": "Pratinjau seleksi / penilaian microteaching"
+    },
+    {
+      "id": "preview-rpla-web-result",
+      "name": "Pratinjau seleksi / hasil seleksi"
+    },
+    {
+      "id": "preview-rpla-web-offer",
+      "name": "Pratinjau seleksi / hasil seleksi"
+    },
+    {
+      "id": "preview-rpla-web-administration",
+      "name": "Pratinjau seleksi / pemeriksaan administrasi SDM"
+    },
+    {
+      "id": "preview-rpla-web-accepted",
+      "name": "Pratinjau seleksi / lolos seleksi"
+    },
+    {
+      "id": "preview-rpla-web-revision",
+      "name": "Pratinjau seleksi / perbaikan berkas"
+    },
+    {
+      "id": "preview-rpla-web-rejected",
+      "name": "Pratinjau seleksi / tidak lolos seleksi"
+    },
+    {
+      "id": "preview-rpla-web-waitlisted",
+      "name": "Pratinjau seleksi / cadangan"
+    },
+    {
+      "id": "preview-rpla-web-offer-declined",
+      "name": "Pratinjau seleksi / hasil seleksi"
+    },
+    {
+      "id": "application-rpla-web",
+      "name": "Berkas lamaran / Pemrograman Web"
+    },
+    {
+      "id": "application-rpla-mobile",
+      "name": "Berkas lamaran / Pengembangan Aplikasi Mobile"
+    },
+    {
+      "id": "application-si-data",
+      "name": "Berkas lamaran / Algoritma Pemrograman"
+    },
+    {
+      "id": "application-si-business",
+      "name": "Berkas lamaran / Proses Bisnis Digital"
+    },
+    {
+      "id": "application-sia-accounting",
+      "name": "Berkas lamaran / Akuntansi Digital"
+    },
+    {
+      "id": "application-tk-iot",
+      "name": "Berkas lamaran / Internet of Things"
+    },
+    {
+      "id": "application-telecom-network",
+      "name": "Berkas lamaran / Jaringan & Komunikasi Digital"
+    },
+    {
+      "id": "application-marketing-digital",
+      "name": "Berkas lamaran / Pemasaran Digital"
+    },
+    {
+      "id": "application-hotel-hospitality",
+      "name": "Berkas lamaran / Operasional Hospitality"
+    },
+    {
+      "id": "application-multimedia-interactive",
+      "name": "Berkas lamaran / Desain Media Interaktif"
+    },
+    {
+      "id": "application-sikc-data",
+      "name": "Berkas lamaran / Sistem Informasi Kota Cerdas"
+    },
+    {
+      "id": "application-rti-ai",
+      "name": "Berkas lamaran / Rekayasa Data & AI Terapan"
+    },
+    {
+      "id": "simulation-rpla-web",
+      "name": "Simulasi alur persetujuan · Pemrograman Web"
+    },
+    {
+      "id": "simulation-rpla-mobile",
+      "name": "Simulasi alur persetujuan · Pengembangan Aplikasi Mobile"
+    },
+    {
+      "id": "simulation-si-data",
+      "name": "Simulasi alur persetujuan · Algoritma Pemrograman"
+    },
+    {
+      "id": "simulation-si-business",
+      "name": "Simulasi alur persetujuan · Proses Bisnis Digital"
+    },
+    {
+      "id": "simulation-sia-accounting",
+      "name": "Simulasi alur persetujuan · Akuntansi Digital"
+    },
+    {
+      "id": "simulation-tk-iot",
+      "name": "Simulasi alur persetujuan · Internet of Things"
+    },
+    {
+      "id": "simulation-telecom-network",
+      "name": "Simulasi alur persetujuan · Jaringan & Komunikasi Digital"
+    },
+    {
+      "id": "simulation-marketing-digital",
+      "name": "Simulasi alur persetujuan · Pemasaran Digital"
+    },
+    {
+      "id": "simulation-hotel-hospitality",
+      "name": "Simulasi alur persetujuan · Operasional Hospitality"
+    },
+    {
+      "id": "simulation-multimedia-interactive",
+      "name": "Simulasi alur persetujuan · Desain Media Interaktif"
+    },
+    {
+      "id": "simulation-sikc-data",
+      "name": "Simulasi alur persetujuan · Sistem Informasi Kota Cerdas"
+    },
+    {
+      "id": "simulation-rti-ai",
+      "name": "Simulasi alur persetujuan · Rekayasa Data & AI Terapan"
+    },
+    {
+      "id": "profile-edit",
+      "name": "Edit profil"
+    },
+    {
+      "id": "lowongan-sikc-geospatial",
+      "name": "Detail lowongan / Data Geospasial & Pemetaan Digital"
+    },
+    {
+      "id": "apply-sikc-geospatial-professional",
+      "name": "Lamaran / Data pelamar / Data Geospasial & Pemetaan Digital"
+    },
+    {
+      "id": "apply-sikc-geospatial-documents",
+      "name": "Lamaran / Dokumen / Data Geospasial & Pemetaan Digital"
+    },
+    {
+      "id": "apply-sikc-geospatial-review",
+      "name": "Lamaran / Tinjau & kirim / Data Geospasial & Pemetaan Digital"
+    },
+    {
+      "id": "submitted-sikc-geospatial",
+      "name": "Lamaran terkirim / Data Geospasial & Pemetaan Digital"
+    },
+    {
+      "id": "status-sikc-geospatial",
+      "name": "Status lamaran / Data Geospasial & Pemetaan Digital"
+    },
+    {
+      "id": "application-sikc-geospatial",
+      "name": "Detail lamaran / Data Geospasial & Pemetaan Digital"
+    },
+    {
+      "id": "lowongan-marketing-content",
+      "name": "Detail lowongan / Strategi Brand & Konten Digital"
+    },
+    {
+      "id": "apply-marketing-content-professional",
+      "name": "Lamaran / Data pelamar / Strategi Brand & Konten Digital"
+    },
+    {
+      "id": "apply-marketing-content-documents",
+      "name": "Lamaran / Dokumen / Strategi Brand & Konten Digital"
+    },
+    {
+      "id": "apply-marketing-content-review",
+      "name": "Lamaran / Tinjau & kirim / Strategi Brand & Konten Digital"
+    },
+    {
+      "id": "submitted-marketing-content",
+      "name": "Lamaran terkirim / Strategi Brand & Konten Digital"
+    },
+    {
+      "id": "status-marketing-content",
+      "name": "Status lamaran / Strategi Brand & Konten Digital"
+    },
+    {
+      "id": "application-marketing-content",
+      "name": "Detail lamaran / Strategi Brand & Konten Digital"
+    },
+    {
+      "id": "lowongan-sikc-iot",
+      "name": "Detail lowongan / IoT & Infrastruktur Kota Cerdas"
+    },
+    {
+      "id": "apply-sikc-iot-professional",
+      "name": "Lamaran / Data pelamar / IoT & Infrastruktur Kota Cerdas"
+    },
+    {
+      "id": "apply-sikc-iot-documents",
+      "name": "Lamaran / Dokumen / IoT & Infrastruktur Kota Cerdas"
+    },
+    {
+      "id": "apply-sikc-iot-review",
+      "name": "Lamaran / Tinjau & kirim / IoT & Infrastruktur Kota Cerdas"
+    },
+    {
+      "id": "submitted-sikc-iot",
+      "name": "Lamaran terkirim / IoT & Infrastruktur Kota Cerdas"
+    },
+    {
+      "id": "status-sikc-iot",
+      "name": "Status lamaran / IoT & Infrastruktur Kota Cerdas"
+    },
+    {
+      "id": "application-sikc-iot",
+      "name": "Detail lamaran / IoT & Infrastruktur Kota Cerdas"
+    },
+    {
+      "id": "lowongan-marketing-analytics",
+      "name": "Detail lowongan / Analitik Pemasaran & Perilaku Konsumen"
+    },
+    {
+      "id": "apply-marketing-analytics-professional",
+      "name": "Lamaran / Data pelamar / Analitik Pemasaran & Perilaku Konsumen"
+    },
+    {
+      "id": "apply-marketing-analytics-documents",
+      "name": "Lamaran / Dokumen / Analitik Pemasaran & Perilaku Konsumen"
+    },
+    {
+      "id": "apply-marketing-analytics-review",
+      "name": "Lamaran / Tinjau & kirim / Analitik Pemasaran & Perilaku Konsumen"
+    },
+    {
+      "id": "submitted-marketing-analytics",
+      "name": "Lamaran terkirim / Analitik Pemasaran & Perilaku Konsumen"
+    },
+    {
+      "id": "status-marketing-analytics",
+      "name": "Status lamaran / Analitik Pemasaran & Perilaku Konsumen"
+    },
+    {
+      "id": "application-marketing-analytics",
+      "name": "Detail lamaran / Analitik Pemasaran & Perilaku Konsumen"
+    },
+    {
+      "id": "lowongan-multimedia-ux",
+      "name": "Detail lowongan / Desain UI/UX & Prototipe Interaktif"
+    },
+    {
+      "id": "apply-multimedia-ux-professional",
+      "name": "Lamaran / Data pelamar / Desain UI/UX & Prototipe Interaktif"
+    },
+    {
+      "id": "apply-multimedia-ux-documents",
+      "name": "Lamaran / Dokumen / Desain UI/UX & Prototipe Interaktif"
+    },
+    {
+      "id": "apply-multimedia-ux-review",
+      "name": "Lamaran / Tinjau & kirim / Desain UI/UX & Prototipe Interaktif"
+    },
+    {
+      "id": "submitted-multimedia-ux",
+      "name": "Lamaran terkirim / Desain UI/UX & Prototipe Interaktif"
+    },
+    {
+      "id": "status-multimedia-ux",
+      "name": "Status lamaran / Desain UI/UX & Prototipe Interaktif"
+    },
+    {
+      "id": "application-multimedia-ux",
+      "name": "Detail lamaran / Desain UI/UX & Prototipe Interaktif"
+    },
+    {
+      "id": "lowongan-rti-machine-learning",
+      "name": "Detail lowongan / Machine Learning & Analitik Data Terapan"
+    },
+    {
+      "id": "apply-rti-machine-learning-professional",
+      "name": "Lamaran / Data pelamar / Machine Learning & Analitik Data Terapan"
+    },
+    {
+      "id": "apply-rti-machine-learning-documents",
+      "name": "Lamaran / Dokumen / Machine Learning & Analitik Data Terapan"
+    },
+    {
+      "id": "apply-rti-machine-learning-review",
+      "name": "Lamaran / Tinjau & kirim / Machine Learning & Analitik Data Terapan"
+    },
+    {
+      "id": "submitted-rti-machine-learning",
+      "name": "Lamaran terkirim / Machine Learning & Analitik Data Terapan"
+    },
+    {
+      "id": "status-rti-machine-learning",
+      "name": "Status lamaran / Machine Learning & Analitik Data Terapan"
+    },
+    {
+      "id": "application-rti-machine-learning",
+      "name": "Detail lamaran / Machine Learning & Analitik Data Terapan"
+    }
+  ],
+  "openings": [
+    {
+      "id": "rpla-web",
+      "programId": "rpla",
+      "title": "Pemrograman Web",
+      "salaryMin": 175000,
+      "salaryMax": 250000,
+      "salaryUnit": "per pertemuan",
+      "quota": 2,
+      "applicants": 10,
+      "publishedAt": "2026-10-09",
+      "deadline": "2026-12-31",
+      "teachingSchedule": [
+        {
+          "day": "Selasa",
+          "start": "10:00",
+          "end": "11:40",
+          "available": true
+        },
+        {
+          "day": "Kamis",
+          "start": "13:00",
+          "end": "14:40",
+          "available": false
+        }
+      ],
+      "expertiseChips": [
+        "Pemrograman web",
+        "JavaScript",
+        "Rekayasa perangkat lunak"
+      ],
+      "location": "Kampus FIT · Bandung",
+      "code": "FIT-LB-001",
+      "isDemo": true,
+      "minimumEducation": "S2 — Magister"
+    },
+    {
+      "id": "rpla-mobile",
+      "programId": "rpla",
+      "title": "Pengembangan Aplikasi Mobile",
+      "salaryMin": 200000,
+      "salaryMax": 300000,
+      "salaryUnit": "per pertemuan",
+      "quota": 1,
+      "applicants": 6,
+      "publishedAt": "2026-10-08",
+      "deadline": "2026-12-31",
+      "teachingSchedule": [
+        {
+          "day": "Senin",
+          "start": "09:00",
+          "end": "10:40",
+          "available": false
+        },
+        {
+          "day": "Rabu",
+          "start": "13:00",
+          "end": "14:40",
+          "available": true
+        }
+      ],
+      "expertiseChips": [
+        "Aplikasi mobile",
+        "UI/UX",
+        "Pemrograman berorientasi objek"
+      ],
+      "location": "Kampus FIT · Bandung",
+      "code": "FIT-LB-002",
+      "isDemo": true,
+      "minimumEducation": "S2 — Magister"
+    },
+    {
+      "id": "si-data",
+      "programId": "sistem-informasi",
+      "title": "Algoritma Pemrograman",
+      "salaryMin": 175000,
+      "salaryMax": 275000,
+      "salaryUnit": "per pertemuan",
+      "quota": 2,
+      "applicants": 8,
+      "publishedAt": "2026-10-09",
+      "deadline": "2026-12-31",
+      "expertiseChips": [
+        "Algoritma",
+        "Logika pemrograman",
+        "Pemrograman dasar"
+      ],
+      "location": "Kampus FIT · Bandung",
+      "code": "FIT-LB-003",
+      "isDemo": true,
+      "minimumEducation": "S2 — Magister"
+    },
+    {
+      "id": "si-business",
+      "programId": "sistem-informasi",
+      "title": "Proses Bisnis Digital",
+      "salaryMin": 150000,
+      "salaryMax": 225000,
+      "salaryUnit": "per pertemuan",
+      "quota": 1,
+      "applicants": 5,
+      "publishedAt": "2026-10-07",
+      "deadline": "2026-12-31",
+      "expertiseChips": [
+        "Proses bisnis",
+        "Sistem informasi",
+        "Pemodelan sistem"
+      ],
+      "location": "Kampus FIT · Bandung",
+      "code": "FIT-LB-004",
+      "isDemo": true,
+      "minimumEducation": "S2 — Magister"
+    },
+    {
+      "id": "sia-accounting",
+      "programId": "sia",
+      "title": "Akuntansi Digital",
+      "salaryMin": 175000,
+      "salaryMax": 250000,
+      "salaryUnit": "per pertemuan",
+      "quota": 2,
+      "applicants": 9,
+      "publishedAt": "2026-10-08",
+      "deadline": "2026-12-31",
+      "expertiseChips": [
+        "Akuntansi digital",
+        "Sistem informasi akuntansi",
+        "Analisis keuangan"
+      ],
+      "location": "Kampus FIT · Bandung",
+      "code": "FIT-LB-005",
+      "isDemo": true,
+      "minimumEducation": "S2 — Magister"
+    },
+    {
+      "id": "tk-iot",
+      "programId": "teknologi-komputer",
+      "title": "Internet of Things",
+      "salaryMin": 200000,
+      "salaryMax": 300000,
+      "salaryUnit": "per pertemuan",
+      "quota": 2,
+      "applicants": 7,
+      "publishedAt": "2026-10-07",
+      "deadline": "2026-12-31",
+      "expertiseChips": [
+        "Internet of Things",
+        "Sistem tertanam",
+        "Jaringan komputer"
+      ],
+      "location": "Kampus FIT · Bandung",
+      "code": "FIT-LB-006",
+      "isDemo": true,
+      "minimumEducation": "S2 — Magister"
+    },
+    {
+      "id": "telecom-network",
+      "programId": "telekomunikasi",
+      "title": "Jaringan & Komunikasi Digital",
+      "salaryMin": 175000,
+      "salaryMax": 275000,
+      "salaryUnit": "per pertemuan",
+      "quota": 1,
+      "applicants": 4,
+      "publishedAt": "2026-10-06",
+      "deadline": "2026-12-31",
+      "expertiseChips": [
+        "Jaringan komputer",
+        "Komunikasi digital",
+        "Telekomunikasi"
+      ],
+      "location": "Kampus FIT · Bandung",
+      "code": "FIT-LB-007",
+      "isDemo": true,
+      "minimumEducation": "S2 — Magister"
+    },
+    {
+      "id": "marketing-digital",
+      "programId": "manajemen-pemasaran",
+      "title": "Pemasaran Digital",
+      "salaryMin": 150000,
+      "salaryMax": 250000,
+      "salaryUnit": "per pertemuan",
+      "quota": 2,
+      "applicants": 11,
+      "publishedAt": "2026-10-08",
+      "deadline": "2026-12-31",
+      "expertiseChips": [
+        "Pemasaran digital",
+        "Strategi konten",
+        "Analisis pemasaran"
+      ],
+      "location": "Kampus FIT · Bandung",
+      "code": "FIT-LB-008",
+      "isDemo": true,
+      "minimumEducation": "S2 — Magister"
+    },
+    {
+      "id": "hotel-hospitality",
+      "status": "closed",
+      "programId": "perhotelan",
+      "title": "Operasional Hospitality",
+      "salaryMin": 150000,
+      "salaryMax": 225000,
+      "salaryUnit": "per pertemuan",
+      "quota": 2,
+      "applicants": 6,
+      "publishedAt": "2026-10-06",
+      "deadline": "2026-10-31",
+      "expertiseChips": [
+        "Operasional hotel",
+        "Layanan tamu",
+        "Hospitality"
+      ],
+      "location": "Kampus FIT · Bandung",
+      "code": "FIT-LB-009",
+      "isDemo": true,
+      "minimumEducation": "S2 — Magister"
+    },
+    {
+      "id": "multimedia-interactive",
+      "programId": "multimedia",
+      "title": "Desain Media Interaktif",
+      "salaryMin": 200000,
+      "salaryMax": 300000,
+      "salaryUnit": "per pertemuan",
+      "quota": 1,
+      "applicants": 8,
+      "publishedAt": "2026-10-09",
+      "deadline": "2026-12-31",
+      "expertiseChips": [
+        "Desain interaktif",
+        "Produksi multimedia",
+        "Teknologi media"
+      ],
+      "location": "Kampus FIT · Bandung",
+      "code": "FIT-LB-010",
+      "isDemo": true,
+      "minimumEducation": "S2 — Magister"
+    },
+    {
+      "id": "sikc-data",
+      "programId": "sikc",
+      "title": "Sistem Informasi Kota Cerdas",
+      "salaryMin": 200000,
+      "salaryMax": 300000,
+      "salaryUnit": "per pertemuan",
+      "quota": 1,
+      "applicants": 3,
+      "publishedAt": "2026-10-05",
+      "deadline": "2026-12-31",
+      "expertiseChips": [
+        "Data perkotaan",
+        "Sistem informasi",
+        "Internet of Things"
+      ],
+      "location": "Kampus FIT · Bandung",
+      "code": "FIT-LB-011",
+      "isDemo": true,
+      "minimumEducation": "S2 — Magister"
+    },
+    {
+      "id": "rti-ai",
+      "programId": "rti",
+      "title": "Rekayasa Data & AI Terapan",
+      "salaryMin": 250000,
+      "salaryMax": 350000,
+      "salaryUnit": "per pertemuan",
+      "quota": 1,
+      "applicants": 5,
+      "publishedAt": "2026-10-07",
+      "deadline": "2026-12-31",
+      "expertiseChips": [
+        "Analisis data",
+        "Rekayasa TI",
+        "AI terapan"
+      ],
+      "location": "Kampus FIT · Bandung",
+      "code": "FIT-LB-012",
+      "isDemo": true,
+      "minimumEducation": "S3 — Doktor"
+    },
+    {
+      "id": "sikc-geospatial",
+      "programId": "sikc",
+      "title": "Data Geospasial & Pemetaan Digital",
+      "salaryMin": 200000,
+      "salaryMax": 300000,
+      "salaryUnit": "per pertemuan",
+      "quota": 2,
+      "applicants": 0,
+      "publishedAt": "2026-10-14",
+      "deadline": "2026-12-31",
+      "teachingSchedule": [
+        {
+          "day": "Senin",
+          "start": "10:00",
+          "end": "11:40",
+          "available": true
+        },
+        {
+          "day": "Rabu",
+          "start": "13:00",
+          "end": "14:40",
+          "available": false
+        }
+      ],
+      "expertiseChips": [
+        "Sistem informasi geografis",
+        "Data geospasial",
+        "Pemetaan digital"
+      ],
+      "location": "Kampus FIT · Bandung",
+      "code": "FIT-LB-013",
+      "isDemo": true,
+      "minimumEducation": "S2 — Magister"
+    },
+    {
+      "id": "marketing-content",
+      "programId": "manajemen-pemasaran",
+      "title": "Strategi Brand & Konten Digital",
+      "salaryMin": 150000,
+      "salaryMax": 250000,
+      "salaryUnit": "per pertemuan",
+      "quota": 1,
+      "applicants": 0,
+      "publishedAt": "2026-10-14",
+      "deadline": "2026-12-31",
+      "teachingSchedule": [
+        {
+          "day": "Selasa",
+          "start": "09:00",
+          "end": "10:40",
+          "available": false
+        },
+        {
+          "day": "Kamis",
+          "start": "10:00",
+          "end": "11:40",
+          "available": true
+        }
+      ],
+      "expertiseChips": [
+        "Strategi brand",
+        "Content marketing",
+        "Media sosial"
+      ],
+      "location": "Kampus FIT · Bandung",
+      "code": "FIT-LB-014",
+      "isDemo": true,
+      "minimumEducation": "S2 — Magister"
+    },
+    {
+      "id": "sikc-iot",
+      "programId": "sikc",
+      "title": "IoT & Infrastruktur Kota Cerdas",
+      "salaryMin": 200000,
+      "salaryMax": 300000,
+      "salaryUnit": "per pertemuan",
+      "quota": 1,
+      "applicants": 0,
+      "publishedAt": "2026-10-14",
+      "deadline": "2026-12-31",
+      "teachingSchedule": [
+        {
+          "day": "Rabu",
+          "start": "08:00",
+          "end": "09:40",
+          "available": true
+        },
+        {
+          "day": "Jumat",
+          "start": "13:00",
+          "end": "14:40",
+          "available": false
+        }
+      ],
+      "expertiseChips": [
+        "Internet of Things",
+        "Sensor perkotaan",
+        "Infrastruktur kota cerdas"
+      ],
+      "location": "Kampus FIT · Bandung",
+      "code": "FIT-LB-015",
+      "isDemo": true,
+      "minimumEducation": "S2 — Magister"
+    },
+    {
+      "id": "marketing-analytics",
+      "programId": "manajemen-pemasaran",
+      "title": "Analitik Pemasaran & Perilaku Konsumen",
+      "salaryMin": 150000,
+      "salaryMax": 250000,
+      "salaryUnit": "per pertemuan",
+      "quota": 2,
+      "applicants": 0,
+      "publishedAt": "2026-10-14",
+      "deadline": "2026-12-31",
+      "teachingSchedule": [
+        {
+          "day": "Selasa",
+          "start": "10:00",
+          "end": "11:40",
+          "available": true
+        },
+        {
+          "day": "Jumat",
+          "start": "08:00",
+          "end": "09:40",
+          "available": false
+        }
+      ],
+      "expertiseChips": [
+        "Analitik pemasaran",
+        "Riset pasar",
+        "Perilaku konsumen"
+      ],
+      "location": "Kampus FIT · Bandung",
+      "code": "FIT-LB-016",
+      "isDemo": true,
+      "minimumEducation": "S2 — Magister"
+    },
+    {
+      "id": "multimedia-ux",
+      "programId": "multimedia",
+      "title": "Desain UI/UX & Prototipe Interaktif",
+      "salaryMin": 200000,
+      "salaryMax": 300000,
+      "salaryUnit": "per pertemuan",
+      "quota": 1,
+      "applicants": 0,
+      "publishedAt": "2026-10-14",
+      "deadline": "2026-12-31",
+      "teachingSchedule": [
+        {
+          "day": "Rabu",
+          "start": "10:00",
+          "end": "11:40",
+          "available": false
+        },
+        {
+          "day": "Kamis",
+          "start": "13:00",
+          "end": "14:40",
+          "available": true
+        }
+      ],
+      "expertiseChips": [
+        "Desain UI/UX",
+        "Prototipe interaktif",
+        "Riset pengguna"
+      ],
+      "location": "Kampus FIT · Bandung",
+      "code": "FIT-LB-017",
+      "isDemo": true,
+      "minimumEducation": "S2 — Magister"
+    },
+    {
+      "id": "rti-machine-learning",
+      "programId": "rti",
+      "title": "Machine Learning & Analitik Data Terapan",
+      "salaryMin": 250000,
+      "salaryMax": 350000,
+      "salaryUnit": "per pertemuan",
+      "quota": 1,
+      "applicants": 0,
+      "publishedAt": "2026-10-14",
+      "deadline": "2026-12-31",
+      "teachingSchedule": [
+        {
+          "day": "Selasa",
+          "start": "13:00",
+          "end": "14:40",
+          "available": true
+        },
+        {
+          "day": "Kamis",
+          "start": "08:00",
+          "end": "09:40",
+          "available": false
+        }
+      ],
+      "expertiseChips": [
+        "Machine learning",
+        "Analitik data",
+        "Python"
+      ],
+      "location": "Kampus FIT · Bandung",
+      "code": "FIT-LB-018",
+      "isDemo": true,
+      "minimumEducation": "S3 — Doktor"
+    }
+  ]
+}

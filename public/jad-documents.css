@@ -1,0 +1,73 @@
+.jad-card { padding: 24px; }
+.form-card .jad-card { padding: 24px 0 0; margin-top: 24px; border-top: 1px solid var(--border, #e2e8e5); }
+.jad-heading { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
+.jad-heading > div { min-width: 0; }
+.jad-heading { flex-wrap: wrap; }
+.jad-choice-status { display: inline-flex; align-items: center; gap: 7px; padding: 6px 10px; margin-left: auto; border: 1px solid #e1e7e3; background: #f6f8f7; border-radius: 30px; color: #64736b; font-size: 11px; font-weight: 650; }
+.jad-status-light, .jad-choice-light { width: 9px; height: 9px; flex: 0 0 9px; border-radius: 50%; background: #9aa7a0; box-shadow: 0 0 0 3px #e9eeeb; }
+.jad-card[data-jad-choice="yes"] .jad-choice-status { color: #096d45; border-color: #c7e9d6; background: #edf9f2; }
+.jad-card[data-jad-choice="yes"] .jad-status-light { background: #16a365; box-shadow: 0 0 0 3px #d0f1df, 0 0 9px #16a36540; }
+.jad-card[data-jad-choice="no"] .jad-choice-status { color: #b2393e; border-color: #f2d4d5; background: #fff3f3; }
+.jad-card[data-jad-choice="no"] .jad-status-light { background: #df555b; box-shadow: 0 0 0 3px #f9ddde, 0 0 9px #df555b30; }
+.jad-choice-fieldset { border: 0; padding: 0; margin: 22px 0 16px; min-width: 0; }
+.jad-choice-fieldset legend { padding: 0; margin: 0 0 12px; color: #203b30; font-size: 14px; font-weight: 650; }
+.jad-choices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.jad-card .jad-choice { display: flex; align-items: center; gap: 13px; min-height: 87px; padding: 17px; border: 1px solid #dce5df; border-radius: 14px; background: #fff; color: #203b30; text-align: left; cursor: pointer; font: inherit; transition: border-color .18s, background .18s, box-shadow .18s; }
+.jad-card .jad-choice:hover { background: #fafcfb; border-color: #a8bdb1; }
+.jad-card .jad-choice:focus-visible { outline: 3px solid #366f5b; outline-offset: 3px; }
+.jad-choice-copy { display: grid; gap: 5px; flex: 1; }
+.jad-choice-copy strong { font-size: 16px; }
+.jad-choice-copy small { color: #748179; font-size: 11px; line-height: 1.5; }
+.jad-choice-check { display: grid; place-items: center; width: 24px; height: 24px; border: 1px solid #dce5df; border-radius: 50%; color: #8d9a92; }
+.jad-card .jad-choice[aria-pressed="true"][data-choice="yes"] { border-color: #19a36a; background: linear-gradient(120deg, #edf9f2, #f9fdfb); box-shadow: 0 3px 12px #0d7c4610; }
+.jad-choice[data-choice="yes"] .jad-choice-light { background: #18a66b; box-shadow: 0 0 0 4px #e6f5ec; }
+.jad-choice[aria-pressed="true"][data-choice="yes"] .jad-choice-light { box-shadow: 0 0 0 4px #cef0dc, 0 0 12px #17a36550; }
+.jad-choice[aria-pressed="true"][data-choice="yes"] .jad-choice-check { color: #fff; background: #128153; border-color: #128153; }
+.jad-card .jad-choice[aria-pressed="true"][data-choice="no"] { border-color: #df6269; background: linear-gradient(120deg, #fff1f1, #fffafa); box-shadow: 0 3px 12px #af303010; }
+.jad-choice[data-choice="no"] .jad-choice-light { background: #df555b; box-shadow: 0 0 0 4px #fdebed; }
+.jad-choice[aria-pressed="true"][data-choice="no"] .jad-choice-light { box-shadow: 0 0 0 4px #f9dadd, 0 0 12px #df555b40; }
+.jad-choice[aria-pressed="true"][data-choice="no"] .jad-choice-check { color: #fff; background: #cc454e; border-color: #cc454e; }
+.jad-choice-note { display: flex; gap: 12px; padding: 16px; margin: 18px 0 8px; border: 1px solid #e3e9e5; border-radius: 12px; background: #f8faf9; color: #5f7367; }
+.jad-choice-note > .icon { flex-shrink: 0; margin-top: 2px; }
+.jad-choice-note strong { display: block; color: #344e40; font-size: 13px; }
+.jad-choice-note p { margin: 5px 0 0; font-size: 12px; line-height: 1.7; }
+.jad-choice-note[data-choice="no"] { border-color: #f0dfe0; background: #fffbfb; }
+.jad-choice-note[data-choice="no"] > .icon { color: #cf5158; }
+.jad-review-choice { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 13px; }
+.jad-review-choice[data-choice="yes"] .jad-status-light { background: #16a365; box-shadow: 0 0 0 3px #d0f1df; }
+.jad-review-choice[data-choice="no"] .jad-status-light { background: #df555b; box-shadow: 0 0 0 3px #f9ddde; }
+.jad-heading h2 { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; font-size: 18px; margin: 0 0 4px; }
+.jad-heading p { margin: 0; font-size: 13px; }
+.jad-symbol { display: grid; place-items: center; flex: 0 0 44px; height: 44px; color: #087443; background: #edf7f1; border-radius: 12px; }
+.jad-optional { display: inline-flex; border: 1px solid #dce5df; color: #5e6b64; background: #f6f8f7; padding: 4px 9px; border-radius: 30px; font-size: 11px; font-weight: 600; }
+.jad-card > p { font-size: 13px; line-height: 1.7; }
+.jad-file { display: flex; align-items: center; gap: 12px; padding: 16px; margin: 18px 0 14px; border: 1px dashed #cddad1; border-radius: 12px; background: #fafcfb; }
+.jad-file > span:first-child { display: grid; place-items: center; color: #6b7c70; flex-shrink: 0; }
+.jad-file > div { min-width: 0; flex: 1; }
+.jad-file strong { display: block; font-size: 13px; overflow-wrap: anywhere; }
+.jad-file small { display: block; margin-top: 5px; color: #69776e; font-size: 12px; }
+.jad-file.has-file { border-style: solid; border-color: #c4e0ce; }
+.jad-file-status { color: #087443; font-size: 11px; font-weight: 600; }
+.jad-actions { gap: 10px; }
+.jad-actions .btn { min-height: 40px; }
+.jad-access { display: flex; align-items: flex-start; gap: 8px; margin-top: 16px; color: #506259; }
+.jad-access > .icon { flex: 0 0 16px; margin-top: 4px; }
+.jad-session-note { margin-bottom: 0; color: #78867e; font-size: 11px !important; }
+.jad-locked { color: #786126; }
+.jad-error { color: #b42318; margin-bottom: 0; }
+.jad-error:empty { display: none; }
+.jad-preview-name { overflow-wrap: anywhere; }
+#jad-document-dialog { max-width: min(880px, calc(100vw - 32px)); width: 100%; border: 1px solid #dce5df; border-radius: 18px; padding: 24px; }
+#jad-document-dialog::backdrop { background: rgb(18 35 26 / 45%); }
+#jad-document-dialog .k-pdf-preview { width: 100%; height: min(65vh, 640px); margin: 12px 0 18px; }
+@media (max-width: 600px) {
+  .jad-card { padding: 18px; }
+  .jad-heading h2 { font-size: 16px; }
+  .jad-file { padding: 12px; flex-wrap: wrap; }
+  .jad-file-status { margin-left: 34px; }
+  .jad-actions .btn { font-size: 12px; }
+  #jad-document-dialog { padding: 18px; }
+  .jad-choices { grid-template-columns: 1fr; gap: 9px; }
+  .jad-card .jad-choice { min-height: 76px; padding: 14px; }
+  .jad-choice-status { margin-left: 56px; }
+}
