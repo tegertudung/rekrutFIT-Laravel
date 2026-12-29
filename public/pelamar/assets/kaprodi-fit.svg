@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">Kaprodi FIT</title>
+  <desc id="desc">Toga biru di atas sosok kuning dan buku terbuka berwarna hijau dan merah.</desc>
+  <path fill="#1264DC" d="M123.5 7a12 12 0 0 1 9 0l70 29.7c4.5 2 4.1 7.2-.6 8.7l-11.4 3.7v16.2a6.6 6.6 0 0 1 4.5 6.3v13.2a5.3 5.3 0 0 1-5.2 5.2h-7.6a5.3 5.3 0 0 1-5.2-5.2V71.6a6.6 6.6 0 0 1 4.5-6.3V52.1L161 60Q128 37 95 60L54.1 45.4c-4.7-1.5-5.1-6.7-.6-8.7Z"/>
+  <circle fill="#FFC414" cx="128" cy="94" r="35.5"/>
+  <path fill="#0BA45D" d="M7 101q-2-11 9-10c37 5 81 28 102 59q5 7 5 16v58q0 3-2.5 1.5Q79 196 27 189q-7-1-7-8 0-39-13-80Z"/>
+  <path fill="#E8343C" d="M249 101q2-11-9-10c-37 5-81 28-102 59q-5 7-5 16v58q0 3 2.5 1.5Q177 196 229 189q7-1 7-8 0-39 13-80Z"/>
+  <path fill="#1264DC" d="M27 197q47 7 95 35a13 13 0 0 0 12 0q48-28 95-35c10-2 12 12 2 14q-46 9-95 36a17 17 0 0 1-16 0q-49-27-95-36c-10-2-8-16 2-14Z"/>
+</svg>

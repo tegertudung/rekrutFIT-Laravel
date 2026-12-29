@@ -1,0 +1,561 @@
+[
+  {
+    "id": "rpla-web",
+    "programId": "rpla",
+    "title": "Pemrograman Berbasis Web 1",
+    "salaryMin": 175000,
+    "salaryMax": 250000,
+    "salaryUnit": "per pertemuan",
+    "quota": 2,
+    "publishedAt": "2026-10-09",
+    "deadline": "2027-01-31",
+    "teachingSchedule": [
+      {
+        "day": "Selasa",
+        "start": "10:00",
+        "end": "11:40",
+        "available": true
+      },
+      {
+        "day": "Kamis",
+        "start": "13:00",
+        "end": "14:40",
+        "available": false
+      }
+    ],
+    "expertiseChips": [
+      "Pemrograman web",
+      "JavaScript",
+      "Rekayasa perangkat lunak"
+    ],
+    "location": "Kampus FIT · Bandung",
+    "code": "FIT-LB-001",
+    "minimumEducation": "S2 — Magister",
+    "courseSemester": 2
+  },
+  {
+    "id": "rpla-mobile",
+    "programId": "rpla",
+    "title": "Pemrograman untuk Perangkat Bergerak 1",
+    "salaryMin": 200000,
+    "salaryMax": 300000,
+    "salaryUnit": "per pertemuan",
+    "quota": 1,
+    "publishedAt": "2026-10-08",
+    "deadline": "2027-01-31",
+    "teachingSchedule": [
+      {
+        "day": "Senin",
+        "start": "09:00",
+        "end": "10:40",
+        "available": false
+      },
+      {
+        "day": "Rabu",
+        "start": "13:00",
+        "end": "14:40",
+        "available": true
+      }
+    ],
+    "expertiseChips": [
+      "Aplikasi mobile",
+      "UI/UX",
+      "Pemrograman berorientasi objek"
+    ],
+    "location": "Kampus FIT · Bandung",
+    "code": "FIT-LB-002",
+    "minimumEducation": "S2 — Magister",
+    "courseSemester": 4
+  },
+  {
+    "id": "si-data",
+    "programId": "sistem-informasi",
+    "title": "Algoritma dan Pemrograman Komputer",
+    "salaryMin": 175000,
+    "salaryMax": 275000,
+    "salaryUnit": "per pertemuan",
+    "quota": 2,
+    "publishedAt": "2026-10-09",
+    "deadline": "2027-01-31",
+    "expertiseChips": [
+      "Algoritma",
+      "Logika pemrograman",
+      "Pemrograman dasar"
+    ],
+    "location": "Kampus FIT · Bandung",
+    "code": "FIT-LB-003",
+    "minimumEducation": "S2 — Magister",
+    "courseSemester": 1
+  },
+  {
+    "id": "si-business",
+    "programId": "sistem-informasi",
+    "title": "Pemodelan Proses Bisnis",
+    "salaryMin": 150000,
+    "salaryMax": 225000,
+    "salaryUnit": "per pertemuan",
+    "quota": 1,
+    "publishedAt": "2026-10-16",
+    "deadline": "2027-01-31",
+    "expertiseChips": [
+      "Proses bisnis",
+      "Sistem informasi",
+      "Pemodelan sistem"
+    ],
+    "location": "Kampus FIT · Bandung",
+    "code": "FIT-LB-004",
+    "minimumEducation": "S2 — Magister",
+    "courseSemester": 3
+  },
+  {
+    "id": "sia-accounting",
+    "programId": "sia",
+    "title": "Aplikasi Sistem Informasi Akuntansi",
+    "salaryMin": 175000,
+    "salaryMax": 250000,
+    "salaryUnit": "per pertemuan",
+    "quota": 2,
+    "publishedAt": "2026-10-08",
+    "deadline": "2027-01-31",
+    "expertiseChips": [
+      "Akuntansi digital",
+      "Sistem informasi akuntansi",
+      "Analisis keuangan"
+    ],
+    "location": "Kampus FIT · Bandung",
+    "code": "FIT-LB-005",
+    "minimumEducation": "S2 — Magister",
+    "courseSemester": 5
+  },
+  {
+    "id": "tk-iot",
+    "programId": "teknologi-komputer",
+    "title": "Sistem Mikrokontroler",
+    "salaryMin": 200000,
+    "salaryMax": 300000,
+    "salaryUnit": "per pertemuan",
+    "quota": 2,
+    "publishedAt": "2026-10-07",
+    "deadline": "2027-01-31",
+    "expertiseChips": [
+      "Mikrokontroler",
+      "Sistem tertanam",
+      "Internet of Things"
+    ],
+    "location": "Kampus FIT · Bandung",
+    "code": "FIT-LB-006",
+    "minimumEducation": "S2 — Magister",
+    "courseSemester": 3
+  },
+  {
+    "id": "telecom-network",
+    "programId": "telekomunikasi",
+    "title": "Jaringan Telekomunikasi Broadband",
+    "salaryMin": 175000,
+    "salaryMax": 275000,
+    "salaryUnit": "per pertemuan",
+    "quota": 1,
+    "publishedAt": "2026-10-06",
+    "deadline": "2027-01-31",
+    "expertiseChips": [
+      "Jaringan komputer",
+      "Komunikasi digital",
+      "Telekomunikasi"
+    ],
+    "location": "Kampus FIT · Bandung",
+    "code": "FIT-LB-007",
+    "minimumEducation": "S2 — Magister",
+    "courseSemester": 4
+  },
+  {
+    "id": "marketing-digital",
+    "programId": "manajemen-pemasaran",
+    "title": "Pemasaran Digital",
+    "salaryMin": 150000,
+    "salaryMax": 250000,
+    "salaryUnit": "per pertemuan",
+    "quota": 2,
+    "publishedAt": "2026-10-15",
+    "deadline": "2027-01-31",
+    "expertiseChips": [
+      "Pemasaran digital",
+      "Strategi konten",
+      "Analisis pemasaran"
+    ],
+    "location": "Kampus FIT · Bandung",
+    "code": "FIT-LB-008",
+    "minimumEducation": "S2 — Magister",
+    "courseSemester": 3
+  },
+  {
+    "id": "hotel-hospitality",
+    "status": "closed",
+    "programId": "perhotelan",
+    "title": "Manajemen Divisi Kamar",
+    "salaryMin": 150000,
+    "salaryMax": 225000,
+    "salaryUnit": "per pertemuan",
+    "quota": 2,
+    "publishedAt": "2026-10-06",
+    "deadline": "2026-10-31",
+    "expertiseChips": [
+      "Operasional hotel",
+      "Layanan tamu",
+      "Hospitality"
+    ],
+    "location": "Kampus FIT · Bandung",
+    "code": "FIT-LB-009",
+    "minimumEducation": "S2 — Magister",
+    "courseSemester": 4
+  },
+  {
+    "id": "multimedia-interactive",
+    "programId": "multimedia",
+    "title": "Pemrograman Multimedia Interaktif",
+    "salaryMin": 200000,
+    "salaryMax": 300000,
+    "salaryUnit": "per pertemuan",
+    "quota": 1,
+    "publishedAt": "2026-10-09",
+    "deadline": "2027-01-31",
+    "expertiseChips": [
+      "Pemrograman",
+      "Desain interaktif",
+      "Produksi multimedia"
+    ],
+    "location": "Kampus FIT · Bandung",
+    "code": "FIT-LB-010",
+    "minimumEducation": "S2 — Magister",
+    "courseSemester": 4
+  },
+  {
+    "id": "sikc-data",
+    "programId": "sikc",
+    "title": "Sistem dan Tata Kelola Kota Cerdas",
+    "salaryMin": 200000,
+    "salaryMax": 300000,
+    "salaryUnit": "per pertemuan",
+    "quota": 1,
+    "publishedAt": "2026-10-05",
+    "deadline": "2027-01-31",
+    "expertiseChips": [
+      "Tata kelola TI",
+      "Sistem informasi",
+      "Kota cerdas"
+    ],
+    "location": "Kampus FIT · Bandung",
+    "code": "FIT-LB-011",
+    "minimumEducation": "S2 — Magister",
+    "courseSemester": 4
+  },
+  {
+    "id": "sikc-geospatial",
+    "programId": "sikc",
+    "title": "Sistem Informasi Geografis",
+    "salaryMin": 200000,
+    "salaryMax": 300000,
+    "salaryUnit": "per pertemuan",
+    "quota": 2,
+    "publishedAt": "2026-10-13",
+    "deadline": "2027-01-31",
+    "teachingSchedule": [
+      {
+        "day": "Senin",
+        "start": "10:00",
+        "end": "11:40",
+        "available": true
+      },
+      {
+        "day": "Rabu",
+        "start": "13:00",
+        "end": "14:40",
+        "available": false
+      }
+    ],
+    "expertiseChips": [
+      "Sistem informasi geografis",
+      "Data geospasial",
+      "Pemetaan digital"
+    ],
+    "location": "Kampus FIT · Bandung",
+    "code": "FIT-LB-013",
+    "minimumEducation": "S2 — Magister",
+    "courseSemester": 6
+  },
+  {
+    "id": "marketing-content",
+    "programId": "manajemen-pemasaran",
+    "title": "Periklanan dan Promosi Penjualan",
+    "salaryMin": 150000,
+    "salaryMax": 250000,
+    "salaryUnit": "per pertemuan",
+    "quota": 1,
+    "publishedAt": "2026-10-12",
+    "deadline": "2027-01-31",
+    "teachingSchedule": [
+      {
+        "day": "Selasa",
+        "start": "09:00",
+        "end": "10:40",
+        "available": false
+      },
+      {
+        "day": "Kamis",
+        "start": "10:00",
+        "end": "11:40",
+        "available": true
+      }
+    ],
+    "expertiseChips": [
+      "Periklanan",
+      "Promosi penjualan",
+      "Media sosial"
+    ],
+    "location": "Kampus FIT · Bandung",
+    "code": "FIT-LB-014",
+    "minimumEducation": "S2 — Magister",
+    "courseSemester": 4
+  },
+  {
+    "id": "sikc-iot",
+    "programId": "sikc",
+    "title": "Internet of Things",
+    "salaryMin": 200000,
+    "salaryMax": 300000,
+    "salaryUnit": "per pertemuan",
+    "quota": 1,
+    "publishedAt": "2026-10-11",
+    "deadline": "2027-01-31",
+    "teachingSchedule": [
+      {
+        "day": "Rabu",
+        "start": "08:00",
+        "end": "09:40",
+        "available": true
+      },
+      {
+        "day": "Jumat",
+        "start": "13:00",
+        "end": "14:40",
+        "available": false
+      }
+    ],
+    "expertiseChips": [
+      "Internet of Things",
+      "Sensor perkotaan",
+      "Infrastruktur kota cerdas"
+    ],
+    "location": "Kampus FIT · Bandung",
+    "code": "FIT-LB-015",
+    "minimumEducation": "S2 — Magister",
+    "courseSemester": 6
+  },
+  {
+    "id": "marketing-analytics",
+    "programId": "manajemen-pemasaran",
+    "title": "Perilaku Konsumen",
+    "salaryMin": 150000,
+    "salaryMax": 250000,
+    "salaryUnit": "per pertemuan",
+    "quota": 2,
+    "publishedAt": "2026-10-10",
+    "deadline": "2027-01-31",
+    "teachingSchedule": [
+      {
+        "day": "Selasa",
+        "start": "10:00",
+        "end": "11:40",
+        "available": true
+      },
+      {
+        "day": "Jumat",
+        "start": "08:00",
+        "end": "09:40",
+        "available": false
+      }
+    ],
+    "expertiseChips": [
+      "Analitik pemasaran",
+      "Riset pasar",
+      "Perilaku konsumen"
+    ],
+    "location": "Kampus FIT · Bandung",
+    "code": "FIT-LB-016",
+    "minimumEducation": "S2 — Magister",
+    "courseSemester": 2
+  },
+  {
+    "id": "multimedia-ux",
+    "programId": "multimedia",
+    "title": "Desain Pengalaman Pengguna",
+    "salaryMin": 200000,
+    "salaryMax": 300000,
+    "salaryUnit": "per pertemuan",
+    "quota": 1,
+    "publishedAt": "2026-10-14",
+    "deadline": "2027-01-31",
+    "teachingSchedule": [
+      {
+        "day": "Rabu",
+        "start": "10:00",
+        "end": "11:40",
+        "available": false
+      },
+      {
+        "day": "Kamis",
+        "start": "13:00",
+        "end": "14:40",
+        "available": true
+      }
+    ],
+    "expertiseChips": [
+      "Desain UI/UX",
+      "Prototipe interaktif",
+      "Riset pengguna"
+    ],
+    "location": "Kampus FIT · Bandung",
+    "code": "FIT-LB-017",
+    "minimumEducation": "S2 — Magister",
+    "courseSemester": 2
+  },
+  {
+    "id": "telecom-optik",
+    "programId": "telekomunikasi",
+    "title": "Sistem Komunikasi Optik",
+    "salaryMin": 175000,
+    "salaryMax": 275000,
+    "salaryUnit": "per pertemuan",
+    "quota": 1,
+    "publishedAt": "2026-10-20",
+    "deadline": "2027-01-31",
+    "expertiseChips": [
+      "Serat optik",
+      "Transmisi data",
+      "Jaringan optik"
+    ],
+    "location": "Kampus FIT · Bandung",
+    "code": "FIT-LB-018",
+    "minimumEducation": "S2 — Magister",
+    "teachingSchedule": [
+      {
+        "day": "Senin",
+        "start": "08:00",
+        "end": "09:40",
+        "available": true
+      }
+    ],
+    "courseSemester": 5
+  },
+  {
+    "id": "tk-plc",
+    "programId": "teknologi-komputer",
+    "title": "Sistem PLC",
+    "salaryMin": 200000,
+    "salaryMax": 300000,
+    "salaryUnit": "per pertemuan",
+    "quota": 1,
+    "publishedAt": "2026-10-19",
+    "deadline": "2027-01-31",
+    "expertiseChips": [
+      "Otomasi industri",
+      "Pemrograman PLC",
+      "Sistem kontrol"
+    ],
+    "location": "Kampus FIT · Bandung",
+    "code": "FIT-LB-019",
+    "minimumEducation": "S2 — Magister",
+    "teachingSchedule": [
+      {
+        "day": "Rabu",
+        "start": "13:00",
+        "end": "14:40",
+        "available": true
+      }
+    ],
+    "courseSemester": 4
+  },
+  {
+    "id": "sia-pajak",
+    "programId": "sia",
+    "title": "Dasar Perpajakan",
+    "salaryMin": 175000,
+    "salaryMax": 250000,
+    "salaryUnit": "per pertemuan",
+    "quota": 1,
+    "publishedAt": "2026-10-18",
+    "deadline": "2027-01-31",
+    "expertiseChips": [
+      "Perpajakan",
+      "Akuntansi",
+      "Pelaporan pajak"
+    ],
+    "location": "Kampus FIT · Bandung",
+    "code": "FIT-LB-020",
+    "minimumEducation": "S2 — Magister",
+    "teachingSchedule": [
+      {
+        "day": "Kamis",
+        "start": "10:00",
+        "end": "11:40",
+        "available": true
+      }
+    ],
+    "courseSemester": 3
+  },
+  {
+    "id": "hotel-reservasi",
+    "programId": "perhotelan",
+    "title": "Reservasi Hotel",
+    "salaryMin": 150000,
+    "salaryMax": 225000,
+    "salaryUnit": "per pertemuan",
+    "quota": 1,
+    "publishedAt": "2026-10-17",
+    "deadline": "2027-01-31",
+    "expertiseChips": [
+      "Reservasi",
+      "Layanan tamu",
+      "Operasional hotel"
+    ],
+    "location": "Kampus FIT · Bandung",
+    "code": "FIT-LB-021",
+    "minimumEducation": "S2 — Magister",
+    "teachingSchedule": [
+      {
+        "day": "Selasa",
+        "start": "08:00",
+        "end": "09:40",
+        "available": true
+      }
+    ],
+    "courseSemester": 1
+  },
+  {
+    "id": "hotel-kuliner",
+    "programId": "perhotelan",
+    "title": "Gastronomi dan Seni Kuliner",
+    "salaryMin": 150000,
+    "salaryMax": 225000,
+    "salaryUnit": "per pertemuan",
+    "quota": 1,
+    "publishedAt": "2026-10-11",
+    "deadline": "2027-01-31",
+    "expertiseChips": [
+      "Gastronomi",
+      "Teknik memasak",
+      "Seni penyajian"
+    ],
+    "location": "Kampus FIT · Bandung",
+    "code": "FIT-LB-022",
+    "minimumEducation": "S2 — Magister",
+    "teachingSchedule": [
+      {
+        "day": "Jumat",
+        "start": "08:00",
+        "end": "09:40",
+        "available": true
+      }
+    ],
+    "courseSemester": 4
+  }
+]

@@ -1,0 +1,88 @@
+LOGO PRODI FIT TELKOM UNIVERSITY
+Dikumpulkan: 2 Oktober 2026
+
+10 berkas utama dan 3 varian. Seluruh berkas logo disalin tanpa mengubah gambar aslinya.
+Berkas pratinjau hanya untuk melihat koleksi; gunakan masing-masing PNG untuk Figma.
+
+SUMBER DAN CATATAN
+
+D3 Teknologi Telekomunikasi
+D3_Teknologi_Telekomunikasi_arsip.png
+https://dte.telkomuniversity.ac.id/wp-content/uploads/2021/02/logo-kecil.png
+Berkas dari arsip situs Prodi tahun 2021; bukan konfirmasi versi terbaru.
+
+D3 Rekayasa Perangkat Lunak Aplikasi
+D3_Rekayasa_Perangkat_Lunak_Aplikasi.png
+https://dif.telkomuniversity.ac.id/wp-content/uploads/2025/09/NEW-Logo-D3-RPLA.png
+Judul media: NEW – Logo D3 RPLA.
+
+D3 Sistem Informasi
+D3_Sistem_Informasi.png
+https://dim.telkomuniversity.ac.id/wp-content/uploads/2023/05/logo-removebg-preview.png
+Berkas diambil dari CDN yang digunakan situs Prodi.
+
+D3 Sistem Informasi Akuntansi
+D3_Sistem_Informasi_Akuntansi.png
+https://dac.telkomuniversity.ac.id/wp-content/uploads/2025/06/Untitled-design.png
+Identitas visual menggunakan nama Digital Accounting.
+
+D3 Teknologi Komputer
+D3_Teknologi_Komputer.png
+https://dce.telkomuniversity.ac.id/wp-content/uploads/2025/07/Logo_D3_TK-removebg.png
+Teks dalam logo: Diploma in Computer Engineering.
+
+D3 Manajemen Pemasaran
+D3_Manajemen_Pemasaran_Digital_Marketing.png
+https://dmm.telkomuniversity.ac.id/wp-content/uploads/2023/06/Logo-D3-Digital-Marketing-terbaru.png
+Identitas visual menggunakan nama D3 Digital Marketing. Varian resolusi lebih besar disertakan terpisah.
+
+D3 Perhotelan
+D3_Perhotelan.png
+https://dho.telkomuniversity.ac.id/wp-content/uploads/2026/08/edit-logo-hotel-tel-u.png
+Teks dalam logo: Diploma of Hotel Operations.
+
+S1 Terapan Teknologi Rekayasa Multimedia
+S1_Terapan_Teknologi_Rekayasa_Multimedia.png
+https://dsm.telkomuniversity.ac.id/wp-content/uploads/2023/03/Logo-Prodi-Mono-Tone-gold-1-1.png
+Varian monokrom emas dari situs Prodi.
+
+S2 Terapan Rekayasa Teknologi Informasi
+S2_Terapan_Rekayasa_Teknologi_Informasi.png
+https://maite.telkomuniversity.ac.id/wp-content/uploads/2026/03/Logo-Nama.png
+Logo ditampilkan di halaman masuk. Daftar prodi rekrutmen tetap mengikuti data lowongan.
+
+VARIAN
+Varian/D3_Digital_Marketing_resolusi_besar_2021.png
+https://dmm.telkomuniversity.ac.id/wp-content/uploads/2021/08/Logo-D3-Digital-Marketing.png
+Varian/D3_Telekomunikasi_merah_arsip_2016.png
+https://dte.telkomuniversity.ac.id/wp-content/uploads/2016/01/LogoDTEred.png
+Varian/S1_Terapan_TRM_simbol.png
+https://dsm.telkomuniversity.ac.id/wp-content/uploads/2023/03/logoweb.png
+
+S1 Terapan Sistem Informasi Kota Cerdas
+S1_Terapan_Sistem_Informasi_Kota_Cerdas.png
+https://abscis.telkomuniversity.ac.id/assets/img/logosikcmainv2.png
+Sumber: header situs resmi Prodi SIKC. Diunduh 16 Oktober 2026 tanpa mengubah gambar.
+Artikel peluncuran logo: https://abscis.telkomuniversity.ac.id/detailberita/31
+
+Logo Telekomunikasi berasal dari arsip situs Prodi; versi terbaru belum terkonfirmasi.
+
+LOKASI KAMPUS
+Tautan Maps mengarah ke Gedung Selaru / Fakultas Ilmu Terapan, Telkom University, Bandung.
+Alamat rujukan: https://abscis.telkomuniversity.ac.id/index.php (diakses 16 Oktober 2026).
+
+assets/fit-campus-animation.png — User-selected campus animation illustration, supplied 2026-10-26; used on the Kaprodi login page.
+
+KAPRODI PORTAL IDENTITY — 17 November 2026
+assets/kaprodi-fit-academic-logo.png — Bespoke portal identity generated with the built-in image generation tool. Transparent PNG, 2172 × 724. Former identity of the Kaprodi header. This is a portal identity, not the official Telkom University or faculty logo.
+Design brief: a clean horizontal academic lockup combining an open book with an ascending central page for academic leadership, deep blue and cobalt with a small green accent. Exact text: KAPRODI FIT / Ketua Program Studi / Fakultas Ilmu Terapan. Preserve transparency and aspect ratio.
+References reviewed for context and academic identity hierarchy, without copying their marks:
+https://sas.telkomuniversity.ac.id/
+https://smb.telkomuniversity.ac.id/event/telu-camp-juni
+https://www.biola.edu/brand/toolkits-standards/logos
+https://www.monmouth.edu/brand/logo/management-and-leadership/
+
+IDENTITAS PORTAL SDM — 15 Desember 2026
+assets/sdm-fit-buku.svg — Logo empat warna yang dirancang untuk portal SDM FIT. Sosok manusia dan buku terbuka menggunakan biru, hijau, kuning, dan merah sesuai pilihan pengguna.
+
+assets/kaprodi-fit.svg — Identitas portal Kaprodi FIT. Bentuk vektor berdasarkan rancangan logo baru dengan palet SDM FIT. Toga biru melambangkan kepemimpinan akademik dan penjagaan mutu. Lingkaran kuning menempatkan potensi dosen di pusat rekrutmen. Dua halaman buku melambangkan pertumbuhan melalui pembelajaran (hijau) dan keberanian mengambil keputusan (merah). Garis dasar biru menyatukan keduanya dalam tanggung jawab Kaprodi.

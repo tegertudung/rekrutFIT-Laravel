@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'required' => ':Attribute wajib diisi.',
+    'email' => 'Masukkan email yang valid.',
+    'confirmed' => 'Konfirmasi :attribute tidak cocok.',
+    'unique' => ':Attribute sudah digunakan.',
+    'missing' => 'Kolom :attribute tidak boleh dikirim.',
+    'regex' => 'Format :attribute tidak sesuai.',
+    'string' => ':Attribute harus berupa teks.',
+    'numeric' => ':Attribute harus berupa angka.',
+    'integer' => ':Attribute harus berupa bilangan bulat.',
+    'in' => 'Pilihan :attribute tidak tersedia.',
+    'accepted' => 'Anda perlu menyetujui :attribute.',
+    'array' => 'Format :attribute tidak sesuai.',
+    'date' => 'Tanggal :attribute tidak valid.',
+    'date_format' => 'Format tanggal atau waktu :attribute harus :format.',
+    'after' => 'Waktu :attribute harus setelah :date.',
+    'after_or_equal' => ':Attribute tidak boleh sebelum :date.',
+    'file' => ':Attribute harus berupa berkas.',
+    'mimes' => ':Attribute harus berupa berkas :values.',
+    'uploaded' => 'Unggahan :attribute gagal. Periksa ukuran berkas.',
+    'max' => ['string' => ':Attribute maksimal :max karakter.', 'file' => 'Ukuran :attribute maksimal :max KB.', 'numeric' => ':Attribute maksimal :max.', 'array' => ':Attribute maksimal :max item.'],
+    'min' => ['string' => ':Attribute minimal :min karakter.', 'file' => 'Ukuran :attribute minimal :min KB.', 'numeric' => ':Attribute minimal :min.', 'array' => ':Attribute minimal :min item.'],
+    'password' => ['letters' => 'Kata sandi harus memuat huruf.', 'numbers' => 'Kata sandi harus memuat angka.'],
+    'attributes' => ['name' => 'nama lengkap', 'password' => 'kata sandi', 'password_confirmation' => 'konfirmasi kata sandi', 'title' => 'mata kuliah', 'deadline' => 'batas lamaran', 'quota' => 'kuota', 'phone' => 'nomor telepon', 'experience' => 'pengalaman', 'city' => 'kota', 'bank' => 'bank', 'major' => 'program studi', 'education' => 'pendidikan', 'institution' => 'institusi', 'expertise' => 'keahlian', 'account_number' => 'nomor rekening'],
+];

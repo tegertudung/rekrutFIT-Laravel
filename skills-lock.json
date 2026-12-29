@@ -1,0 +1,19 @@
+{
+  "skills": {
+    "laravel-specialist": {
+      "commit": "2a775921812cc1621a104c29adc2a72d0d243b9d",
+      "computedHash": "85543b475b6dfb0d4a1e1cfc278feb08921501e697ff088d996e2be2cbcb34a6",
+      "skillPath": "plugin/skills/laravel-specialist/SKILL.md",
+      "source": "jeffallan/claude-skills",
+      "sourceType": "github"
+    },
+    "laravel-tdd": {
+      "commit": "b5aa19e15c8fd370319ea22f8d1104d42aa0af34",
+      "computedHash": "006ad22ac3d173507df1cdf01e4baf937622441c39b124c6226b7a450a3cfdc4",
+      "skillPath": "skills/laravel-tdd/SKILL.md",
+      "source": "affaan-m/ECC",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

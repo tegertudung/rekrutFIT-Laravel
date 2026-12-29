@@ -1,0 +1,98 @@
+/* Panitia uses the blue FIT dashboard and accent colours from the role menus. */
+.staff-flow {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-content: start;
+    gap: 1.35rem;
+    overflow-wrap: anywhere;
+}
+.staff-flow :is(h1,h2,h3,p,dl,dd) { margin: 0; }
+.staff-flow h1 {font-size: clamp(1.5rem,3vw,2rem); letter-spacing:-.03em; line-height:1.25}
+.staff-flow h2 {font-size:1.2rem; letter-spacing:-.02em}
+.staff-flow h3 {font-size:1rem}
+.staff-flow :is(p,dl,ol) {line-height:1.6}
+.staff-flow :is(small,dt) {display:block;font-size:.875rem;color:var(--muted);line-height:1.55}
+.staff-flow :is(.card,form,fieldset,label) {min-width:0}
+.staff-flow .card {display:grid;align-content:start;gap:1rem}
+.staff-flow svg {width:1.15rem;height:1.15rem;flex-shrink:0}
+.staff-split,.staff-flex {display:flex;flex-wrap:wrap;gap:.75rem;align-items:center}
+.staff-split {justify-content:space-between}
+.staff-hero {
+    color:white;
+    isolation:isolate;
+    position:relative;
+    overflow:hidden;
+    background:linear-gradient(107deg,#075be7,#1668ed 54%,#3881f7);
+    border-radius:1.35rem;
+    padding:clamp(1.35rem,3vw,2.35rem);
+}
+.staff-hero h1 {color:inherit;margin:.25rem 0}
+.staff-hero p {color:inherit}
+.staff-hero .staff-flex {margin-top:1.4rem}
+.staff-hero a,.staff-tip a {display:inline-flex;align-items:center;gap:.5rem;padding:.65rem 1rem;border-radius:.7rem;color:white;background:#00278355;font-size:.93rem;text-decoration:none;font-weight:650}
+.staff-hero a:hover {background:#00278388}
+.staff-hero > svg {position:absolute;z-index:-1;width:12.5rem;height:12.5rem;right:2.2rem;top:50%;transform:translateY(-50%);opacity:.15;stroke-width:1.6}
+.staff-tip {display:flex;align-items:center;gap:1rem;background:linear-gradient(108deg,#007c67,#06937f);color:white;padding:1.15rem clamp(1rem,3vw,2.2rem);border-radius:1.15rem}
+.staff-tip > svg {box-sizing:content-box;border-radius:.8rem;padding:.85rem;background:#ffffff29;width:1.5rem;height:1.5rem}
+.staff-tip a {margin-left:auto;background:#ffffff25;white-space:nowrap}
+.staff-tip a:hover {background:#005c56}
+.staff-queues {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem}
+.staff-queues .card {align-items:center;grid-template-columns:1fr auto;text-decoration:none;color:var(--ink);gap:.75rem .35rem;border:1px solid var(--line);transition:border-color .16s,box-shadow .16s}
+.staff-queues .card:hover,.staff-queues .card[aria-current] {box-shadow:0 5px 14px #0b38630f;border-color:#2d77d9}
+.staff-queues .card b {font-size:1.6rem;font-variant-numeric:tabular-nums}
+.staff-queues .card strong {grid-column:1 / -1}
+.staff-queues .card svg {box-sizing:content-box;width:1.55rem;height:1.55rem;padding:.8rem;border-radius:.9rem;color:#7857eb;background:#f4f1ff}
+.staff-queues .card:nth-child(2) svg {color:#1671ec;background:#ecf6ff}
+.staff-queues .card:nth-child(3) svg {color:#008e71;background:#e7fcf5}
+.staff-queues .card:nth-child(4) svg {color:#bb7909;background:#fff8e3}
+.staff-search {display:grid;grid-template-columns:1.3fr 1fr auto auto;gap:.875rem;align-items:end}
+.staff-flow :is(select,input:not([type="hidden"],[type="checkbox"]),textarea) {display:block;width:100%;margin-top:.3rem;min-width:0}
+.staff-row {display:grid;grid-template-columns:1fr 1.1fr 1fr auto;gap:1rem;align-items:center;padding-top:1rem;border-top:1px solid var(--line)}
+.staff-empty {display:grid;justify-items:center;text-align:center;gap:.5rem;padding:2rem 1rem;color:var(--muted)}
+.staff-empty svg {width:2.5rem;height:2.5rem}
+.staff-empty strong {color:var(--ink)}
+#daftar {scroll-margin-top:6.5rem}
+.staff-intro.card {gap:.45rem}
+.staff-intro > span {color:var(--brand);font-weight:700}
+.staff-columns {display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:1.35rem}
+.staff-fields {display:grid;gap:.8rem}
+.staff-fields div {display:grid;grid-template-columns:1fr 1.6fr;gap:.9rem}
+.staff-fields dd {font-weight:600;font-size:.94rem;white-space:pre-wrap}
+.staff-file {display:flex;align-items:center;gap:.8rem;padding:.75rem;background:var(--soft);color:var(--ink);font-weight:650;border-radius:.75rem;text-decoration:none}
+.staff-file:hover {color:var(--brand)}
+.staff-file small {font-weight:450}
+.staff-file svg:last-child {margin-left:auto}
+.staff-form,.staff-form fieldset {display:grid;gap:1rem}
+.staff-form fieldset {padding:1rem;gap:.5rem;border:1px solid var(--line);border-radius:.85rem}
+.staff-form legend {font-weight:650;padding:0 .5rem}
+.staff-form label.staff-check {display:flex;gap:.65rem;align-items:start;cursor:pointer;line-height:1.5}
+.staff-form .staff-check input {margin:.15rem 0 0;min-height:0;width:1.25rem;height:1.25rem;accent-color:var(--brand);flex:none}
+.staff-form label.staff-score {display:grid;grid-template-columns:1fr minmax(0,11rem);gap:.75rem;align-items:center;line-height:1.55}
+.staff-sheet summary {font-weight:720;cursor:pointer}
+.staff-sheet[open] > summary {margin-bottom:1rem}
+.staff-sheet ol {padding-left:1.35rem}
+.staff-history {list-style:none;padding:0;margin:0}
+.staff-history li {border-left:2px solid var(--line);padding:0 0 1.3rem 1.35rem;position:relative}
+.staff-history li:last-child {padding-bottom:0}
+.staff-history li::before {content:"";position:absolute;border-radius:50%;width:.65rem;height:.65rem;background:#9daec3;top:.45rem;left:calc(-.325rem - 1px)}
+.staff-history li:first-child::before {background:var(--brand)}
+.staff-history p {font-size:.92rem;margin-top:.45rem}
+.staff-message {padding:1rem;color:#133e77;background:#eff6ff;border-radius:.875rem}
+.staff-message p,.staff-history p {white-space:pre-wrap}
+@media(max-width:960px) {
+    .staff-columns {grid-template-columns:minmax(0,1fr)}
+    .staff-queues,.staff-search {grid-template-columns:repeat(2,minmax(0,1fr))}
+    .staff-row {grid-template-columns:repeat(2,minmax(0,1fr))}
+    .staff-hero > svg {right:.6rem}
+}
+@media(max-width:580px) {
+    .staff-hero > svg,.staff-tip > svg {display:none}
+    .staff-tip {display:grid}
+    .staff-tip a {margin:0;justify-self:start}
+    .staff-queues {gap:.75rem}
+    .staff-queues .card {padding:.85rem}
+    .staff-queues .card svg {padding:.5rem;width:1.2rem;height:1.2rem}
+    .staff-search,.staff-row,.staff-form label.staff-score {grid-template-columns:minmax(0,1fr);gap:.5rem}
+    .staff-flow .staff-fields div {grid-template-columns:minmax(0,1fr);gap:.1rem}
+    .staff-flow {gap:1rem}
+}

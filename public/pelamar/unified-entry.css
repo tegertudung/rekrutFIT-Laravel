@@ -1,0 +1,213 @@
+/* Shared sign-in for applicants and faculty staff. */
+.fit-unified-entry .fit-login-content { max-width: 28rem; }
+.fit-unified-entry .fit-login-center { padding-block: clamp(1.25rem, 3.6vh, 3rem); }
+.fit-unified-entry .fit-login-intro p { margin-top: .7rem; }
+.fit-unified-entry .fit-login-form { margin-top: 1.7rem; }
+.fit-unified-entry .fit-login-fields { gap: 1.1rem; }
+.fit-unified-entry .fit-login-signup { margin-top: 1.1rem; }
+.fit-entry-demo-buttons { display: grid; gap: .5rem; }
+.fit-unified-entry .fit-entry-demo-buttons > button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: .4rem;
+  flex: 1 1 auto;
+  min-height: 44px;
+  padding: .5rem .65rem;
+  border: 1px solid #cbded1;
+  border-radius: 8px;
+  background: white;
+  color: #205b3d;
+}
+.fit-entry-demo-buttons strong { font-weight: 600; }
+.fit-unified-entry .fit-entry-demo-buttons button:hover { background: #e9f3ec; }
+.fit-unified-entry .fit-login-explore { text-decoration: underline; text-underline-offset: .25em; }
+
+
+.fit-unified-entry .fit-login-intro p { max-width: none; }
+.fit-login-program[hidden] { display: none; }
+.fit-login-program-select {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+  min-height: 50px;
+  padding: .7rem .9rem;
+  background: #fff;
+  border: 1px solid #dce4de;
+  border-radius: 9px;
+  color: var(--login-ink);
+  line-height: 1.5;
+}
+.fit-login-program-select .icon { flex: none; }
+.fit-login-program-select select {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+  font-size: 1rem;
+}
+.fit-login-program-select:focus-within { border-color: var(--login-accent); box-shadow: 0 0 0 3px #08744320; }
+.fit-login-program small { display: block; margin-top: .4rem; font-size: .875rem; line-height: 1.55; color: #4e6657; }
+
+/* Keep the ten marks aligned. Full names appear on hover, focus and activation. */
+.fit-unified-entry .fit-programs { margin-top: 1.45rem; }
+.fit-programs h2 {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  text-align: center;
+  text-wrap: balance;
+  color: #475f52;
+  font-size: .875rem;
+  font-weight: 650;
+  letter-spacing: 0;
+  line-height: 1.5;
+}
+.fit-programs h2::before, .fit-programs h2::after { content: ""; background: #e0e8e3; height: 1px; flex: 1; }
+.fit-programs ul {
+  position: relative;
+  container-type: inline-size;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: .5rem .25rem;
+  margin: .875rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.fit-programs li { min-width: 0; }
+.fit-programs .fit-mark {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  min-height: 44px;
+  padding: .5rem 0;
+  border-radius: .625rem;
+}
+.fit-mark:focus-visible { outline: 2px solid var(--login-accent); outline-offset: 0; }
+.fit-mark:focus-visible, .fit-mark:active { background: #f1f8f4; }
+/* Use the section heading's space so a long name never covers another logo. */
+.fit-mark::after {
+  content: attr(aria-label);
+  display: none;
+  position: absolute;
+  inset-inline: 0;
+  bottom: 100%;
+  min-height: 2.625rem;
+  align-content: center;
+  background: white;
+  color: var(--login-accent);
+  font-size: .875rem;
+  font-weight: 650;
+  line-height: 1.5;
+  text-align: center;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+  pointer-events: none;
+}
+.fit-mark:focus-visible::after { display: block; }
+@media (hover: hover) {
+  .fit-mark:hover { background: #f1f8f4; }
+  .fit-mark:hover::after { display: block; }
+  .fit-programs ul:has(.fit-mark:hover) .fit-mark:not(:hover)::after { display: none; }
+}
+.fit-programs ul:has(:popover-open) .fit-mark::after { display: none; }
+.fit-mark-symbol {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  width: min(3rem, 15cqi);
+  aspect-ratio: 1;
+}
+.fit-mark-symbol img {
+  display: block;
+  width: var(--logo-size, 100%);
+  max-width: none;
+  height: auto;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(var(--logo-x, -50%), var(--logo-y, -50%));
+}
+/* Frame the symbol in each original file, leaving the complete artwork in the dialog. */
+.fit-mark-symbol[data-mark="telekomunikasi"] { --logo-size: 374%; --logo-x: -9.8%; --logo-y: -47.5%; }
+.fit-mark-symbol[data-mark="rpla"] { --logo-size: 94%; }
+.fit-mark-symbol[data-mark="sistem-informasi"] { --logo-size: 186%; --logo-x: -33%; --logo-y: -52.5%; }
+.fit-mark-symbol[data-mark="sistem-informasi"] img {
+  clip-path: polygon(0 0, 40% 0, 40% 44%, 48% 49%, 100% 49%, 100% 100%, 0 100%);
+}
+.fit-mark-symbol:is([data-mark="sia"], [data-mark="teknologi-komputer"], [data-mark="rti"]) {
+  clip-path: inset(0 14%);
+}
+.fit-mark-symbol[data-mark="sia"] { --logo-size: 416%; --logo-x: -8.85%; --logo-y: -51%; }
+.fit-mark-symbol[data-mark="teknologi-komputer"] { --logo-size: 639%; --logo-x: -7.35%; }
+.fit-mark-symbol[data-mark="manajemen-pemasaran"] { --logo-size: 260%; --logo-x: -14%; }
+.fit-mark-symbol[data-mark="manajemen-pemasaran"] img { clip-path: inset(0 71.4% 0 0); }
+.fit-mark-symbol[data-mark="perhotelan"] { --logo-size: 96%; }
+.fit-mark-symbol[data-mark="multimedia"] { --logo-size: 154%; --logo-x: -49.3%; }
+.fit-mark-symbol[data-mark="sikc"] { --logo-size: 182%; --logo-x: -34%; width: min(3.75rem, 16cqi); aspect-ratio: 1.25; }
+.fit-mark-symbol[data-mark="rti"] { --logo-size: 356%; --logo-x: -8.75%; }
+.fit-unified-entry .fit-entry-pop {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  padding: 1.75rem;
+  width: min(25rem, 100vw - 2rem);
+  height: fit-content;
+  max-height: calc(100dvh - 2rem);
+  overflow: auto;
+  border: 1px solid #dfe8e2;
+  border-radius: 1rem;
+  background: white;
+  color: #182f23;
+  box-shadow: 0 12px 50px #102b2124;
+}
+.fit-entry-pop::backdrop { background: rgb(16 39 29 / 38%); }
+.fit-entry-pop .fit-pop-close {
+  position: absolute;
+  top: .45rem;
+  right: .45rem;
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  color: #496052;
+}
+.fit-pop-close:hover { background: #f0f6f2; }
+.fit-entry-pop h2 { font-size: 1.25rem; }
+#app .fit-entry-pop p { font-size: .9375rem; line-height: 1.55; color: #51655a; margin: .7rem 0 1.1rem; }
+#app .fit-entry-pop p:last-child { margin: 1rem 0 0; font-size: .875rem; }
+.fit-mark-pop { text-align: center; }
+.fit-mark-pop img { display: block; width: 95%; height: 9rem; object-fit: contain; margin: 1rem auto 1.5rem; }
+/* Both files have a square canvas with generous transparent top and bottom margins. */
+#fit-mark-multimedia img, #fit-mark-sistem-informasi img { height: auto; aspect-ratio: 1.9; object-fit: cover; }
+.fit-mark-pop h3 { overflow-wrap: anywhere; font-size: 1.125rem; line-height: 1.45; text-wrap: balance; }
+.fit-unified-entry .fit-login-footer { flex-wrap: wrap; gap: .4rem .75rem; }
+.fit-entry-links { display: flex; align-items: center; gap: 1rem; }
+.fit-entry-links button { min-height: 36px; color: #496052; font: inherit; }
+.fit-entry-links button:hover { color: var(--login-accent); text-decoration: underline; }
+@media (max-width: 430px) {
+  .fit-unified-entry .fit-login-footer { justify-content: center; }
+}
+@media (min-width: 901px) and (max-height: 825px) {
+  .fit-unified-entry .fit-login-main { padding-block: 1.1rem .875rem; }
+  .fit-unified-entry .fit-login-center { padding-block: 1rem; }
+  .fit-unified-entry .fit-login-intro p { margin-top: .4rem; }
+  .fit-unified-entry .fit-login-form, .fit-unified-entry .fit-programs { margin-top: 1.125rem; }
+  .fit-unified-entry .fit-login-fields { gap: .85rem; }
+  .fit-unified-entry .fit-login-submit { margin-top: 1rem; }
+  .fit-unified-entry .fit-login-signup { margin-top: .75rem; }
+  .fit-programs ul { margin-top: .55rem; row-gap: .25rem; }
+}
+
+@media (min-width: 901px) and (max-width: 1450px) {
+  .fit-unified-entry .fit-login-brand > .institution-brand-logos { width: clamp(13.5rem, 18vw, 16rem); }
+}
+@media (min-width: 1101px) and (max-width: 1280px) {
+  .fit-unified-entry .fit-login-brand > .institution-brand-logos + span { display: none; }
+}

@@ -1,0 +1,16 @@
+rekrutFIT  |  Portal Rekrutmen Dosen Luar Biasa
+
+1. Ekstrak seluruh isi ZIP. Buka terminal di folder yang memuat file ini.
+2. Pastikan PHP 8.3 atau 8.4 tersedia. Lihat README.md untuk ekstensi PHP.
+3. Jalankan php setup.php --demo
+4. Simpan kata sandi tiga akun uji yang muncul satu kali di terminal.
+5. Jalankan php run.php
+6. Buka http://127.0.0.1:8000
+
+Pilih lowongan Pemrograman Berbasis Web 1 untuk mencoba peran Kaprodi RPLA.
+Gunakan data contoh. Untuk keluar dari server lokal, tekan Ctrl+C.
+
+Panduan utama ada di README.md
+Dokumentasi dan koleksi Postman ada di docs/
+Tes dijalankan dengan php artisan test
+Kode sumber situs awal tersedia di referensi/

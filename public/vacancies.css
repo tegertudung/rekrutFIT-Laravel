@@ -1,404 +1,208 @@
-/* Vacancy colors follow the program identity across the list and detail view. */
-.program-theme {
-  --program-accent: #196d48;
-  --program-color: #38a775;
-  --program-surface: #edf8f0;
-  --program-soft: #dcefe3;
-  --program-border: #c5dfce;
-  --program-button: var(--program-accent);
-  --program-button-text: #fff;
-}
-.program-theme[data-program-theme="yellow"] {
-  --program-accent: #80600b;
-  --program-color: #e8b82c;
-  --program-surface: #fff8df;
-  --program-soft: #f8ebba;
-  --program-border: #eddaa0;
-  --program-button: #f1c849;
-  --program-button-text: #4d3c0a;
-}
-.program-theme[data-program-theme="green"] {
-  --program-accent: #176b40;
-  --program-color: #35aa67;
-  --program-surface: #ebf8ed;
-  --program-soft: #d9efdf;
-  --program-border: #bddfc7;
-}
-.program-theme[data-program-theme="blue"] {
-  --program-accent: #285f86;
-  --program-color: #58a5d0;
-  --program-surface: #edf6fc;
-  --program-soft: #dcecf7;
-  --program-border: #c6dfee;
-}
-.program-theme[data-program-theme="teal"] {
-  --program-accent: #146a68;
-  --program-color: #23aaa1;
-  --program-surface: #edf9f7;
-  --program-soft: #d9efeb;
-  --program-border: #bfe0da;
-}
-.program-theme[data-program-theme="forest"] {
-  --program-accent: #28613f;
-  --program-color: #669d69;
-  --program-surface: #eff6ed;
-  --program-soft: #deebd9;
-  --program-border: #cbdcc3;
-}
-.program-theme[data-program-theme="orange"] {
-  --program-accent: #934715;
-  --program-color: #eb9134;
-  --program-surface: #fff3e7;
-  --program-soft: #f9e3ca;
-  --program-border: #ecd1b5;
-}
-.program-theme[data-program-theme="gold"] {
-  --program-accent: #806117;
-  --program-color: #c7a226;
-  --program-surface: #faf5e4;
-  --program-soft: #eee3bd;
-  --program-border: #e2d4a8;
-}
-.program-theme[data-program-theme="rose"] {
-  --program-accent: #984451;
-  --program-color: #d27684;
-  --program-surface: #fff0f2;
-  --program-soft: #f7dfe4;
-  --program-border: #ebcbd2;
-}
-.program-theme[data-program-theme="coral"] {
-  --program-accent: #a3443c;
-  --program-color: #de7e72;
-  --program-surface: #fff1ed;
-  --program-soft: #f9dfd8;
-  --program-border: #efcbc3;
-}
-.program-theme[data-program-theme="red"] {
-  --program-accent: #a13c45;
-  --program-color: #d85d68;
-  --program-surface: #fff1f2;
-  --program-soft: #f8dfe2;
-  --program-border: #edc9ce;
-}
+/* Dashboard, catalogue and publication editor */
+.vac-stack, .vac-stack * { min-width: 0 }
+.vac-stack { display: grid; align-content: start; gap: 1.25rem; overflow-wrap: anywhere }
+.vac-stack [hidden] { display: none !important }
+.vac-stack :is(h1,h2,h3) + p { margin-top: .4rem }
+.vac-stack label { display: grid; align-content: start; gap: .4rem }
+.vac-stack label small { font-size: .84rem; font-weight: 450 }
+.vac-stack input:disabled, .vac-stack input[readonly] { color: var(--muted); background: var(--surface) }
+.vac-row, .vac-between, .vac-link, .vac-sample { display: flex; align-items: center; gap: .75rem }
+.vac-row, .vac-between { flex-wrap: wrap }
+.vac-between { justify-content: space-between; gap: 1rem }
+.vac-link { display: inline-flex; width: fit-content; gap: .35rem; font-size: .91rem; font-weight: 670; min-height: 2.25rem }
+.vac-link:hover, .vac-top h3 a:hover { text-decoration: underline; text-underline-offset: .22em }
+.vac-columns { display: grid; align-items: start; gap: 1.25rem; grid-template-columns: minmax(0,2.2fr) minmax(18rem,1fr) }
+.vac-symbol { width: 3rem; height: 3rem; display: grid; place-items: center; flex: none; border-radius: .92rem; background: var(--soft); color: var(--brand) }
+.vac-symbol svg.lucide { width: 1.55rem; height: 1.55rem }
+.vac-hero { display: flex; align-items: center; position: relative; overflow: hidden; isolation: isolate; border-radius: 1.35rem; min-height: 16rem; background: #075feb; color: white; padding: clamp(1.5rem,3.1vw,3rem) }
+.vac-hero img { position: absolute; z-index: -2; right: 0; top: 0; height: 100%; width: 56%; object-fit: cover; object-position: 50% 42% }
+.vac-hero::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(100deg, #0657d3 5%, #0864f4 44%, rgb(3 92 229 / 76%) 52%, rgb(11 105 255 / 4%) 76%) }
+.vac-hero > div { width: 55% }
+.vac-hero p { font-size: .97rem; line-height: 1.6 }
+.vac-hero p:first-child { font-size: .91rem; font-weight: 560 }
+.vac-hero h1 { margin: .45rem 0; font-size: clamp(1.8rem,3.25vw,2.6rem); line-height: 1.25; color: white }
+.vac-hero .vac-row { margin-top: 1.5rem }
+.vac-hero a { display: inline-flex; align-items: center; gap: .65rem; min-height: 2.9rem; border-radius: .75rem; border: 1px solid #ffffff55; background: #07348c61; color: white; font-size: .9rem; font-weight: 620; padding: .62rem 1rem }
+.vac-hero a:hover, .vac-hero a:focus-visible { background: #0748b0; outline-color: white }
+.vac-overview, .vac-partners, .vac-empty { text-align: center }
+.vac-overview p, .vac-shortcuts .muted { font-size: .9rem }
+.vac-overview dl { display: grid; grid-template-columns: repeat(6,1fr); gap: .75rem; margin-top: 1.65rem }
+.vac-overview dl > div { display: flex; flex-direction: column; align-items: center; padding: .55rem .25rem; transition: transform .23s }
+.vac-overview dl > div:hover { transform: translateY(-4px) }
+.vac-overview dt { display: contents; color: #087443; font-weight: 700; font-size: .93rem }
+.vac-overview dt svg.lucide { order: -2; width: 2.85rem; height: 2.85rem; margin: 0 auto 1rem; color: #008449; stroke-width: 1.7 }
+.vac-overview dd:first-of-type { order: -1; margin-bottom: .45rem; font-size: clamp(1.48rem,2.3vw,2rem); line-height: 1.25; font-weight: 750; letter-spacing: -.035em }
+.vac-overview dd.muted { margin-top: .28rem; font-size: .8rem }
+.vac-track { display: flex; overflow-x: auto; border-radius: 1.15rem; scroll-snap-type: x mandatory; scrollbar-width: none }
+.vac-track::-webkit-scrollbar { display: none }
+.vac-track article, .vac-guide { display: flex; align-items: center; gap: 1.25rem; padding: clamp(1rem,2.6vw,2rem); border-radius: 1.15rem }
+.vac-track article { flex: 0 0 100%; scroll-snap-align: start; background: linear-gradient(115deg,#e8f9ef,#d6f3e8); color:#123f2f; border:1px solid #ceeade }
+.vac-track article:nth-child(2) { background: #eaf2ff; border-color: #d9e7fc; color: #143057 }
+.vac-track article:nth-child(3) { background: #f2edfe; border-color: #eae1fc; color: #372962 }
+.vac-track .vac-symbol { color: inherit; background: #ffffffc4; height: 3.4rem; width: 3.4rem }
+.vac-track small { display: block; font-size: .77rem; letter-spacing: .09em; font-weight: 750; text-transform: uppercase; margin-bottom: .45rem }
+.vac-track p, .vac-guide p { font-size: .9rem; margin-top: .24rem }
+.vac-guide { padding-block: 1.1rem; background: #f1f8ff; border: 1px solid #d5e6fa; color: #24456f }
+.vac-guide .vac-symbol { background:#e1effe; color:#275ba9 }
+.vac-guide .btn, .vac-track .btn { flex: none; margin-left: auto }
+.vac-guide input[type=search] { flex: 1; max-width: 26rem; margin-left: auto }
+.vac-controls { margin: .4rem auto -.4rem; display: flex; justify-content: center; align-items: center }
+.vac-controls button { width: 2.5rem; height: 2.5rem; color: var(--muted); display: grid; place-items: center }
+.vac-controls [data-slide] { width: 1.85rem }
+.vac-controls [data-slide]::after { content: ""; display: block; width: .5rem; height: .5rem; border-radius: 2rem; background: #b8c8be; transition: width .2s }
+.vac-controls [aria-pressed=true]::after { width: 1.35rem; background: var(--brand) }
+.vac-shortcuts { display: grid; grid-template-columns: repeat(4,1fr); gap: 1rem }
+.vac-shortcuts a { color: var(--ink); display: grid; align-content: start; gap: .35rem; transition: border-color .18s }
+.vac-shortcuts a:hover { border-color: var(--brand) }
+.vac-shortcuts .vac-symbol { margin-bottom: .65rem }
+.vac-shortcuts a:first-child .vac-symbol { background:#f1e9ff; color:#7244af }
+.vac-shortcuts a:nth-child(2) .vac-symbol { background:#eaf2ff; color:#1d60af }
+.vac-shortcuts a:last-child .vac-symbol { background:#fff3dc; color:#916711 }
+.vac-partners > div { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 1.4rem 2.75rem; margin: 2rem auto; max-width: 56rem }
+.vac-partners img { width: min(20%,10rem); height: 5.2rem; object-fit: contain }
+.vac-empty { padding: 2.5rem 1rem; display: grid; gap: 1rem; justify-items: center }
+.vac-empty > svg.lucide { color: var(--brand); width: 2.3rem; height: 2.3rem }
+.vac-search input[type=search], .vac-manage input[type=search] { flex: 1 1 48% }
+.vac-manage select { flex: 1 1 9rem }
+.vac-search details { margin-top: .9rem }
+.vac-stack summary { list-style: none }
+.vac-stack summary::-webkit-details-marker { display: none }
+.vac-search summary { font-size: .91rem; color: var(--brand); font-weight: 650; display: flex; align-items:center; gap:.65rem; width:fit-content; min-height: 2.25rem }
+.vac-search summary::after { content: ""; width: .5rem; height: .5rem; border-right: 1.5px solid; border-bottom: 1.5px solid; transform: rotate(45deg) translate(-2px,-2px) }
+.vac-search details[open] summary::after { transform: rotate(225deg) }
+.vac-filters { display: grid; align-items: end; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1.1rem; padding-top:.9rem }
+.vac-filters select { text-overflow: ellipsis; white-space: nowrap }
+.vac-pages { justify-content: center; font-size: .9rem }
+.vac-pages .btn { width: 2.8rem; padding-inline:.22rem }
+.vac-pages .muted { margin-left: .62rem }
 
-.vacancy-card.program-theme {
-  position: relative;
-  overflow: hidden;
-  min-width: 0;
-  padding: 25px 26px 20px;
-  border: 1px solid var(--program-border);
-  border-radius: 18px;
-  background: var(--program-surface);
-  box-shadow: 0 3px 12px #173e2607;
-  transition: border-color .18s, box-shadow .18s;
+/* Program palette shared by cards and the details page. */
+[data-program] { --accent: #247368; --tint: #eef8f7 }
+[data-program="rpla"] { --accent: #2d61a0; --tint: #f2f7fe }
+[data-program="telekomunikasi"] { --accent: #925428; --tint: #fdf7f1 }
+[data-program="teknologi-komputer"] { --accent: #3d6845; --tint: #f3f8f2 }
+[data-program="sia"] { --accent: #8d4b64; --tint: #fcf5f8 }
+[data-program="manajemen-pemasaran"] { --accent: #2d744b; --tint: #f2f9f4 }
+[data-program="perhotelan"] { --accent: #9b574b; --tint: #fdf6f3 }
+[data-program="multimedia"],[data-program="sikc"] { --accent: #806114; --tint: #fffaf0 }
+.vac-job, .vac-detail { border-color: color-mix(in srgb, var(--accent), white 82%); border-left: 4px solid color-mix(in srgb, var(--accent), white 25%); background: linear-gradient(110deg, white 60%,var(--tint)); transition: box-shadow .18s }
+.vac-job:hover { box-shadow: 0 5px 18px rgb(27 47 70 / 6%) }
+.vac-top { display: grid; grid-template-columns: 7.25rem 1fr auto; align-items: center; gap: 1.2rem }
+.vac-logo { display: block; width: 7.25rem; height: 4.5rem; padding: .52rem; border: 1px solid var(--line); border-radius:.75rem; object-fit:contain; background: white }
+.vac-top h3, .vac-detail h1 { margin: .5rem 0; font-size: 1.27rem; letter-spacing: -.022em }
+.vac-detail h1 { font-size: clamp(1.35rem,2.4vw,2rem) }
+.vac-top h3 a { color: var(--ink) }
+.vac-top h3 a:hover { color: var(--accent) }
+.vac-pills,.vac-skills { gap: .5rem }
+.vac-tag, .vac-pills span, .vac-skills span, .vac-badge { display:inline-flex; gap: .35rem; align-items:center; width:fit-content; max-width:100%; padding:.21rem .6rem; border-radius: .48rem; font-size: .84rem; line-height:1.45; font-weight:550 }
+.vac-tag,.vac-skills span { color: var(--accent); background: var(--tint) }
+.vac-tag { font-weight: 680; font-size:.9rem }
+.vac-pills span { background:white; border: 1px solid var(--line); color: var(--muted) }
+.vac-badge { border-radius: 2rem; font-weight: 650; color:#535e6d; background:#f0f3f7 }
+.vac-open { color:#08643a; background:#ddf7ea }
+.vac-status { display:grid; justify-items:center; gap:.7rem }
+.vac-status .btn:not(.secondary) { background: var(--accent) }
+.vac-status .btn:hover { filter:brightness(.92) }
+.vac-facts { display:grid; grid-template-columns: 1.3fr .85fr 1fr 1fr; gap: 1rem; border-block: 1px solid var(--line); margin-top:1rem; padding: .93rem 0 }
+.vac-facts > div { display:flex; align-items:center; gap:.7rem }
+.vac-facts svg.lucide { padding:.55rem; color:var(--accent); background:var(--tint); width:2.4rem; height:2.4rem; border-radius:.7rem }
+.vac-facts strong,.vac-facts small { display:block; line-height:1.45 }
+.vac-facts strong { font-size:.93rem; margin-top:.1rem; font-weight:650 }
+.vac-facts small { font-size:.82rem }
+.vac-schedule { gap:.5rem 1.15rem; border-radius:.65rem; background:var(--tint); font-size:.88rem; margin: .82rem 0; padding: .62rem .88rem }
+.vac-schedule b { margin-right:.38rem; color:var(--accent); font-weight:650 }
+.vac-skills strong { display:inline-flex; align-items:center; gap:.4rem; color: var(--accent); font-size:.9rem; margin-right:.25rem }
+.vac-skills small { margin-left:auto; font-size:.8rem }
+.vac-skills .vac-link { font-size:.86rem }
+.vac-sample { padding:.75rem 1rem; border-radius:.78rem; font-size:.92rem; background:#fff6dc; color:#724a0c }
+.vac-columns .vac-facts { grid-template-columns: repeat(2,1fr); margin:1.25rem 0 }
+.vac-columns h3 { margin: .42rem 0 .25rem }
+.vac-columns h3:not(:first-child) { margin-top:1.25rem }
+.vac-columns .vac-stack h3 { margin-top:.38rem }
+.vac-week { margin:.65rem 0 }
+.vac-week .vac-between { padding:.7rem 1rem; background:var(--tint); font-size:.9rem; margin-top:.4rem; border-radius:.65rem }
+.vac-prose { white-space:pre-line }
+.vac-admin { flex:1 1 22rem; font-size:.9rem }
+.vac-admin h2 { margin:.6rem 0 .2rem; font-size:1.18rem }
+.vac-admin .vac-row:last-child { margin-top:.6rem; gap:.5rem 1.25rem }
+.vac-confirm[open] { max-width: 18rem; font-size:.9rem }
+.vac-confirm p { margin-block:.6rem }
+.vac-slot { margin:0; padding:.85rem; display:grid; grid-template-columns:1.4fr 1fr 1fr; align-items:end; gap:.75rem; border:1px solid var(--line); border-radius:.82rem }
+.vac-slot legend { color:var(--brand); font-weight:680; font-size:.93rem; padding-inline:.3rem }
+.vac-stack .vac-slot label { font-size:.82rem }
+.vac-slot select, .vac-slot input[type=time] { font-size:.91rem }
+.vac-topics { gap:.5rem }
+.vac-topics .btn { padding:.49rem .85rem; min-height:2.5rem }
+.vac-topics .btn[aria-pressed=true] { background:var(--brand); color:white }
+.vac-question { padding:0 }
+.vac-question summary { font-weight:650; display:flex; gap:1rem; justify-content:space-between; padding:1.12rem 1.35rem; align-items:center }
+.vac-question summary svg { color:var(--brand) }
+.vac-question[open] summary svg { transform:rotate(45deg) }
+.vac-question p { padding:0 1.35rem 1.35rem; line-height:1.77; color:var(--muted) }
+.vac-flow { list-style:none; padding:0; counter-reset:step }
+.vac-flow li { position:relative; padding:0 0 1.3rem 2.9rem; counter-increment:step; font-size:.93rem }
+.vac-flow li:last-child { padding-bottom:0 }
+.vac-flow li::before { content:counter(step); position:absolute; left:0; top:0; width:2rem; height:2rem; color:var(--brand); background:var(--soft); border-radius:50%; font-weight:700; display:grid; place-items:center }
+.vac-flow li span { margin-top:.18rem; display:block; font-size:.86rem }
+@media (max-width:65rem) {
+    .vac-overview dl { grid-template-columns:repeat(3,1fr) }
+    .vac-shortcuts { grid-template-columns:repeat(2,1fr) }
+    .vac-facts { grid-template-columns:repeat(2,1fr) }
+    .vac-top { grid-template-columns:6rem 1fr auto; gap:.85rem }
+    .vac-logo { width:6rem; height:4rem }
+    .vac-columns { grid-template-columns:minmax(0,1.8fr) minmax(17rem,1fr) }
 }
-.vacancy-card.program-theme::before {
-  content: "";
-  position: absolute;
-  inset: 0 0 auto;
-  height: 4px;
-  background: var(--program-color);
+@media (max-width:54rem) {
+    .vac-columns { grid-template-columns:1fr }
+    .vac-track article,.vac-guide { display:grid; grid-template-columns:auto 1fr; gap:.72rem 1rem }
+    .vac-track .btn,.vac-guide .btn,.vac-guide input[type=search] { grid-column:2; margin-left:0; justify-self:start; max-width:none }
+    .vac-filters { grid-template-columns:repeat(2,minmax(0,1fr)) }
+    .vac-hero > div { width:66% }
+    .vac-hero::before { background:linear-gradient(100deg,#0657d3 15%,#0864f4 40%,#035ce5a6 63%,#0b69ff14 85%) }
 }
-.vacancy-card.program-theme:hover {
-  border-color: var(--program-color);
-  box-shadow: 0 6px 20px #173e2610;
+@media (max-width:43rem) {
+    .vac-stack { gap:1rem }
+    .vac-top { grid-template-columns:4.75rem 1fr; align-items:start; gap:.8rem }
+    .vac-logo { width:4.75rem; height:3.6rem; padding:.33rem }
+    .vac-status { grid-column:1/-1; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap }
+    .vac-detail .vac-status > * { width:100% }
+    .vac-pills, .vac-skills { font-size:.82rem }
+    .vac-top h3 { font-size:1.13rem }
+    .vac-shortcuts { gap:.76rem }
+    .vac-shortcuts .card { padding:.9rem }
+    .vac-overview dl { grid-template-columns:repeat(2,1fr); gap:1rem .62rem }
+    .vac-overview dd.muted { font-size:.76rem }
+    .vac-overview dt svg.lucide { width:2.35rem; height:2.35rem }
+    .vac-partners > div { gap:1rem }
+    .vac-partners img { width:36%; height:4rem }
+    .vac-hero > div { width:100% }
+    .vac-hero img { width:100% }
+    .vac-hero::before { background:linear-gradient(95deg,#063faef7 2%,#0351c3d9 48%,#0344a570 100%) }
+    .vac-hero .vac-row { margin-top:1.12rem; gap:.5rem }
+    .vac-hero a { font-size:.86rem }
+    .vac-facts { gap:.9rem .62rem }
+    .vac-facts > div { align-items:flex-start; gap:.45rem }
+    .vac-facts svg.lucide { display:none }
+    .vac-facts strong { font-size:.88rem }
+    .vac-skills small { margin:0 }
+    .vac-schedule strong { width:100% }
+    .vac-search input[type=search], .vac-manage input[type=search] { flex-basis:100% }
+    .vac-pages { gap:.32rem }
+    .vac-pages .btn { width:2.3rem }
+    .vac-pages .muted { margin:0; width:100%; text-align:center }
+    .vac-slot { grid-template-columns:1fr 1fr }
+    .vac-slot label:first-of-type { grid-column:1/-1 }
 }
-.vacancy-card .vacancy-top { gap: 18px; }
-.vacancy-card .vacancy-top .program-logo {
-  width: 78px;
-  height: 70px;
-  padding: 10px;
-  background: #fff;
-  border-color: var(--program-border);
-  border-radius: 13px;
+@media (max-width:34rem) {
+    .vac-filters, .vac-track article,.vac-guide { grid-template-columns:1fr }
+    .vac-track .btn,.vac-guide .btn,.vac-guide input[type=search] { grid-column:1 }
+    .vac-guide .vac-symbol { display:none }
+    .vac-track article { align-content:start; gap:.65rem; grid-template-rows:auto 1fr auto }
+    .vac-track .vac-symbol { width:2.6rem; height:2.6rem }
+    .vac-track h2 { font-size:1.14rem }
+    .vac-top .vac-pills { gap:.35rem }
+    .vac-top .vac-pills span { font-size:.76rem }
 }
-.vacancy-program-label {
-  display: block;
-  margin-bottom: 6px;
-  color: var(--program-accent);
-  font-size: 10px;
-  font-weight: 750;
-  letter-spacing: .35px;
-}
-.vacancy-card .vacancy-heading h3 {
-  font-size: 18px;
-  line-height: 1.5;
-  letter-spacing: -.3px;
-}
-.vacancy-heading h3 a:hover { color: var(--program-accent); }
-.vacancy-heading h3 a:focus-visible,
-.program-theme .btn:focus-visible {
-  outline: 2px solid var(--program-accent);
-  outline-offset: 4px;
-}
-.vacancy-card .vacancy-heading > p {
-  margin-top: 4px;
-  color: #586b60;
-  line-height: 1.7;
-}
-.vacancy-card .job-tags .pill {
-  background: #ffffffb3;
-  border: 1px solid var(--program-border);
-  color: #526358;
-  padding: 3px 8px;
-  border-radius: 6px;
-}
-.vacancy-card .vacancy-actions { gap: 12px; padding-top: 1px; }
-.vacancy-card .opening-status {
-  color: #27663f;
-  background: #ffffffb8;
-  border-color: #d3e5d7;
-  border-radius: 6px;
-  padding: 4px 8px;
-}
-.program-theme .btn.primary {
-  color: var(--program-button-text);
-  background: var(--program-button);
-  border-color: var(--program-button);
-}
-.program-theme .btn.primary:hover { filter: brightness(.95); }
-.vacancy-card .vacancy-actions .btn {
-  gap: 9px;
-  min-height: 39px;
-  border-radius: 9px;
-}
-.vacancy-card .vacancy-facts {
-  grid-template-columns: minmax(0, 1.4fr) minmax(0, .8fr) minmax(0, 1fr);
-  gap: 16px;
-  margin-top: 20px;
-  padding: 15px 16px;
-  border: 1px solid var(--program-border);
-  border-radius: 12px;
-  background: #ffffffa8;
-}
-.vacancy-card .fact-icon {
-  width: 34px;
-  height: 34px;
-  background: var(--program-soft);
-  color: var(--program-accent);
-  border-radius: 10px;
-}
-.vacancy-card .job-fact small { color: #68776d; font-size: 10px; }
-.vacancy-card .job-fact strong { font-size: 11px; color: #34473c; }
-.vacancy-card .vacancy-skills { margin-top: 16px; gap: 12px; }
-.vacancy-card .vacancy-skills > span { color: var(--program-accent); font-weight: 600; }
-.program-theme .skill-chip {
-  color: var(--program-accent);
-  background: #ffffffa8;
-  border: 1px solid var(--program-border);
-  border-radius: 6px;
-}
-.vacancy-card .vacancy-skills > small { color: #647268; font-size: 9px; }
-
-/* The selected program also colors the search container. */
-.job-search-panel.program-theme {
-  border-color: var(--program-border);
-  background: var(--program-surface);
-}
-.job-search-panel[data-program-theme="default"] {
-  background: #fff;
-  border-color: var(--border);
-}
-.job-search-panel.program-theme .job-category-tabs,
-.job-search-panel.program-theme .job-filter-grid { border-color: var(--program-border); }
-.job-search-panel.program-theme .job-category-tabs button.active {
-  color: var(--program-accent);
-  border-bottom-color: var(--program-color);
-}
-.job-search-panel.program-theme .job-search-form { background: #fff; }
-.job-search-panel.program-theme .job-search-form > .btn {
-  background: var(--program-button);
-  border-color: var(--program-button);
-  color: var(--program-button-text);
-}
-.job-search-panel.program-theme .job-filter-grid .text-button { color: var(--program-accent); }
-
-/* Keep the program identity visible throughout the vacancy details. */
-.vacancy-detail-layout.program-theme .vacancy-title-card,
-.chosen-vacancy.program-theme {
-  border-color: var(--program-border);
-  border-top: 4px solid var(--program-color);
-  background: var(--program-surface);
-}
-.vacancy-detail-layout.program-theme .vacancy-title-card .program-logo,
-.chosen-vacancy.program-theme .program-logo,
-.vacancy-detail-layout.program-theme .about-prodi .program-logo {
-  background: #fff;
-  border-color: var(--program-border);
-}
-.vacancy-detail-layout.program-theme .prodi-name,
-.vacancy-detail-layout.program-theme .vacancy-description h2 > .icon,
-.vacancy-detail-layout.program-theme .other-vacancies a:hover strong,
-.chosen-vacancy.program-theme .text-link { color: var(--program-accent); }
-.vacancy-detail-layout.program-theme .vacancy-title-card > .icon-btn {
-  background: #ffffffa8;
-  border-color: var(--program-border);
-  color: var(--program-accent);
-}
-.vacancy-detail-layout.program-theme .about-prodi {
-  border-color: var(--program-border);
-  background: var(--program-surface);
-}
-.vacancy-detail-layout.program-theme .detail-facts .fact-icon {
-  background: var(--program-soft);
-  color: var(--program-accent);
-}
-.vacancy-detail-layout.program-theme .detail-skills .skill-chip {
-  background: var(--program-surface);
-  border-color: var(--program-border);
-}
-.vacancy-detail-layout.program-theme .application-summary {
-  border-color: var(--program-border);
-  border-top: 4px solid var(--program-color);
-}
-.other-vacancies a + a {
-  border-top: 1px solid var(--border);
-  margin-top: 12px;
-  padding-top: 12px;
-}
-
-@media (max-width: 850px) {
-  .vacancy-card .vacancy-facts { gap: 14px; padding: 14px; }
-  .vacancy-card .vacancy-skills > small { width: 100%; margin-left: 0; }
-}
-@media (max-width: 680px) {
-  .vacancy-card.program-theme { padding: 20px 16px 17px; border-radius: 15px; }
-  .vacancy-card .vacancy-top { gap: 12px; }
-  .vacancy-card .vacancy-top .program-logo { width: 55px; height: 53px; padding: 7px; border-radius: 10px; }
-  .vacancy-card .vacancy-heading { flex-basis: calc(100% - 67px); }
-  .vacancy-card .vacancy-heading h3 { font-size: 15px; }
-  .vacancy-program-label { font-size: 9px; margin-bottom: 4px; }
-  .vacancy-card .vacancy-actions { flex-direction: row; width: 100%; padding: 0; margin-top: 4px; }
-  .vacancy-card .vacancy-actions .btn { min-height: 38px; padding: 8px 12px; font-size: 11px; }
-  .vacancy-card .opening-status { font-size: 9px; }
-  .vacancy-card .vacancy-facts { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px 12px; margin-top: 16px; padding: 14px; }
-  .vacancy-card .vacancy-facts .job-fact:first-child { grid-column: 1 / -1; }
-  .vacancy-card .job-fact small { font-size: 9px; }
-  .vacancy-card .job-fact strong { font-size: 10px; }
-  .vacancy-card .fact-icon { width: 29px; height: 29px; border-radius: 9px; }
-  .vacancy-card .vacancy-skills { gap: 9px; }
-  .vacancy-card .vacancy-skills > div { flex-basis: 100%; }
-  .vacancy-card .vacancy-skills > small { font-size: 9px; }
-}
-
-.latest-vacancies { scroll-margin-top: 105px; }
-@media (max-width: 680px) { .latest-vacancies { scroll-margin-top: 90px; } }
-
-/* Plain vacancy board: white surfaces and neutral controls across all programs. */
-.vacancy-card.program-theme,
-.job-search-panel.program-theme,
-.vacancy-detail-layout.program-theme,
-.chosen-vacancy.program-theme {
-  --program-accent: #30343b;
-  --program-color: #8c929b;
-  --program-surface: #fff;
-  --program-soft: #f4f5f6;
-  --program-border: #e1e3e7;
-  --program-button: #30343b;
-  --program-button-text: #fff;
-}
-.vacancy-card.program-theme {
-  border-color: #e1e3e7;
-  background: #fff;
-  border-radius: 14px;
-  padding: 28px;
-  box-shadow: none;
-}
-.vacancy-card.program-theme::before { display: none; }
-.vacancy-card.program-theme:hover { border-color: #aeb3bb; box-shadow: none; }
-.vacancy-card .vacancy-heading h3 { color: #23272f; font-size: 20px; }
-.vacancy-card .vacancy-program-label { color: #767c85; font-size: 11px; }
-.vacancy-card .vacancy-heading > p { color: #69707b; font-size: 13px; }
-.vacancy-card .vacancy-top .program-logo { background: #fafafa; border-color: #e5e7eb; }
-.vacancy-card .job-tags .pill {
-  background: #f5f5f6;
-  border-color: #e7e8ea;
-  color: #555b65;
-  font-size: 11px;
-  padding: 4px 9px;
-}
-.vacancy-card .opening-status {
-  background: #fafafa;
-  color: #60656e;
-  border-color: #e3e5e8;
-  font-size: 10px;
-}
-.vacancy-card .opening-status > span { background: #787e87; }
-.vacancy-card .vacancy-actions .btn { min-height: 42px; padding: 10px 19px; font-size: 13px; }
-.vacancy-card .vacancy-facts {
-  grid-template-columns: minmax(0,1.35fr) minmax(0,.75fr) minmax(0,1fr) minmax(0,1fr);
-  padding: 20px 0;
-  margin-top: 24px;
-  border-left: 0;
-  border-right: 0;
-  border-radius: 0;
-  border-color: #eceef0;
-  background: #fff;
-}
-.vacancy-card .fact-icon { background: #f3f4f6; color: #858c98; border-radius: 50%; }
-.vacancy-card .job-fact small { color: #767d88; font-size: 11px; }
-.vacancy-card .job-fact strong { color: #343943; font-size: 12px; }
-.vacancy-card .vacancy-skills > span { color: #858b95; font-size: 12px; }
-.vacancy-card .skill-chip { background: #f4f5f6; color: #555d69; border-color: #e5e7eb; font-size: 11px; }
-.vacancy-card .vacancy-skills > small { color: #818792; font-size: 10px; }
-.vacancy-card .fact-interactive:hover { color: #30343b; background: #f7f7f8; }
-.job-search-panel.program-theme .job-category-tabs button.active { border-bottom-color: #30343b; color: #30343b; }
-.job-search-panel.program-theme input:focus,
-.job-search-panel.program-theme select:focus { border-color: #9ca1a9; box-shadow: 0 0 0 3px #30343b0d; }
-.job-search-panel.program-theme .btn.secondary { color: #555b65; border-color: #dedfe3; }
-.job-search-panel.program-theme .btn.secondary:hover { background: #f4f5f6; }
-.vacancy-detail-layout.program-theme .vacancy-title-card,
-.chosen-vacancy.program-theme,
-.vacancy-detail-layout.program-theme .application-summary { border-top: 1px solid #e1e3e7; }
-.vacancy-detail-layout .opening-status { background: #f5f5f6; color: #636a73; border-color: #e1e3e7; }
-.vacancy-detail-layout .opening-status > span { background: #787e87; }
-.vacancies-available-count {
-  display: flex;
-  align-items: center;
-  gap: 9px;
-  color: #656b75;
-  font-size: 13px;
-  white-space: nowrap;
-}
-.vacancies-available-count strong { color: #252a32; font-size: 29px; line-height: 1; font-weight: 750; }
-.vacancies-available-count.compact strong { font-size: 20px; }
-.latest-vacancies-actions { display: flex; gap: 25px; align-items: center; }
-.numbered-pagination { flex-wrap: wrap; column-gap: 9px; row-gap: 12px; }
-.job-page-numbers { display: flex; flex-wrap: wrap; justify-content: center; gap: 9px; }
-.numbered-pagination .btn {
-  min-width: 44px;
-  min-height: 44px;
-  padding: 9px 12px;
-  border: 1px solid #dfe2e6;
-  border-radius: 10px;
-  background: #fff;
-  color: #555c67;
-  font-size: 14px;
-}
-.numbered-pagination .btn:hover { background: #f1f2f4; }
-.numbered-pagination .btn[aria-current="page"] { background: #30343b; border-color: #30343b; color: #fff; }
-.numbered-pagination .btn:disabled { background: #f7f8f9; color: #afb5bf; opacity: 1; }
-.numbered-pagination .btn:focus-visible { outline: 2px solid #656c77; outline-offset: 3px; }
-.numbered-pagination .pagination-summary { width: 100%; text-align: center; color: #777e88; font-size: 11px; }
-@media (max-width: 1000px) {
-  .vacancy-card .vacancy-facts { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 20px; }
-  .latest-vacancies-actions { gap: 14px; }
-}
-@media (max-width: 680px) {
-  .career-main .heading:has(.vacancies-available-count) { align-items: flex-start; flex-direction: column; gap: 16px; }
-  .vacancies-available-count { font-size: 12px; }
-  .vacancies-available-count strong { font-size: 23px; }
-  .latest-vacancies-actions { flex-direction: column; align-items: flex-end; gap: 8px; }
-  .latest-vacancies-actions .vacancies-available-count { font-size: 10px; gap: 5px; }
-  .latest-vacancies-actions .vacancies-available-count strong { font-size: 17px; }
-  .vacancy-card.program-theme { padding: 20px 17px; }
-  .vacancy-card .vacancy-heading h3 { font-size: 17px; }
-  .vacancy-card .vacancy-heading > p { font-size: 12px; }
-  .vacancy-card .job-tags .pill { font-size: 10px; }
-  .vacancy-card .vacancy-facts { grid-template-columns: repeat(2,minmax(0,1fr)); padding: 18px 0; gap: 18px 12px; }
-  .vacancy-card .vacancy-facts .job-fact:first-child { grid-column: auto; }
-  .vacancy-card .job-fact small { font-size: 10px; }
-  .vacancy-card .job-fact strong { font-size: 11px; }
-  .vacancy-card .vacancy-skills { margin-top: 15px; }
-  .vacancy-card .skill-chip { font-size: 10px; }
+@media (prefers-reduced-motion:reduce) {
+    .vac-stack *, .vac-stack *::before,.vac-stack *::after { transition:none!important }
 }

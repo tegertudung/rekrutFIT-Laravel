@@ -1,0 +1,112 @@
+/* Applicant workspace. Component colors follow the faculty portal theme. */
+.ap-stack, .ap-section, .ap-job {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-content: start;
+    gap: 1.25rem;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+.ap-section, .ap-job { gap: 1rem; }
+.ap-stack :is(h1,h2,h3,p,dd,dl,ol) { margin: 0; }
+.ap-stack header h1 + p, .ap-stack .ap-grow > p { margin-top: .375rem; }
+.ap-stack h2, .ap-line, .ap-check { display: flex; align-items: center; gap: .65rem; }
+.ap-stack h2 { font-size: 1.2rem; line-height: 1.4; }
+.ap-stack h2 svg, .ap-link svg { color: var(--brand); flex: none; width: 1.25rem; height: 1.25rem; }
+.ap-stack h3 { padding-top: 1.15rem; border-top: 1px solid var(--line); font-size: 1.02rem; }
+.ap-stack small, .ap-help { font-size: .875rem; line-height: 1.55; color: var(--muted); }
+.ap-header, .ap-controls, .ap-listing {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.125rem;
+    flex-wrap: wrap;
+}
+.ap-stack > .btn, .ap-section > .btn { justify-self: start; }
+.ap-controls { justify-content: flex-end; padding-top: .875rem; }
+.ap-grow { flex: 1 1 16rem; }
+.ap-listing .ap-grow h2 { margin-top: .3rem; }
+.ap-logo { width: 3.5rem; height: 3.5rem; padding: .375rem; border-radius: .875rem; object-fit: contain; background: #fff; border: 1px solid var(--line); }
+.ap-code { color: var(--brand); font-weight: 700; font-size: .8125rem; letter-spacing: .05em; }
+.ap-link { color: var(--brand); font-weight: 700; font-size: .90625rem; }
+.ap-link:hover { text-decoration: underline; }
+.ap-link svg { vertical-align: middle; }
+.ap-columns { display: grid; grid-template-columns: minmax(0, 2.15fr) minmax(18rem, 1fr); gap: 1.5rem; align-items: start; }
+.ap-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; }
+.ap-section .field { margin: 0; min-width: 0; }
+.ap-section { scroll-margin-top: 8rem; }
+.ap-section [readonly] { color: var(--muted); background-color: #f6f8f7; }
+.ap-stack details summary { color: var(--brand); font-weight: 700; font-size: .94rem; cursor: pointer; padding: .65rem 0; }
+.ap-stack details[open] summary { margin-bottom: .5rem; }
+.ap-steps {
+    display: grid;
+    grid-template-columns: repeat(3,minmax(0,1fr));
+    color: var(--muted);
+    font-weight: 650;
+    font-size: .925rem;
+}
+.ap-steps > *, .ap-progress li { display: flex; align-items: center; gap: .6rem; }
+.ap-steps > *:not(:last-child)::after { content: ""; height: 2px; background: var(--line); flex: 1 1 auto; margin-right: .625rem; }
+.ap-steps > * > span, .ap-progress li span {
+    flex: none;
+    width: 2rem;
+    height: 2rem;
+    border-radius: 50%;
+    background: white;
+    border: 1px solid var(--line);
+    display: grid;
+    place-items: center;
+    z-index: 1;
+}
+.ap-steps > a, .ap-steps > [aria-current], .ap-progress .ap-current, .ap-progress .ap-done { color: var(--brand); }
+.ap-steps > a > span, .ap-steps > [aria-current] > span, .ap-progress .ap-current span {
+    background: var(--brand);
+    color: #fff;
+    border-color: var(--brand);
+}
+.ap-progress { list-style: none; padding: 0; display: grid; gap: .875rem; }
+.ap-progress li { color: var(--muted); position: relative; font-size: .94rem; }
+.ap-progress li:not(:last-child)::after { position: absolute; content: ""; top: 1.9rem; left: .94rem; width: 2px; height: 1.15rem; background: var(--line); }
+.ap-progress .ap-current { font-weight: 750; }
+.ap-progress .ap-done span { background: var(--soft); }
+.ap-pill, .ap-stamp { color: var(--brand); background: var(--soft); }
+.ap-pill { border-radius: 3rem; font-size: .84rem; font-weight: 700; line-height: 1.4; padding: .45rem .875rem; }
+.ap-pill[data-stage="rejected"] { color: #9f2737; background: #fff0f2; }
+.ap-pill[data-stage="revision"], .ap-warn { color: #85500c; background: #fff5de; }
+.ap-pill[data-stage="draft"] { background: #f1f4f3; color: #53675e; }
+.ap-notice { padding: 1.15rem 1.3rem; border-radius: 1rem; }
+.ap-notice:not(.ap-warn) { background: var(--soft); color: var(--brand); }
+.ap-notice > p { margin-top: .35rem; white-space: pre-line; }
+.ap-notice ul { margin: .3rem 0 0; padding-left: 1.2rem; }
+.ap-check { align-items: flex-start; line-height: 1.55; flex-direction: row; }
+.ap-check input[type="checkbox"] { flex: none; min-height: 0; width: 1.125rem; height: 1.125rem; accent-color: var(--brand); margin-top: .25rem; }
+.ap-facts > div, .ap-upload {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+    align-items: center;
+    gap: 1rem;
+    padding: .8rem 0;
+    border-bottom: 1px solid var(--line);
+}
+.ap-facts > div:last-child { border: 0; }
+.ap-facts dt { color: var(--muted); }
+.ap-facts dd { text-align: right; font-weight: 650; white-space: pre-line; }
+.ap-upload { padding: 0 0 1rem; }
+.ap-upload :is(small, a, label) { display: block; margin: 0; }
+.ap-upload input[type="file"], .ap-stack .field input[type="file"] { width: 100%; min-width: 0; padding: .4rem; border: 1px solid var(--line); border-radius: .7rem; font-size: .88rem; }
+.ap-stack input[type="file"]::file-selector-button { padding: .75rem .825rem; background: var(--soft); color: var(--brand); border: 0; border-radius: .5rem; font-weight: 700; cursor: pointer; margin-inline-end: .75rem; }
+.ap-empty { display: grid; gap: 1rem; justify-items: center; padding: 3rem 1rem; text-align: center; }
+.ap-stamp { width: 4rem; height: 4rem; border-radius: 1.25rem; display: grid; place-items: center; }
+.ap-lecturer { color: var(--brand); font-size: 1.6rem; }
+@media (max-width: 960px) {
+    .ap-columns { grid-template-columns: minmax(0,1fr); }
+    .ap-columns > aside { grid-template-columns: repeat(auto-fit,minmax(min(18rem,100%),1fr)); }
+}
+@media (max-width: 620px) {
+    .ap-grid, .ap-upload { grid-template-columns: minmax(0,1fr); }
+    .ap-listing .btn, .ap-controls .btn { width: 100%; }
+    .ap-steps > * { flex-direction: column; text-align: center; font-size: .83rem; }
+    .ap-steps > *:not(:last-child)::after { display: none; }
+    .ap-facts > div { grid-template-columns: minmax(0,1fr); gap: .2rem; }
+    .ap-facts dd { text-align: left; }
+}

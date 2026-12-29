@@ -1,0 +1,879 @@
+{
+  "info": {
+    "name": "rekrutFIT • Laravel Sanctum",
+    "description": "Pilih environment lokal. Atur email dan password sebelum masuk. Gunakan data uji. Pilih tindakan sesuai tahap dan peran aktif.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Akun",
+      "item": [
+        {
+          "name": "Daftar pelamar",
+          "request": {
+            "url": "{{base_url}}/api/register",
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Pengguna Uji\",\n  \"email\": \"{{email}}\",\n  \"password\": \"{{password}}\",\n  \"password_confirmation\": \"{{password}}\",\n  \"device_name\": \"Postman\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "if (pm.response.code >= 200 && pm.response.code < 300) {",
+                  "pm.environment.set(\"fit_token\", pm.response.json().data.token);",
+                  "}"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Masuk",
+          "request": {
+            "url": "{{base_url}}/api/login",
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"{{email}}\",\n  \"password\": \"{{password}}\",\n  \"device_name\": \"Postman\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "if (pm.response.code >= 200 && pm.response.code < 300) {",
+                  "pm.environment.set(\"fit_token\", pm.response.json().data.token);",
+                  "}"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Akun aktif",
+          "request": {
+            "url": "{{base_url}}/api/user",
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer {{fit_token}}"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Keluar dari perangkat ini",
+          "request": {
+            "url": "{{base_url}}/api/logout",
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer {{fit_token}}"
+              }
+            ]
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "if (pm.response.code >= 200 && pm.response.code < 300) {",
+                  "pm.environment.unset(\"fit_token\");",
+                  "}"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lowongan dan lamaran",
+      "item": [
+        {
+          "name": "Katalog terbit",
+          "request": {
+            "url": "{{base_url}}/api/vacancies",
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Daftar sesuai hak akses",
+          "request": {
+            "url": "{{base_url}}/api/applications",
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer {{fit_token}}"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Lihat lamaran dan ambil revisi",
+          "request": {
+            "url": "{{base_url}}/api/applications/{{application_id}}",
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer {{fit_token}}"
+              }
+            ]
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "if (pm.response.code >= 200 && pm.response.code < 300) {",
+                  "const entry = pm.response.json().data;",
+                  "pm.environment.set(\"application_id\", entry.id.toString());",
+                  "pm.environment.set(\"revision\", entry.revision.toString());",
+                  "}"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Simpan draf beserta dokumen",
+          "request": {
+            "url": "{{base_url}}/api/vacancies/{{vacancy_id}}/applications",
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer {{fit_token}}"
+              }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "name",
+                  "value": "Pengguna Uji",
+                  "type": "text"
+                },
+                {
+                  "key": "revision",
+                  "value": "{{revision}}",
+                  "type": "text"
+                },
+                {
+                  "key": "education",
+                  "value": "S2",
+                  "type": "text"
+                },
+                {
+                  "key": "jad",
+                  "value": "none",
+                  "type": "text"
+                },
+                {
+                  "key": "bank",
+                  "value": "Bank contoh",
+                  "type": "text"
+                },
+                {
+                  "key": "account_number",
+                  "value": "012345678",
+                  "type": "text"
+                },
+                {
+                  "key": "documents[diploma]",
+                  "src": null,
+                  "type": "file"
+                },
+                {
+                  "key": "documents[transcript]",
+                  "src": null,
+                  "type": "file"
+                },
+                {
+                  "key": "documents[cv]",
+                  "src": null,
+                  "type": "file"
+                },
+                {
+                  "key": "documents[ktp]",
+                  "src": null,
+                  "type": "file"
+                },
+                {
+                  "key": "documents[letter]",
+                  "src": null,
+                  "type": "file"
+                },
+                {
+                  "key": "documents[toefl]",
+                  "src": null,
+                  "type": "file"
+                },
+                {
+                  "key": "documents[photo]",
+                  "src": null,
+                  "type": "file"
+                }
+              ]
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "if (pm.response.code >= 200 && pm.response.code < 300) {",
+                  "const entry = pm.response.json().data;",
+                  "pm.environment.set(\"application_id\", entry.id.toString());",
+                  "pm.environment.set(\"revision\", entry.revision.toString());",
+                  "}"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Kirim lamaran",
+          "request": {
+            "url": "{{base_url}}/api/applications/{{application_id}}/submit",
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer {{fit_token}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"confirm\": true,\n  \"revision\": \"{{revision}}\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "if (pm.response.code >= 200 && pm.response.code < 300) {",
+                  "const entry = pm.response.json().data;",
+                  "pm.environment.set(\"application_id\", entry.id.toString());",
+                  "pm.environment.set(\"revision\", entry.revision.toString());",
+                  "}"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Panitia",
+      "item": [
+        {
+          "name": "SDM menyetujui berkas",
+          "request": {
+            "url": "{{base_url}}/api/applications/{{application_id}}/actions/administration",
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer {{fit_token}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"revision\": \"{{revision}}\",\n  \"decision\": \"review\",\n  \"verified\": [\n    \"qualification\",\n    \"diploma\",\n    \"transcript\",\n    \"cv\",\n    \"ktp\",\n    \"letter\",\n    \"toefl\",\n    \"photo\"\n  ]\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "if (pm.response.code >= 200 && pm.response.code < 300) {",
+                  "const entry = pm.response.json().data;",
+                  "pm.environment.set(\"application_id\", entry.id.toString());",
+                  "pm.environment.set(\"revision\", entry.revision.toString());",
+                  "}"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "SDM meminta perbaikan",
+          "request": {
+            "url": "{{base_url}}/api/applications/{{application_id}}/actions/administration",
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer {{fit_token}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"revision\": \"{{revision}}\",\n  \"decision\": \"revision\",\n  \"message\": \"Perbarui dokumen CV sebelum mengirim ulang.\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "if (pm.response.code >= 200 && pm.response.code < 300) {",
+                  "const entry = pm.response.json().data;",
+                  "pm.environment.set(\"application_id\", entry.id.toString());",
+                  "pm.environment.set(\"revision\", entry.revision.toString());",
+                  "}"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Kaprodi menyetujui kualifikasi",
+          "request": {
+            "url": "{{base_url}}/api/applications/{{application_id}}/actions/qualify",
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer {{fit_token}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"revision\": \"{{revision}}\",\n  \"confirmed\": true\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "if (pm.response.code >= 200 && pm.response.code < 300) {",
+                  "const entry = pm.response.json().data;",
+                  "pm.environment.set(\"application_id\", entry.id.toString());",
+                  "pm.environment.set(\"revision\", entry.revision.toString());",
+                  "}"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Jadwalkan microteaching",
+          "request": {
+            "url": "{{base_url}}/api/applications/{{application_id}}/actions/schedule",
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer {{fit_token}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"revision\": \"{{revision}}\",\n  \"date\": \"{{date}}\",\n  \"start\": \"10:00\",\n  \"end\": \"11:00\",\n  \"location\": \"Ruang rapat FIT\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "if (pm.response.code >= 200 && pm.response.code < 300) {",
+                  "const entry = pm.response.json().data;",
+                  "pm.environment.set(\"application_id\", entry.id.toString());",
+                  "pm.environment.set(\"revision\", entry.revision.toString());",
+                  "}"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Tolak usulan ganti jadwal",
+          "request": {
+            "url": "{{base_url}}/api/applications/{{application_id}}/actions/decline",
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer {{fit_token}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"revision\": \"{{revision}}\",\n  \"message\": \"Jadwal semula tetap berlaku.\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "if (pm.response.code >= 200 && pm.response.code < 300) {",
+                  "const entry = pm.response.json().data;",
+                  "pm.environment.set(\"application_id\", entry.id.toString());",
+                  "pm.environment.set(\"revision\", entry.revision.toString());",
+                  "}"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Catat pelaksanaan sesi",
+          "request": {
+            "url": "{{base_url}}/api/applications/{{application_id}}/actions/complete",
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer {{fit_token}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"revision\": \"{{revision}}\",\n  \"confirmed\": true\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "if (pm.response.code >= 200 && pm.response.code < 300) {",
+                  "const entry = pm.response.json().data;",
+                  "pm.environment.set(\"application_id\", entry.id.toString());",
+                  "pm.environment.set(\"revision\", entry.revision.toString());",
+                  "}"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Mulai penilaian langsung",
+          "request": {
+            "url": "{{base_url}}/api/applications/{{application_id}}/actions/direct",
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer {{fit_token}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"revision\": \"{{revision}}\",\n  \"confirmed\": true\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "if (pm.response.code >= 200 && pm.response.code < 300) {",
+                  "const entry = pm.response.json().data;",
+                  "pm.environment.set(\"application_id\", entry.id.toString());",
+                  "pm.environment.set(\"revision\", entry.revision.toString());",
+                  "}"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Simpan satu lembar penilaian",
+          "request": {
+            "url": "{{base_url}}/api/applications/{{application_id}}/actions/sheet",
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer {{fit_token}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"revision\": \"{{revision}}\",\n  \"scores\": [\n    4,\n    4,\n    4,\n    4,\n    4,\n    4,\n    4,\n    4,\n    4,\n    4,\n    4\n  ]\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "if (pm.response.code >= 200 && pm.response.code < 300) {",
+                  "const entry = pm.response.json().data;",
+                  "pm.environment.set(\"application_id\", entry.id.toString());",
+                  "pm.environment.set(\"revision\", entry.revision.toString());",
+                  "}"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Kirim hasil ke SDM",
+          "request": {
+            "url": "{{base_url}}/api/applications/{{application_id}}/actions/publish",
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer {{fit_token}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"revision\": \"{{revision}}\",\n  \"decision\": \"passed\",\n  \"message\": \"Selamat, Anda lolos seleksi.\",\n  \"confirmed\": true\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "if (pm.response.code >= 200 && pm.response.code < 300) {",
+                  "const entry = pm.response.json().data;",
+                  "pm.environment.set(\"application_id\", entry.id.toString());",
+                  "pm.environment.set(\"revision\", entry.revision.toString());",
+                  "}"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "SDM menyampaikan jadwal PKS",
+          "request": {
+            "url": "{{base_url}}/api/applications/{{application_id}}/actions/pks",
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer {{fit_token}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"revision\": \"{{revision}}\",\n  \"date\": \"{{date}}\",\n  \"start\": \"09:00\",\n  \"location\": \"Sekretariat FIT\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "if (pm.response.code >= 200 && pm.response.code < 300) {",
+                  "const entry = pm.response.json().data;",
+                  "pm.environment.set(\"application_id\", entry.id.toString());",
+                  "pm.environment.set(\"revision\", entry.revision.toString());",
+                  "}"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "SDM mengirim kode dosen",
+          "request": {
+            "url": "{{base_url}}/api/applications/{{application_id}}/actions/code",
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer {{fit_token}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"revision\": \"{{revision}}\",\n  \"lecturer_code\": \"{{lecturer_code}}\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "if (pm.response.code >= 200 && pm.response.code < 300) {",
+                  "const entry = pm.response.json().data;",
+                  "pm.environment.set(\"application_id\", entry.id.toString());",
+                  "pm.environment.set(\"revision\", entry.revision.toString());",
+                  "}"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://127.0.0.1:8000"
+    },
+    {
+      "key": "vacancy_id",
+      "value": "1"
+    },
+    {
+      "key": "revision",
+      "value": "0"
+    },
+    {
+      "key": "date",
+      "value": ""
+    },
+    {
+      "key": "application_id",
+      "value": ""
+    },
+    {
+      "key": "lecturer_code",
+      "value": "FIT-TEST-01"
+    }
+  ]
+}

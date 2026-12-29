@@ -1,0 +1,17 @@
+.fit-login{--login-muted:#566e62}
+.fit-login-brand a,.fit-login-visual a{color:inherit}
+.fit-login-intro p,.fit-login-form .fit-login-submit,.fit-login-field input,.fit-login-story p{font-size:1rem}
+.fit-login-field input{width:100%}
+.fit-login-form .fit-login-password input{padding-right:3.4rem}
+.fit-login-field label,.fit-login-label-row a,.fit-login-back,.fit-login-signup,.fit-login-explore{font-size:.91rem}
+.fit-login-footer,.fit-login-visual-footer{font-size:.81rem}
+.fit-login-field small{display:block;margin-top:.38rem}
+.fit-login-visual .fit-login-explore{display:inline-block;margin-top:1rem}
+.fit-login-main .fit-login-brand .institution-brand-logos{width:clamp(164px,16vw,237px)}
+.fit-login-form .fit-login-fields{gap:1.05rem}
+.fit-login-main .fit-login-brand small{font-size:.68rem}
+.fit-login .fit-login-form .fit-login-submit{font-weight:680}
+.fit-login-content .fit-alert{margin-bottom:0}
+@media(max-width:1100px){.fit-login-brand>span:not(.institution-brand-logos) small{display:none}}
+@media(max-width:570px){.fit-login-header{gap:.55rem}.fit-login-brand>span:not(.institution-brand-logos){display:none}.fit-login-back{font-size:.84rem}}
+@media(max-width:340px){.fit-login-main .fit-login-brand .institution-brand-logos{width:134px}}

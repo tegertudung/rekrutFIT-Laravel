@@ -1,0 +1,29 @@
+Mitra Kerja Sama — Fakultas Ilmu Terapan, Telkom University
+Collected 20 October 2026. Original logo files downloaded without image edits.
+Reference section: https://sas.telkomuniversity.ac.id/page/2/
+Full official directory: https://magang-sas.telkomuniversity.ac.id/daftar-mitra/
+
+kominfo.png — Kominfo
+https://sas.telkomuniversity.ac.id/wp-content/uploads/2024/01/kominfo.png
+
+kadin.png — Kamar Dagang dan Industri Indonesia (KADIN Indonesia)
+https://sas.telkomuniversity.ac.id/wp-content/uploads/2024/01/kuda.png
+
+telkom-indonesia.png — Telkom Indonesia
+https://sas.telkomuniversity.ac.id/wp-content/uploads/2023/03/Telkom_Indonesia_2013.svg.png
+
+voksel.png — PT Voksel Electric Tbk.
+https://sas.telkomuniversity.ac.id/wp-content/uploads/2024/01/voksel.png
+
+diskominfo-bandung.jpg — Dinas Komunikasi dan Informatika Kota Bandung
+https://sas.telkomuniversity.ac.id/wp-content/uploads/2024/01/diskominfo.jpg
+Original JPEG format and image bytes are unchanged.
+
+kpknl.png — Kantor Pelayanan Kekayaan Negara dan Lelang (KPKNL)
+https://sas.telkomuniversity.ac.id/wp-content/uploads/2024/01/kpknl.png
+
+icon-plus.jpg — PT Indonesia Comnets Plus (ICON+, PLN Icon Plus)
+https://b560007.smushcdn.com/560007/wp-content/uploads/2023/03/PT-Indonesia-Comnets-Plus-ICON-Plus-696x419-1.jpg?lossy=2&strip=1&webp=1
+Official FIT homepage links this image. Image downloaded in JPEG format unchanged.
+
+Logo identities and image source URLs were verified through the official public WordPress media endpoint at https://sas.telkomuniversity.ac.id/wp-json/wp/v2/media . KADIN identity is also confirmed by the official FIT homepage outbound link to https://kadin.id/ .
